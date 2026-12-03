@@ -327,3 +327,44 @@ Voss usa voz lenta e grave para criar segurança. No copy escrito: frases curtas
 - Evite: excesso de exclamações, CAPS LOCK, urgência artificial.
 - Use: frases curtas. Parágrafos de 1–2 linhas. Espaço em branco generoso.
 - Regra: quem grita insegurança; quem sussurra, autoridade.
+
+---
+
+### Capítulos 6–10 — Técnicas avançadas de Voss aplicadas ao copy
+
+#### Aversão à Perda → Ancore na perda, não só no ganho (Cap 6)
+Pessoas assumem mais risco para **evitar uma perda** do que para obter um ganho equivalente. O copy que só mostra o que o cliente ganha é menos poderoso do que o que mostra o que ele perde ao **não** comprar.
+- Fórmula: "Cada dia sem [solução] você está perdendo [valor específico]."
+- Aplique antes da proposta de valor: primeiro mostre a dor de ficar parado, depois apresente a saída.
+- O prazo real de uma oferta funciona porque o medo de perder o acesso move mais do que a esperança de ganhar.
+- Âncora emocional: abra a seção de benefícios com uma pergunta de perda — "O que você deixa na mesa todo mês sem isso?"
+
+#### Não Divida a Diferença → Nunca ofereça o meio-termo (Cap 6)
+Dividir a diferença parece justo mas é uma armadilha: você ancora o outro lado em um número ruim e ancora você mesmo no resultado médio. No copy de preço:
+- Nunca apresente dois preços esperando que o cliente "escolha o do meio" — isso sinaliza que o maior é inflado.
+- Números ímpares e específicos criam credibilidade: **R$ 197** parece calculado; **R$ 200** parece estimado.
+- Prazos criam urgência legítima — um deadline real muda o comportamento mais do que desconto.
+- Se houver mais de uma opção de preço, ancore alto e justifique o menor com um motivo específico, não com "bom preço".
+
+#### Regra dos Três → Três confirmações do mesmo "sim" (Cap 8)
+Um "sim" não é compromisso — é educação. Voss exige que a outra parte confirme o acordo de **três formas diferentes**. Na LP:
+- **Headline** (comprometimento cognitivo): o leitor concorda com o problema descrito.
+- **Corpo / prova social** (comprometimento emocional): o leitor se vê no resultado de outro cliente.
+- **CTA** (comprometimento de ação): o leitor clica e confirma a decisão com o próprio movimento.
+- Teste: se o leitor não consegue responder "como isso vai funcionar para mim?", ele não está comprometido — adicione uma seção de "como funciona" antes do CTA final.
+- Variação por formulação: use "Você está pronto para…?", "Isso faz sentido para a sua situação?", "O que te impede de começar agora?" — cada um fecha a mesma venda de ângulo diferente.
+
+#### Efeito Pinóquio → Copy vago e impessoal sinaliza mentira (Cap 8)
+Mentirosos usam mais palavras, mais distância (3ª pessoa, voz passiva) e frases mais complexas para se proteger. Leitores detectam isso inconscientemente e desconfiam. No copy:
+- **Evite**: "Os nossos clientes frequentemente relatam melhorias significativas…" (distante, vago, passivo)
+- **Use**: "Eu usei isso por 30 dias e meu resultado foi X. O Rodrigo, de SP, teve Y." (1ª/2ª pessoa, específico)
+- Palavras de preenchimento ("de certa forma", "potencialmente", "pode ser que") são sinais de fraqueza — corte todas.
+- Depoimentos na 3ª pessoa são mais críveis quando têm nome real, cidade, resultado numérico.
+- Regra prática: cada parágrafo deve ter pelo menos um número, nome próprio ou detalhe verificável.
+
+#### Black Swans do Cliente → O que você não sabe pode travar tudo (Cap 10)
+Black swans são informações ocultas que, quando descobertas, mudam completamente a negociação. Na LP, a resistência que parece "preço alto" pode na verdade ser uma crença escondida — religião, timing, vergonha, obrigação com outra pessoa. Uma única informação oculta explica toda a resistência.
+- A seção de **FAQ** é o lugar de caçar black swans: antecipe as objeções que o leitor tem vergonha de dizer em voz alta.
+- Exemplos de black swans comuns: "Meu cônjuge não vai aprovar", "Já tentei algo parecido e não funcionou", "Isso é pra quem tem mais tempo do que eu".
+- Trate cada objeção implícita com empatia tática ("Faz sentido se perguntar se…") antes de rebatê-la.
+- Leverage é emocional, não racional: o que o cliente **acha** que você tem é mais poderoso do que o que você tem de fato. Mostre escassez real, exclusividade real — não invente, mas não esconda.
