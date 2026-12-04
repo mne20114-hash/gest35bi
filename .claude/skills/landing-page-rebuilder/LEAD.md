@@ -477,3 +477,45 @@ O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os cl
 ---
 
 **Fonte**: *"COMO GERAR 1000 LEADS GRÁTIS EM 5 MINUTOS" — m2eAkyV3vdk (PT)* — 1 transcrição (auto-gerada), ~4KB. Treinado só pela transcrição. Número citado (~128 perfis) é **declaração do autor**, em uma demonstração. Perfil de pessoa usado como exemplo no vídeo omitido de propósito. Divulgação cortada. Ressalvas de termos de uso, LGPD e qualidade são da skill.
+
+---
+
+### 9.8 Funil como Peneira: Anúncio + Formulário com Perguntas Qualificadoras
+*Fonte: "A MELHOR ESTRATÉGIA PARA GERAR LEADS QUALIFICADOS | FACEBOOK ADS" — cBymB95_fiM (Matheus Bressan, PT, legenda automática, 17m41s)*
+
+> **Repete em boa parte** as seções 9.3 (criativo como segmentação) e 9.4 (objetivo da campanha, página no meio). Registrado só o que é novo ou o que muda a prática do formulário. Divulgação de serviço e de parceria cortada. Opiniões do autor, sem dados de resultado.
+
+#### Ideias novas
+| Ideia | O que o autor diz |
+|-------|-------------------|
+| **Funil como peneira** | Anúncio (topo) → clique (meio) → formulário, WhatsApp ou LP (fundo). **Quanto mais etapas e perguntas, mais qualificado o lead e mais caro o custo por lead**, porque muita gente desiste. Funciona pela "resiliência" do lead e pelas perguntas em si |
+| **Formulário com perguntas de múltipla escolha** | O próprio lead percebe se aquilo é para ele. Exemplo dele (serviço de gestão de tráfego): nome, WhatsApp, e-mail, Instagram, empresa, **faturamento mensal (faixas)** e **se já investiu em tráfego pago** |
+| **Aviso "não garante aprovação"** | O formulário abre dizendo que é uma **aplicação** avaliada, o que aumenta a seriedade e filtra |
+| **Filtrar depois do envio** | Com as respostas, contata **só quem tem perfil**; economiza tempo |
+| **Anúncio como 1º filtro, formulário como 2º** | O anúncio diz **para quem é** (ex.: "empresário que fatura mais de R$ 30 mil/mês, já investe em tráfego e não tem resultado"); vídeo filtra melhor que imagem (**opinião dele**) |
+| **Segmentação aberta + criativo específico** | Sem interesses no conjunto; quem segmenta é o criativo, e o **pixel** aprende com quem converte (explicação simplificada do autor). Campanha "capenga" pode melhorar com o tempo, sem deixá-la dando prejuízo |
+| **Citar a cidade** | Nome da cidade no anúncio/imagem chama atenção e pode aumentar a qualificação (negócio local) |
+| **Objetivos para testar** | **Tráfego** traz curioso/aleatório; **engajamento por mensagem** traz quem gosta de conversar (nem sempre compra); **cadastro**: "maximizar cadastros" vs "maximizar **cadastros de conversão**" (quem tende a converter depois); **vendas**: lead de WhatsApp mais forte, mas exige pixel e evento de conversão, "mais complicado" |
+| **Formulário instantâneo vs. externo** | O da plataforma preenche dados automaticamente (pode vir **errado**; use pergunta própria para telefone); o externo é mais personalizável. **Testar os dois** |
+| **Lead caro ≠ lead bom** | Custo alto pode vir de **anúncio ruim** (imagem fraca, fala fraca), não de qualificação |
+| **Ressalva do autor** | Para cliente que valoriza **volume**, formulário longo pode não ser adequado; pode ser melhor ir direto ao WhatsApp |
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Cada etapa filtra** | Decida **quanto atrito** o negócio aguenta: volume (poucas perguntas) × qualidade (mais perguntas) |
+| **Pergunte o que separa comprador de curioso** | 2–4 perguntas objetivas: faturamento/porte, experiência prévia, urgência, orçamento |
+| **Anúncio e formulário filtram juntos** | O texto do anúncio promete o mesmo público que o formulário confirma |
+| **Frase de seriedade** | "Avaliamos cada aplicação" muda o perfil de quem preenche |
+| **Anúncio ruim encarece o lead** | Qualidade criativa vem antes de culpar o público |
+
+#### Aplicação na reconstrução de LP
+- **Formulário em dois níveis (sugestão da skill):** campos de contato primeiro; depois 2–4 **perguntas de múltipla escolha** (faixa de faturamento/porte, já usou solução parecida, prazo). Salvar o contato mesmo se a pessoa abandonar as perguntas
+- **Decidir o atrito pelo modelo de venda:** venda consultiva/ticket alto → mais perguntas e texto "aplicação sujeita a avaliação"; low ticket ou volume → formulário mínimo (seção 1)
+- **Pontuação simples** (quente/morno/frio, seção 3) calculada pelas respostas, com a ordem de contato definida por ela
+- **Continuidade com o anúncio:** repetir o "para quem é" do anúncio na 1ª dobra (9.3)
+- Não esconder o preço/escopo para forçar o preenchimento: o filtro funciona por **clareza**, não por cansaço do lead (**sugestão da skill**)
+
+---
+
+**Fonte**: *"A MELHOR ESTRATÉGIA PARA GERAR LEADS QUALIFICADOS | FACEBOOK ADS" — cBymB95_fiM (PT)* — 1 transcrição (auto-gerada), ~12KB. Treinado só pela transcrição (sem ver a tela). Sem números de resultado; o exemplo de formulário e o público de R$ 30 mil/mês são ilustrativos do autor. Comportamento do algoritmo e do pixel é explicação simplificada dele, não verificada. Pontos que se repetem com 9.3 e 9.4 foram resumidos. Divulgação cortada. Os itens da seção "Aplicação na reconstrução de LP" são da skill.
