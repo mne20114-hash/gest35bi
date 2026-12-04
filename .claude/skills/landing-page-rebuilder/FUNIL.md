@@ -514,3 +514,99 @@ A mesma lógica serve para **eventos** (eventos de topo, abertos, e eventos de f
 ---
 
 **Fonte**: *"Funil de Vendas: Como Criar Conteúdo para Topo, Meio e Fundo do Funil" — ky1p6VlzQWs (PT)* — 1 transcrição (auto-gerada), ~6KB. Treinado só pela transcrição (sem imagens). Os exemplos (carro, consultoria) são os do autor; a coluna "Objetivo/Tipo de conteúdo" e a aplicação na LP organizam o que foi dito.
+
+---
+
+### 8.7 Funil de Infoproduto que Vende Todo Dia: Página + Vídeo + Pop-up de Captura + Upsell + Sequências de E-mail e WhatsApp
+*Fonte: "Como criar um funil de vendas que vende todos os dias" — 33ZD-W2YrmY (Elton Luiz, PT, legenda automática, 8m57s)*
+
+> Estrutura **sequencial completa** para quem já tem um produto e não sabe como fazê-lo vender todo dia. É a versão com **recuperação por mensagens** do funil direto do 8.1: tem a mesma base, com uma camada de **captura de contato antes do checkout** e **cadências longas**. Número de mensagens e prazos são **preferências do autor**, não regras.
+
+#### Mapa do funil
+```
+Fontes: conteúdo orgânico (redes) + anúncios pagos
+   ↓
+Página de vendas (com vídeo de vendas)
+   ↓ clique em "comprar"
+Pop-up: nome + telefone + e-mail  (captura ANTES do checkout)
+   ↓
+Checkout ─── comprou ──→ Página de upsell (produto mais caro)
+   │                          ├─ comprou: fim do fluxo
+   │                          └─ não comprou: sequência "pós-compra" (30/60/90 dias)
+   └── NÃO comprou
+        ↓
+   Sequência 1: 12 e-mails + 12 mensagens de WhatsApp (1 por dia), alternando
+                conteúdo ↔ oferta especial
+        ↓ (se comprar em qualquer ponto, volta e cai no upsell)
+   Sequência 2: WhatsApp pausa 30 dias e volta; e-mail NÃO para (novo bloco de 12,
+                novo tom de voz, novos incentivos)
+```
+
+#### Etapas e regras
+| Etapa | O que o autor faz |
+|-------|-------------------|
+| **Fontes de tráfego** | Redes sociais (orgânico) e anúncios (pago): "a mesma coisa", só muda se há dinheiro. **Primeira alavanca de crescimento:** mais conteúdo/anúncio/investimento = mais gente na página |
+| **Página de vendas** | Todo produto precisa de uma. Com um **vídeo de vendas** que explica o produto e eleva o nível de consciência |
+| **Pop-up antes do checkout** | Ao clicar em comprar, abre **pop-up com nome, telefone e e-mail** para capturar o contato; depois segue ao pagamento. **Quem desiste do checkout já é lead recuperável** |
+| **Upsell** | Quem comprou vê a oferta de um produto **mais caro** |
+| **Sequência de recuperação (quem não comprou)** | **12 e-mails + 12 mensagens de WhatsApp, 1 por dia**, **alternando conteúdo e oferta especial** |
+| **Oferta especial ≠ desconto** | São **condições**: +1 ano de acesso, um bônus específico, ou (se quiser) desconto. O ponto é ter **estímulos diferentes** ao longo dos 12 dias |
+| **Depois dos 12 dias** | **WhatsApp:** pausa de **30 dias** e retoma. **E-mail:** não para; entra em **outra sequência de 12** com **outro tom de voz, incentivos e estímulos**, repetindo de 12 em 12 |
+| **Quem comprou e recusou o upsell** | Nova sequência de **30, 60 ou 90 dias**: **e-mail diário** + **WhatsApp 1×/semana**, com estímulos para comprar o produto mais caro |
+| **Quem compra em qualquer ponto** | Volta ao fluxo e cai no **upsell** |
+| **Fim de linha** | Em algum momento a pessoa **bloqueia, sai ou compra** |
+
+#### Aumentar o LTV com novos produtos (conforme o tempo)
+- **Order bump:** produto extra oferecido **no checkout**
+- **Downsell:** produto **mais barato** oferecido a quem recusou o upsell
+- **Objetivo:** o dinheiro vem **do 1º produto + upsell** e de novos produtos que elevam o **LTV** (quanto a pessoa paga ao longo do tempo)
+
+#### As 3 chaves para o funil funcionar (as mais difíceis)
+O autor avisa que "funil é das coisas mais difíceis de implementar no digital; simples de dizer, difícil de fazer". As chaves:
+1. **Oferta:** o que se entrega + o **preço** + o **discurso** que embala o produto. Exemplo: "curso de IA" vs. "**máquina de geração de conteúdo automática**"; "curso de crescer no Instagram" vs. "**metodologia validada por X pessoas** que já têm 100 mil seguidores e que leva a 100 mil inscritos em 1 ano"
+2. **Anúncios**
+3. **Vídeo de vendas**
+
+#### Vídeo de vendas
+- Peça central; **melhore dia a dia**
+- Importa a **estrutura/roteiro com partes** que **elevam o nível de consciência rapidamente**: ao fim, a pessoa percebe **que precisa daquilo** e **que você tem o que ela precisa**
+- **O tamanho não importa** (5, 10 min ou mais): o que importa é a estrutura que convence
+
+#### Escrita das sequências
+| Canal | Regra |
+|-------|-------|
+| **WhatsApp** | **Curto**, uma ideia rápida; pouco conteúdo |
+| **E-mail** | **Liberdade para textos longos**, vários argumentos, **história que acompanha** de um e-mail ao outro (o 1º "chama" para o 2º, e assim por diante) |
+| **Onde vender** | **No começo, no meio ou no fim** do e-mail; varie para não parecer sempre a mesma coisa |
+| **Sensação desejada** | **Novidade** a cada e-mail, mensagem e estímulo |
+
+#### Anúncios: variedade máxima
+- Muitos formatos e cenários: **no escritório, na rua, no quarto, roupa formal e informal**
+- Muitas narrativas e argumentos: **quebra de objeções**, **apresentação de oportunidades**
+- **Sem medo de errar:** só se descobre o que funciona **testando muito**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Capturar o contato antes do pagamento** | Pop-up no "comprar" recupera quem abandona o checkout |
+| **Quem não comprou entra em sequência longa** | 12 mensagens/dia, depois novos blocos de 12 com novo tom |
+| **Alternar conteúdo e oferta** | Evita sensação de "só querem vender" |
+| **Oferta especial = condição, não só desconto** | Acesso extra, bônus, prazo |
+| **WhatsApp curto, e-mail longo** | Cada canal no seu formato |
+| **Variar a estrutura** | Venda no começo, meio ou fim; a história continua entre e-mails |
+| **WhatsApp com pausa, e-mail contínuo** | Menos intrusivo em canal pessoal |
+| **Upsell para todo comprador; estímulo contínuo para quem recusou** | 30/60/90 dias de e-mail + 1 WhatsApp por semana |
+| **Aumentar LTV com bump, upsell e downsell** | Novos produtos ao longo do tempo |
+| **Acertar oferta, anúncio e vídeo antes de complicar** | As 3 chaves |
+| **Teste volumoso de anúncios** | Variedade de formatos e narrativas |
+
+#### Aplicação na reconstrução de LP
+- **Página de vendas com vídeo de vendas** no topo; CTA abre **pop-up de captura (nome, telefone, e-mail)** antes do checkout (e **não** perca o contato de quem fecha o pop-up e abandona)
+- **Peça as páginas de apoio** na entrega: **upsell**, **downsell** e **obrigado**; defina o **order bump** do checkout
+- **Escreva a cadência:** calendário de 12 dias (e-mail + WhatsApp), alternando **conteúdo e oferta especial**, e o bloco seguinte com **novo tom** (ver LEAD.md para scripts e cadências)
+- **Oferta:** reescreva o **discurso** (nome do mecanismo/resultado) além de preço e entregáveis
+- **Anúncios:** proponha **variações de formato e narrativa** (objeção, oportunidade, cenário)
+
+---
+
+**Fonte**: *"Como criar um funil de vendas que vende todos os dias" — 33ZD-W2YrmY (PT)* — 1 transcrição (auto-gerada), ~8KB. Treinado só pela transcrição (sem imagens). Quantidades (12 mensagens, 30/60/90 dias) são **preferências do autor**. A divulgação de produto no fim foi omitida. A parte de "aplicação na LP" é sugestão da skill.
