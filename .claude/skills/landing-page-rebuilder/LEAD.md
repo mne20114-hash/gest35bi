@@ -585,7 +585,7 @@ Taxas são do **caso dele**; cada negócio deve medir as suas. Conselho: seja re
 ### 9.10 Claude + Apify com Briefing do Negócio e Filtros de Perfil (complemento da 9.6)
 *Fonte: "Como conectar Claude + Apify e gerar 100 leads qualificados no automático" — Z0VnVbgciXc (Matheus Santos, PT, legenda automática, 11m35s)*
 
-> **Repete a 9.6** (instalar o app, token de API, conector, ativar, testar). Registrado só o que é novo: o **briefing** que guia a busca, os **filtros** e a **abordagem**. O prompt do autor está num link na descrição e **não aparece na legenda**: abaixo, só a descrição das perguntas. Na legenda, "cloud" = Claude e "APIFI/Payfi" = Apify.
+> **Repete a 9.6** (instalar o app, token de API, conector, ativar, testar). Registrado só o que é novo: o **briefing** que guia a busca, os **filtros** e a **abordagem**. O prompt do autor está num link na descrição e **não aparece na legenda**; o texto foi **fornecido pelo usuário** e está resumido abaixo, em "O prompt". Na legenda, "cloud" = Claude e "APIFI/Payfi" = Apify.
 
 #### O que acrescenta
 | Ideia | Detalhe |
@@ -597,6 +597,31 @@ Taxas são do **caso dele**; cada negócio deve medir as suas. Conselho: seja re
 | **Custo** | Testou no plano gratuito; estimou **~US$ 0,28 para ~100 leads** (conta aproximada, ele mesmo diz "chute"; na fala também aparece "0,028" por lead, valor inconsistente). **Cobrança por uso e limite mensal** do plano gratuito |
 | **Cuidado com WhatsApp** | Se o contato for **pessoal**, não abordar; se for da **empresa**, Instagram ou e-mail, vale abordar. Evite **spam** |
 | **Abordagem diferente** | Entregar **uma prévia gratuita** (feita com IA em minutos) que gera valor e **convida para reunião/consultoria**, por e-mail ou Direct |
+
+#### O prompt (fornecido pelo usuário; estrutura resumida)
+**Papel:** especialista em prospecção com scraping (Apify), conectado ao conector já instalado. **Regra central:** antes de qualquer busca, **fazer todas as perguntas e aguardar as respostas, sem pular nem assumir nada**.
+
+| Bloco | Perguntas |
+|-------|-----------|
+| **1. Sobre o prospector** | Com o que trabalha; quais serviços oferece; diferencial ou oferta principal |
+| **2. Lead ideal** | Nicho; localização (cidade, estado ou Brasil todo); porte (MEI, pequena, média, autônomo); já tem presença digital ou **justamente quem não tem** |
+| **3. Público do lead** | Quem é o cliente do lead (faixa etária, renda, perfil), para filtrar leads com **poder de compra** |
+| **4. Filtros de qualidade** | Tempo mínimo de atividade (padrão: 1 ano, com CNPJ, Instagram ou site indexado); quantidade; filtros de exclusão (ex.: sem franquias, sem site bonito, < 500 seguidores) |
+
+**Busca (após as respostas):** extratores do Google Maps (telefone, site, endereço, avaliações), perfis do Instagram (bio, seguidores, e-mail e link da bio), pesquisa do Google (sites e contato), páginas do Facebook (quando fizer sentido) e LinkedIn (B2B/liberais, "respeitando limites").
+
+**Campos por lead:** nome, nicho confirmado, telefone, WhatsApp (se identificável), e-mail, Instagram, site/LP, cidade/estado, **tempo de atividade estimado** (data do perfil, 1ª avaliação, registro do domínio), seguidores, nº e nota de avaliações e **Observação** (ex.: "sem site", "bio fraca", "perfil desatualizado"; vira argumento de venda).
+
+**Regras de qualidade:** só leads com **≥ 1 ano comprovável**; priorizar quem tem **≥ 1 canal direto** (telefone ou e-mail); registrar os **pontos fracos** da presença digital; excluir perfis **inativos** (sem post há 6+ meses, negócio fechado).
+
+**Entrega:** tabela (CSV/planilha), **ordenada por relevância** (mais dados de contato primeiro), pronta para CRM.
+
+**Observações da skill sobre o prompt:**
+- É um bom modelo de **briefing**: fecha o ICP (9.1) antes de gastar crédito e cria a coluna **Observação**, que vira a **abertura da mensagem** e da prévia
+- O campo "**WhatsApp (se identificável)**" pede só o que for **publicamente disponível**; combine com o cuidado do autor: **não abordar número pessoal** (use contato comercial, e-mail ou Instagram)
+- "Tempo de atividade" é **estimativa por proxies** (data do perfil, 1ª avaliação, domínio): confira por amostra
+- Pede **LinkedIn** "respeitando limites": cheque os **termos da plataforma** (9.2, 9.7)
+- O prompt **não trata de LGPD, origem do contato nem descadastro**: acrescente na cadência (9.2)
 
 #### Princípios Extraídos
 | Princípio | Aplicação |
