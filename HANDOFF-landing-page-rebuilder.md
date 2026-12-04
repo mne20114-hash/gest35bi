@@ -1,31 +1,31 @@
 # Passagem de contexto: skill landing-page-rebuilder
 
-Branch de trabalho: `claude/serene-maxwell-1p5f2e` (commitar e dar push direto nela; o usuário autorizou).
+Branch de trabalho: `claude/serene-maxwell-1p5f2e` (commitar e dar push direto nela; o usuário autorizou). Status: **fechada**.
 Arquivos: `.claude/skills/landing-page-rebuilder/` (SKILL.md, SALES.md, DESIGN.md, FUNIL.md, LEAD.md). Responder sempre em português.
 
 ## Estado atual
 
+Skill concluída e fechada. Todos os treinamentos foram incorporados e a revisão de consistência foi feita.
+
 | Arquivo | Estado |
 |---------|--------|
-| `SKILL.md` | Fluxo em 3 fases, checklist e referências. **Ainda não atualizado** com o treinamento novo |
+| `SKILL.md` | **Atualizado.** Índice do treinamento, tabela "quem é dono de cada assunto", checklist com alertas de LGPD e de declarações de autor |
 | `SALES.md` | Vendas + low ticket, 7 princípios de percepção. Sem mudanças nesta rodada |
-| `DESIGN.md` | **Treinamento de Web Designer 3D concluído.** Seções 3.1 a 3.7 (anteriores) + 3.8 a 3.15 e 3.15-B (novas). O usuário disse que terminou o Web Designer 3D |
-| `FUNIL.md` | **Treinamento concluído.** Seção 8, subseções 8.1 a 8.8. O usuário disse que terminou o funil |
-| `LEAD.md` | **Treinamento em andamento.** Seção 9, só a 9.1 feita (prospecção, lead time, indicação, base inativa, passo a passo B2B) |
+| `DESIGN.md` | **Treinamento concluído.** Seção 2 com ponteiro para a seção 3. Seção 3: 3.1 a 3.15 e 3.15-B |
+| `FUNIL.md` | **Treinamento concluído.** Seção 8: 8.1 a 8.8. Nota de divisão com LEAD.md |
+| `LEAD.md` | **Treinamento concluído.** Seção 9: 9.1 a 9.10. Nota de agrupamento no topo da seção |
 
-### Índice das subseções novas
-- DESIGN: 3.8 exploded view por frames · 3.9 GLB + Three.js · 3.10 clone MacBook (React/R3F/GSAP) · 3.11 hero cinematográfico + MCP + som + QA · 3.12 método ScrollCraft · 3.13 UI em vidro (After Effects) · 3.14 plataforma de IA no Antigravity · 3.15 UI "smooth" (After Effects) · 3.15-B expressões do AE reconstruídas (não são do autor, não testadas no AE)
-- FUNIL: 8.1 direto + remarketing · 8.2 processo comercial · 8.3 3 camadas (promessa/mecanismo/oferta) · 8.4 critérios de passagem · 8.5 low ticket (Ladeira) · 8.6 conteúdo por etapa · 8.7 funil de infoproduto com cadências de 12 dias · 8.8 nutrição de leads
-- LEAD: 9.1 prospecção
+### Índice resumido
+- DESIGN 3.1 a 3.15 (3.15-B = expressões do After Effects reconstruídas, não testadas no AE)
+- FUNIL 8.1 a 8.8
+- LEAD 9.1 a 9.10 (9.7 tem baixa relevância e não entra nas entregas)
 
-## Pendente
+## Pendências
 
-1. **LEAD.md:** o usuário vai mandar mais links (captação de leads). Cada vídeo vira 9.2, 9.3...
-2. **Fechamento da skill** (quando o usuário avisar que terminou o LEAD):
-   - Atualizar `SKILL.md`: referências e checklist, para refletir o treinamento (DESIGN 3.8–3.15, FUNIL 8.1–8.8, LEAD 9.x). Remover/atualizar frases como "base inicial" e "a preencher"
-   - Em `DESIGN.md`, seção 2 ("Web Designer 3D, só base"): considerar um ponteiro para 3.8–3.15
-   - Revisão final de consistência entre os 6 expertises (sobreposição entre FUNIL 8.2/8.4/8.7/8.8 e LEAD)
-3. Vídeo `Ud_hP2raTmk` (playlist PLR8vwzPMSh98): **sem legenda, descartado**.
+Nenhuma pendência da skill. Pontos para uma futura limpeza (opcionais):
+- Em DESIGN.md, as subseções 3.1 a 3.4 usam `###` e 3.5 a 3.7 usam `##`. Padronizar o nível de título
+- Vídeo `Ud_hP2raTmk` (playlist PLR8vwzPMSh98): sem legenda, descartado
+- Os vídeos de geração de leads com IA e raspagem de perfis (9.2, 9.6, 9.7, 9.10) carregam alertas de termos de uso e LGPD. Revisar se a skill deve recusar envio em massa de perfis
 
 ## Método de trabalho (como cada vídeo foi treinado)
 
@@ -37,9 +37,9 @@ Arquivos: `.claude/skills/landing-page-rebuilder/` (SKILL.md, SALES.md, DESIGN.m
 6. **Honestidade nas fontes:** marcar como "declaração do autor, não verificada" qualquer número de faturamento, conversão ou estatística; marcar o que é sugestão da skill e o que é reconstruído (prompts, expressões, nomes de ferramentas distorcidos pela legenda); neutralizar linguagem de palco e cortar divulgação de curso
 7. Commitar e dar push a cada vídeo, com o rodapé de atribuição:
    ```
-   Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
-   Claude-Session: https://claude.ai/code/session_01Hgip5VaCWUk3dp25YPTFuW
+   Claude-Session: https://claude.ai/code/session_01Hgip5XMWLLhqNWbvT2s2ct
    ```
+   (Sem identificador de modelo na mensagem de commit, conforme as regras da sessão.)
 8. **Preferência do usuário:** economizar tokens. Ele manda um link por vez; responder em poucas linhas (o que foi treinado, onde, ressalvas) e esperar o próximo. Avisar quando um vídeo for de pouca relevância ou repetir o conteúdo (registrar só o novo e apontar para a seção existente)
 
 ## Segurança

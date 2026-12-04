@@ -2,7 +2,7 @@
 
 > Lead é pessoa com interesse, não cliente. Converter lead é **reduzir o tempo e o atrito entre o interesse e a decisão**. Esta skill cobre três momentos: capturar bem, responder rápido e nutrir até a compra.
 >
-> Status: base inicial + treinamento em andamento (seção 9).
+> Status: base inicial + treinamento concluído (seção 9, subseções 9.1 a 9.10).
 
 ## 1. Capturar: o formulário é a primeira venda
 
@@ -133,6 +133,8 @@ Checklist rápido:
 ## 9. Treinamento — Vídeos de Referência
 
 > Frameworks extraídos de vídeos fornecidos pelo usuário (captação, velocidade de resposta, qualificação, cadências, recuperação). Cada vídeo vira uma subseção 9.x. Para **cadência de recuperação por e-mail e WhatsApp**, veja também FUNIL.md, seção 8.7.
+>
+> **Agrupamento:** 9.1 e 9.9 são os guias de prospecção B2B (9.9 aprofunda 9.1). 9.2, 9.6 e 9.10 tratam de montar listas com ferramentas (9.2 manual; 9.6 e 9.10 com IA e Apify; 9.10 complementa 9.6). 9.3, 9.4 e 9.8 tratam de qualificar na origem (anúncio, objetivo de campanha, formulário). 9.5 é captação orgânica. 9.7 tem baixa relevância e não deve entrar nas entregas. Para o funil e os critérios de passagem, ver FUNIL.md 8.2 e 8.4.
 
 ### 9.1 Prospecção: Volume de Atividade, Lead Time, Indicação, Base Inativa e o Passo a Passo B2B
 *Fonte: "Tá faltando cliente? Essa é a melhor forma de prospectar | Thiago Concer" — w-zDbEIuuQk (PT, legenda automática, 10m01s)*

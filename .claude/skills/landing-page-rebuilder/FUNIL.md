@@ -2,7 +2,7 @@
 
 > Uma landing page nunca vende sozinha: ela é **um passo** de um funil. Antes de reconstruir qualquer página, descubra **onde ela está no funil**, de onde o visitante vem e para onde ele vai depois do clique.
 >
-> Status: base inicial + treinamento em andamento (seção 8).
+> Status: base inicial + treinamento concluído (seção 8, subseções 8.1 a 8.8).
 
 ## 1. Primeira pergunta: em que ponto do funil está essa página?
 
@@ -99,6 +99,8 @@ Meça cada degrau separadamente, e **corrija o degrau com maior queda primeiro**
 ## 8. Treinamento — Vídeos de Referência
 
 > Frameworks extraídos de vídeos fornecidos pelo usuário (arquitetura de funis, upsell, e-mail, benchmarks). Cada vídeo vira uma subseção 8.x.
+>
+> **Divisão com LEAD.md:** captura, formulário, velocidade de resposta, qualificação e recuperação ficam em LEAD.md. Nutrição e cadência entre etapas aparecem nos dois arquivos (8.7 e 8.8 aqui; seção 4 e 9 de LEAD.md). **8.2 (processo comercial)** e **8.4 (critérios de passagem)** complementam LEAD 9.1 e 9.9 (prospecção B2B). Se as cadências divergirem, escolha pelo tipo de produto: infoproduto → 8.7; serviço com prospecção → LEAD 9.1 e 9.9.
 
 ### 8.1 O Funil Mais Simples para Infoprodutos: Direto + Remarketing e o "Empilhamento de Funis"
 *Fonte: "O FUNIL DE VENDAS mais SIMPLES do mundo para VENDER INFOPRODUTOS" — LGUGYL6wehc (Método VTSD, PT, legenda automática, 16m22s)*

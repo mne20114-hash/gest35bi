@@ -57,10 +57,32 @@ Aplica as 6 skills em camadas:
 - [ ] Posição no funil identificada e páginas que faltam listadas
 - [ ] Formulário com ≤ 3 campos, botão com benefício (não "Enviar") e `type`/`inputmode` corretos no mobile
 - [ ] Nenhum `alert()`, `console.log` ou TODO no código
+- [ ] Captura com contato ativo: informar a origem, oferecer descadastro e coletar só o necessário (LEAD 9.2, 9.5)
+- [ ] Nenhuma entrega que recomende raspagem ou envio em massa de perfis de terceiros (LEAD 9.7)
+- [ ] Números de vídeos (faturamento, conversão, CPL) citados como declaração do autor, nunca como fato da skill
 
 ## Referências detalhadas
 
 - [SALES.md](SALES.md) — Copywriting, vendas e estratégia low ticket
-- [FUNIL.md](FUNIL.md) — Funil de vendas: tipos de funil, esteira, métricas por etapa
-- [LEAD.md](LEAD.md) — Converter lead: captura, velocidade, nutrição e recuperação
-- [DESIGN.md](DESIGN.md) — Animações CSS/JS e web design 3D
+- [FUNIL.md](FUNIL.md) — Funil de vendas: tipos, esteira, processo comercial, métricas. Treinamento na seção 8 (8.1 a 8.8)
+- [LEAD.md](LEAD.md) — Converter lead: captura, velocidade, qualificação, nutrição e recuperação. Treinamento na seção 9 (9.1 a 9.10)
+- [DESIGN.md](DESIGN.md) — Animações CSS/JS e web design 3D. Base na seção 2; treinamento na seção 3 (3.1 a 3.15)
+
+## Quem é dono de cada assunto
+
+| Assunto | Arquivo principal | Complemento |
+|---------|-------------------|-------------|
+| Copy, oferta, objeções | SALES.md | LEAD seção 5 (objeções de conversão) |
+| Posição no funil, páginas que faltam, métricas | FUNIL.md | LEAD seção 7 |
+| Formulário, obrigado, velocidade, nutrição, recuperação | LEAD.md (1, 2, 4, 6) | FUNIL 8.7 e 8.8 |
+| Prospecção e listas (B2B e infoproduto) | LEAD.md 9.1, 9.9 e listas 9.2, 9.6, 9.10 | FUNIL 8.2 e 8.4 |
+| Qualificar lead na origem (anúncio, objetivo, formulário) | LEAD.md 9.3, 9.4, 9.8 | — |
+| Animação e 3D | DESIGN.md (seção 2 e 3) | — |
+
+## Índice do treinamento
+
+**DESIGN.md, seção 3:** 3.1 sites animados com Claude · 3.2 integração 3D com Spline · 3.3 produto 3D com scroll · 3.4 parallax 3D com mouse · 3.5 carrossel CSS/JS · 3.6 scroll 3D com Locomotive + GSAP · 3.7 microanimações (clone de agência) · 3.8 exploded view por frames · 3.9 GLB + Three.js · 3.10 clone de página de produto com R3F/GSAP · 3.11 hero 3D cinematográfico · 3.12 método ScrollCraft · 3.13 UI em vidro (After Effects) · 3.14 plataforma de IA com hero por frames · 3.15 UI "smooth" (After Effects) · **3.15-B** expressões do AE reconstruídas (não são do autor e não foram testadas no AE; usar com aviso)
+
+**FUNIL.md, seção 8:** 8.1 direto + remarketing · 8.2 processo comercial · 8.3 promessa, mecanismo e oferta · 8.4 critérios de passagem · 8.5 low ticket (1 criativo + 1 página + produto barato) · 8.6 conteúdo por etapa · 8.7 infoproduto com cadências de 12 dias · 8.8 nutrição de leads
+
+**LEAD.md, seção 9:** 9.1 prospecção B2B · 9.2 lista com Google Maps e Instagram + IA · 9.3 lead qualificado e custo por venda · 9.4 campanha de mensagem e página intermediária · 9.5 leads no Instagram sem tráfego pago · 9.6 lista com Claude + Apify · 9.7 perfis por comentários (baixa relevância) · 9.8 funil como peneira e formulário · 9.9 guia B2B e funil reverso · 9.10 Claude + Apify com briefing (prompt do usuário)

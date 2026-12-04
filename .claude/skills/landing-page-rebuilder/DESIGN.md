@@ -98,6 +98,8 @@ function animateCount(el) {
 
 ## 2. Skill Web Designer 3D
 
+> Esta seção é a base. O treinamento completo, com cada técnica extraída de vídeo (3.1 a 3.15, incluindo 3.15-B), está na seção 3.
+
 ### Paleta e tokens de design
 
 ```css
