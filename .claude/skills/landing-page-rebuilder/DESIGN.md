@@ -1677,3 +1677,248 @@ O autor usa o site como peça de aquisição de clientes no Twitter/X:
 ---
 
 **Fonte**: *"The NEW Era of 3D Websites is Finally Here.. (It's Insane)" — -0zReivPgBM (EN)* — 1 transcrição (auto-gerada), ~12KB. Treinado só pela transcrição (sem frames). A ferramenta de geração 3D não é nomeada na legenda, e os prompts são reconstruídos pela fala do autor.
+
+---
+
+## 3.10 Clone da Página do MacBook Pro (Apple): React + Three.js (R3F) + GSAP ScrollTrigger
+*Fonte: "Master Creative Frontend in 2 Hours with React, Three.js & GSAP" — DEeaT6FxEws (JavaScript Mastery, EN, legenda automática, 2h21m)*
+
+> Curso completo de **código** (diferente das 3.3, 3.8 e 3.9, que dependem de IA/ferramentas visuais). É a referência técnica para quando a LP precisa de **modelo 3D interativo (cor/tamanho/rotação) + vídeo no scroll + máscara + grid bento**. O vídeo também tem trechos de patrocinadores (hospedagem, revisor de código por IA, IDE com agente); o que vale para a skill é o que está abaixo.
+
+### Seções da página (ordem do site da Apple)
+1. **Navbar:** logo + links + 2 ícones (busca, carrinho); links somem no mobile
+2. **Hero:** título em imagem + vídeo `hero.mp4` (autoplay, muted, playsInline) + botão "Buy" + preço ("from $1599 or $133/mo for 12 months")
+3. **Product viewer 3D:** "Take a closer look", modelo girável, seletor de cor e de tamanho (14" / 16")
+4. **Showcase:** vídeo fullscreen + máscara SVG que cresce no scroll, revelando o texto do chip (M4)
+5. **Performance:** ícones de apps em volta do MacBook que se afastam no scroll
+6. **Features ("See it all in a new light"):** MacBook fixo que **gira 360°** enquanto a tela troca de vídeo e os cards de feature surgem
+7. **Highlights:** grid bento/masonry (4 cards) — "There's never been a better time to upgrade"
+8. **Footer** semântico (links finais de compra/legal)
+
+### Stack e setup
+```bash
+npm create vite@latest . -- --template react      # Vite + React (JS puro; TS é opcional)
+npm i tailwindcss @tailwindcss/vite               # plugin no vite.config + @import "tailwindcss" no index.css
+npm i three @react-three/fiber @react-three/drei  # 3D declarativo
+npm i gsap @gsap/react                            # useGSAP + ScrollTrigger
+npm i zustand clsx react-responsive               # estado global, classes condicionais, media query
+```
+- **Registrar o plugin uma vez**, no `App.jsx`: `import gsap from 'gsap'; import { ScrollTrigger } from 'gsap/all'; gsap.registerPlugin(ScrollTrigger);`
+- Estrutura: `components/` (UI), `components/three/` (tudo que vive dentro do `<Canvas>`: lights, model switcher), `components/models/` (GLBs convertidos), `constants/index.js` (dados: links, posições, features), `store/index.js`
+- **Dados fora do JSX:** `navLinks`, posições finais das imagens e a lista de features ficam em `constants` e são lidos com `.map()`
+- Itens do mapa **sempre com `key`** e imagens com **`alt` significativo** ("performance image 1")
+
+### Vídeo do hero
+```jsx
+const videoRef = useRef();
+useEffect(() => { if (videoRef.current) videoRef.current.playbackRate = 2; }, []);
+<video ref={videoRef} src="/videos/hero.mp4" autoPlay muted playsInline />
+```
+O "efeito de abertura do MacBook" é só um **vídeo otimizado**, não 3D em tempo real. Micro-animações devem ser rápidas (`playbackRate = 2`) para não passar sensação de site lento.
+
+### Estado global (Zustand): cor, escala e textura da tela
+```js
+export const useMacBookStore = create((set) => ({
+  color: '#2e2c2e', setColor: (color) => set({ color }),
+  scale: 0.08,      setScale: (scale) => set({ scale }),
+  texture: '/videos/feature-1.mp4', setTexture: (texture) => set({ texture }),
+  reset: () => set({ color: '#2e2c2e', scale: 0.08, texture: '/videos/feature-1.mp4' }),
+}));
+```
+Botões de cor (`#adb5bd` prata, `#2e2c2e` preto espacial) e de tamanho (`0.06` = 14", `0.08` = 16") só chamam os setters; `clsx` marca o botão ativo.
+
+### Canvas 3D (React Three Fiber)
+```jsx
+<Canvas id="canvas" camera={{ position: [0, 2, 5], fov: 50, near: 0.1, far: 100 }}>
+  <StudioLights />
+  <ModelSwitcher scale={isMobile ? 0.05 : 0.08} isMobile={isMobile} />
+</Canvas>
+```
+- Eixos: **X** = esquerda/direita, **Y** = cima/baixo, **Z** = distância da câmera. Brincar com os valores é o jeito de aprender
+- `isMobile = useMediaQuery({ query: '(max-width: 1024px)' })` (tablet também conta como "mobile"); escala menor nesses casos
+- Tudo que vai dentro do `<Canvas>` é `mesh`/`group`/componente R3F, **não `div`**
+
+### Converter o GLB em componente React
+```bash
+cd public/models
+npx gltfjsx macbook-14.glb -T      # -T = transform/otimiza (flatten); gera macbook-14-transformed.glb + .jsx
+```
+- Mover o `.jsx` para `components/models/`, renomear a função (`MacBookModel14`) e `export default`
+- Trocar o caminho do `useGLTF` e do `useGLTF.preload` para `/models/macbook-14-transformed.glb`
+- A **tela** é uma das malhas (no exemplo, a penúltima, "mesh 123"); descobre-se qual é testando. Nela entra `<meshBasicMaterial map={texture} />` com `useTexture('/screen.png')`
+- **Cor correta da textura da tela:** `texture.colorSpace = SRGBColorSpace; texture.needsUpdate = true;` (sem isso a tela fica lavada/escura)
+- **Não** passe `material` no mesh pai e também no filho: o filho pode não sobrescrever. Deixe só o `<meshBasicMaterial>` como filho
+
+### Iluminação estilo estúdio da Apple (StudioLights)
+```jsx
+<group name="lights">
+  <Environment resolution={256}>              {/* reflexos sutis em metal/vidro */}
+    <group>
+      <Lightformer form="rect" intensity={10} position={[-10, 5, -5]} scale={10} rotation-y={Math.PI / 2} />
+      <Lightformer form="rect" intensity={10} position={[10, 0, 1]}  scale={10} rotation-y={Math.PI / 2} />
+    </group>
+  </Environment>
+  <spotLight position={[-2, 10, 5]} angle={0.15} decay={0} intensity={Math.PI * 0.2} />
+  <spotLight position={[0, -25, 10]} angle={0.15} decay={0} intensity={Math.PI * 0.2} />
+  <spotLight position={[0, 15, 5]}   angle={0.15} decay={0.1} intensity={Math.PI * 3} />
+</group>
+```
+- **Lightformer = softbox**: ilumina as bordas do produto sem sombra dura. Valores aproximados da fala; ajuste olhando o resultado
+- Sem luz, o modelo fica escuro. Com `Environment` + softboxes + 3 spots (topo, base, laterais), ele ganha o look de estúdio
+
+### Troca 14" / 16" com animação (ModelSwitcher)
+```jsx
+const SCALE_LARGE = [0.08, 0.05]; // desktop, mobile
+const showLarge = SCALE_LARGE.includes(scale);   // use constantes, não === com float solto
+<PresentationControls snap speed={1} zoom={1} polar={[-Math.PI, Math.PI]}
+  azimuth={[-Infinity, Infinity]} config={{ mass: 1, tension: 0, friction: 26 }}>
+  <group ref={largeRef}><MacBookModel16 scale={isMobile ? 0.05 : 0.08} /></group>
+</PresentationControls>
+// idem para o 14" (0.03 mobile / 0.06 desktop), em outro group com ref
+```
+- **`PresentationControls` com `snap`:** o usuário gira o modelo e ele **volta sozinho** à posição frontal (física: massa/tensão/atrito)
+- Limites: `polar` = rotação vertical; `azimuth` = horizontal (infinito = pode girar à vontade)
+- Funções auxiliares com `ANIMATION_DURATION = 1` e `OFFSET_DISTANCE = 5`:
+  - `fadeMeshes(group, opacity)`: percorre `group.traverse`, marca `material.transparent = true` e anima `opacity` com `gsap.to`
+  - `moveGroup(group, x)`: `gsap.to(group.position, { x, duration })`
+- `useGSAP(() => {...}, [scale])`: se mostra o grande, o pequeno sai para `-OFFSET_DISTANCE` com fade 0 e o grande entra em `0` com fade 1; e o inverso para o pequeno
+
+### Trocar a cor só das partes externas
+```jsx
+const color = useMacBookStore((s) => s.color);
+useEffect(() => {
+  scene.traverse((child) => {
+    if (child.isMesh && !noChangeParts.includes(child.name)) child.material.color = new Color(color);
+  });
+}, [color, scene]);          // scene entra nas dependências
+```
+`noChangeParts` (em `constants`) lista, pelo nome, as malhas que **não** devem mudar (tela, teclado, partes internas). Foi preenchida inspecionando cada malha. Atenção: materiais do GLB são compartilhados; sem clonar, a troca pode "vazar" para partes excluídas (a revisão de código sugeriu clonar, mas o autor recusou porque quebrava a troca de cor; teste antes de aplicar).
+
+### Showcase: vídeo com máscara que cresce no scroll (só desktop)
+```jsx
+useGSAP(() => {
+  if (isTablet) return;      // no tablet/mobile a máscara já fica por cima, sem scrub
+  const tl = gsap.timeline({
+    scrollTrigger: { trigger: '#showcase', start: 'top top', end: 'bottom top', scrub: true, pin: true },
+  });
+  tl.to('.mask img', { transform: 'scale(1.1)' })
+    .to('.content', { opacity: 1, y: 0, ease: 'power1.in' });
+}, [isTablet]);
+```
+- Estrutura: `<section id="showcase"><div class="media"><video loop muted autoPlay playsInline/> <div class="mask"><img src="/mask-logo.svg"/></div></div><div class="content">…</div></section>`
+- **Máscara = SVG** por cima do vídeo (fácil de sobrepor). Conteúdo começa com `opacity: 0` no CSS e aparece no fim da timeline
+- Efeito: o vídeo (um jogo rodando) vira "janela" e a legenda revela o chip. Texto: "Rocket chip. It's super fast", "Introducing M4…", "up to 4x faster pro rendering", "up to 1.5x faster CPU"
+
+### Performance: ícones que se afastam, revelando o MacBook (desktop)
+```jsx
+const tl = gsap.timeline({
+  defaults: { ease: 'power1.inOut', duration: 2, overwrite: 'auto' },
+  scrollTrigger: { trigger: sectionRef.current, start: 'top bottom', end: 'center center', scrub: 1, invalidateOnRefresh: true },
+});
+performanceImgPositions.forEach((p) => {
+  if (p.id === 'p5') return;                       // p5 = o MacBook, fica parado no centro
+  const vars = {};
+  if (p.left)   vars.left   = `${p.left}%`;
+  if (p.right)  vars.right  = `${p.right}%`;
+  if (p.bottom) vars.bottom = `${p.bottom}%`;
+  if (p.transform) vars.transform = p.transform;
+  tl.to(`.${p.id}`, { ...vars, autoAlpha: 1 }, 0);
+});
+// texto: fromTo({opacity:0, y:10}, {opacity:1, y:0, ease:'power2.out'}) com trigger '.content p', start 'top bottom', end 'top center', scrub: true
+// useGSAP(fn, { scope: sectionRef, dependencies: [isMobile] })  → só desktop roda a timeline de imagens
+```
+- As imagens partem **perto do MacBook** (sem offset/opacity baixa) e a timeline as manda para as posições finais da `constants`
+- `end: 'center center'`: a animação termina quando o centro da seção encosta no centro da viewport, então o MacBook fica limpo e o texto aparece embaixo
+- No mobile só o texto anima. Para um círculo de apps mais preciso, guarde posições separadas por breakpoint (desktop/tablet/mobile) em `constants`
+
+### Features: MacBook que gira enquanto a tela troca de vídeo
+```jsx
+// 1) Pré-carregar os vídeos (elemento em memória, fora do DOM)
+useEffect(() => {
+  featureSequence.forEach(({ videoPath }) => {
+    const v = Object.assign(document.createElement('video'), {
+      src: videoPath, muted: true, playsInline: true, preload: 'auto', crossOrigin: 'anonymous',
+    });
+    v.load();
+  });
+}, []);
+
+// 2) Duas timelines no mesmo trigger
+useGSAP(() => {
+  const modelTl = gsap.timeline({
+    scrollTrigger: { trigger: '#f-canvas', start: 'top top', end: 'bottom top', scrub: 1, pin: true },
+  });
+  const contentTl = gsap.timeline({
+    scrollTrigger: { trigger: '#f-canvas', start: 'top center', end: 'bottom top', scrub: 1 },   // sem pin
+  });
+  if (groupRef.current) modelTl.to(groupRef.current.rotation, { y: Math.PI * 2, ease: 'power1.inOut' });
+  contentTl
+    .call(() => setTexture('/videos/feature-1.mp4'))
+    .to('.box1', { opacity: 1, y: 0, delay: 1 })
+    .call(() => setTexture('/videos/feature-2.mp4')).to('.box2', { opacity: 1, y: 0 })
+    // … repete para as features 3, 4 e 5
+}, []);
+```
+- **Modelo na tela:** `useVideoTexture(texture)` (drei) no lugar de `useTexture`; o `MacBookModel` lê `texture` do store e usa `<meshBasicMaterial map={screen} />`
+- `<Suspense fallback={<Html><h1 className="text-white text-3xl uppercase">Loading...</h1></Html>}>`: `Html` do drei permite HTML dentro do canvas
+- Cards: `div.absolute.inset-0` com `features.map` e classe `clsx('box', `box${i+1}`, feature.styles)`; cada card nasce com `opacity: 0` e posição própria (cima-esquerda, cima-direita, meio, base). Cada um tem ícone + título em branco + texto
+- Features do exemplo: e-mail com IA (resumir/rascunhar), gerar/editar imagens, resumir artigos, AirDrop, etc.
+- **Limitação:** na primeira rolagem aparece um *loading* ao trocar a textura de vídeo mesmo com pré-carga. Usando **imagens** em vez de vídeo some
+
+### Highlights: grid bento (masonry) com entrada escalonada
+```jsx
+useGSAP(() => {
+  gsap.to(['.left-column', '.right-column'], {
+    scrollTrigger: { trigger: '#highlights', start: isMobile ? 'bottom bottom' : 'top center' },
+    y: 0, opacity: 1, stagger: 0.5, duration: 1, ease: 'power1.inOut',
+  });
+}, []);
+```
+- 4 cards: "Fly through demanding tasks up to 9.8x faster", "Stunning liquid HDR display", "Built for Apple Intelligence" (classe `apple-gradient` com borda em degradê), "Up to 14 hours more battery life (up to 24 total)" (`green-gradient` no destaque)
+- Os cards partem de `opacity: 0` no CSS, e só o GSAP os mostra (usa `gsap.to`, sem `from`)
+- Em mobile vira lista vertical; no desktop, `masonry` em colunas
+
+### Footer
+`<footer>` semântico: linha de aviso + logo, `<hr/>`, copyright e `ul` de links vindos de `footerLinks`. O autor lembra que o topo/rodapé existem para **dar os links finais de compra**, aquilo que a LP animada não mostra.
+
+### Deploy
+```bash
+npm run build           # gera /dist (build de produção)
+# upload do CONTEÚDO de /dist para public_html da hospedagem (apaga o index.php padrão) → site no ar com HTTPS
+```
+Alternativas equivalentes: Netlify (3.3) ou qualquer hospedagem estática.
+
+### Fluxo de qualidade (git + revisão de código)
+- Repositório no GitHub **desde o início**; commit por seção (`implement hero section`, `implement 3D product viewer section`…). Commite **da raiz** do projeto (um `git add .` dentro de `models/` já gerou push errado)
+- Branches por feature (`showcase`, `finalize-landing-page`) + Pull Request, nunca direto na `main`
+- Revisão automática (CLI/PR) pegou: comparação de float com `===`, dependência faltando no `useEffect` (`scene`), typo em cor, `alt` ausente, `key` faltando, `<footer>` não semântico, wrapper duplicado, `colorSpace` da textura. **Avalie cada sugestão**: algumas quebravam a troca de cor
+- Um agente de IA no IDE gerou a primeira versão da animação do Performance a partir de um prompt descrevendo: texto fade+slide, timeline scrubada só no desktop, posições finais vindas de `constants`, `useGSAP` com `scope`. Chegou perto; o ajuste fino ("toque humano") foi manual
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Vídeo para o que é pré-renderizado, 3D para o que é interativo** | Hero = vídeo; viewer e features = modelo 3D com `gltfjsx` |
+| **Estado global para controles** | Zustand guarda cor/escala/textura; UI e canvas só leem e escrevem |
+| **Luz faz o look premium** | `Environment` + `Lightformer` (softbox) + 3 `spotLight`s dão o aspecto de estúdio |
+| **Snap-back nos controles** | `PresentationControls snap`: o usuário explora, o produto volta ao ângulo de venda |
+| **Troca de variante com slide + fade** | 2 groups com refs; o que sai vai para `-5` com fade 0, o que entra vai para `0` com fade 1 |
+| **Scrub = scroll é a timeline** | `scrub: true/1`; `pin: true` só onde a cena precisa ficar parada |
+| **Duas timelines no mesmo trigger** | Uma pinada (gira o modelo) e outra sem pin (troca vídeo e cards) |
+| **Pré-carregar mídia da cena** | `document.createElement('video')` + `preload="auto"` + `load()` |
+| **Desktop = cena completa; mobile = versão simples** | `useMediaQuery(max-width:1024)` + `if (isMobile) return` dentro do `useGSAP` |
+| **Mascarar com SVG** | Máscara sobre vídeo que cresce (`scale 1.1`) revela o conteúdo |
+| **Elementos nascem `opacity:0` no CSS** | `gsap.to` só revela; evita flash de conteúdo |
+| **Animação rápida** | Micro-animações curtas; `playbackRate 2` no vídeo de abertura |
+| **Mostrar o preço e o CTA no hero** | "Buy" + "from $X or $Y/mo": a oferta já na primeira dobra |
+| **Dados fora do JSX** | `constants` para links, posições e features: layout limpo e fácil de trocar na reconstrução |
+| **Acessibilidade junto** | `alt` descritivo, `key` nos mapas, `<header>/<footer>` semânticos |
+
+### Quando usar na landing page rebuilder
+- Produto físico/tecnológico com **variantes** (cor, tamanho) para o usuário experimentar antes de comprar
+- LP alto ticket/lançamento que precisa de sequência de **cenas narrativas**: abertura → explorar → prova de performance → features → bento → CTA
+- **Custo:** é um app React/Vite, mais pesado que a LP estática padrão da skill. Para HTML puro, aproveite só os padrões: máscara + scrub (GSAP via CDN), bento com entrada escalonada, preço no hero. O viewer 3D e o carrossel de features só valem a pena com modelo GLB e orçamento de peso (GLB otimizado, vídeos comprimidos, fallback em imagem no mobile)
+
+---
+
+**Fonte**: *"Master Creative Frontend in 2 Hours with React, Three.js & GSAP" — DEeaT6FxEws (EN)* — 1 transcrição (auto-gerada), ~123KB lida por inteiro. Treinado só pela transcrição (sem frames). Valores de posição/intensidade da iluminação, nomes de arquivos e trechos de código são reconstruídos da fala do autor: confira no repositório/kit do autor se precisar de fidelidade exata. Trechos de patrocinadores (hospedagem, ferramenta de revisão de código, IDE) foram omitidos.
