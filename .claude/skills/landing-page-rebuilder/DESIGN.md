@@ -2026,3 +2026,81 @@ Ferramenta usada: **TestSprite** (plataforma de testes por IA com plano grátis,
 ---
 
 **Fonte**: *"How to Built a Cinematic 3D Website with Claude Code & Three.js" — uQ_nqJSrZ_s (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem frames). Os prompts completos ficam na descrição do vídeo, por isso os blocos acima são reconstruídos pela fala do autor. Nomes de ferramentas aparecem distorcidos na legenda; foram identificados pelo contexto e marcados como tal.
+
+---
+
+## 3.12 Skill "ScrollCraft": Entrevista → Jornada de Scroll → Assets por IA → Verificação → Iteração
+*Fonte: "I Built The Ultimate Claude Website Design Skill (steal this)" — QUI6Ug4cHnE (Nate Herk | AI Automation, EN, legenda automática, 16m45s)*
+
+> Não é um tutorial de código e sim um **método**: como uma skill do Claude transforma um site comum em um site de **scroll interativo** sem cair em "AI slop" nem em template. É o modelo mais próximo do que a landing-page-rebuilder faz (receber um site existente, manter copy/branding e reconstruir mais premium). O conteúdo da skill do autor **não foi exibido** no vídeo (fica na comunidade dele); abaixo está só o comportamento observado.
+
+### A ideia central
+- **O scroll tem que corresponder a algo que acontece na página** (números subindo, mapa se preenchendo, imagens trocando, fontes "destravando"). O usuário controla: pode ir e voltar
+- Funciona como **conteúdo de formato curto**: se não prender logo, o visitante sai. O scroll vira o gancho que faz querer ver o que vem depois
+- A skill **sempre procura oportunidades** de tornar o scroll interativo e também carrega regras de design (espaçamento, tipografia, "taste")
+- **Não é um template.** Cada site sai diferente conforme a entrevista (tipo de site, sensação desejada, jornada do usuário)
+
+### Fluxo observado
+1. **Ponto de partida:** o site atual, os assets de marca existentes e builds anteriores. A instrução inicial é curta: *"olhe meu site, use esta skill e transforme-o"*, com a vibe desejada (ex.: "premium, confiável, editorial, não um mundo de assets de IA voando")
+2. **Entrevista** (parte mais importante da skill). Perguntas vistas no vídeo:
+   - **Qual é a jornada de scroll?** O que o visitante vê primeiro e em que ordem? (ex.: abrir com "recibos"/estatísticas, depois a história do fundador, depois os bastidores)
+   - **No que o visitante precisa acreditar no fim?** Uma frase, não uma lista de features
+   - **Que assets reais você tem?** Isso decide quanto será gerado e quanto será tratado a partir do que já existe
+   - **Onde a página deve ser calma e onde intensa?**
+   - **Qual é o "movimento-assinatura"** que nenhum outro site tem? (no exemplo: *"toda afirmação tem um recibo; nada na página é afirmado sem fonte"*)
+   - Cada pergunta traz uma **recomendação** da skill; dá para aceitar ou responder livremente
+3. **Geração de assets por IA** (para quem não tem material): a skill usa um **hub de modelos de imagem/vídeo** (gateway estilo "OpenRouter de imagem e vídeo"), com a **API key nas variáveis de ambiente do projeto**. Ela gera imagens, **transforma imagens em vídeos** e **costura os vídeos** conforme precisar. Estilo pedido no exemplo: figuras *low-poly geométricas minimalistas* na paleta da marca, para cenas de certificação, eventos e conquistas
+4. **Construção** (~30 minutos no exemplo, com a tela mostrando o progresso)
+5. **Verificação automática:** o agente rola a página, **tira screenshots/keyframes e os inspeciona** ("a parte que o harness não consegue julgar") para achar problemas antes de entregar. Por isso o primeiro resultado já vem melhor
+6. **Feedback humano em rodadas:** gosto/não gosto por seção, e o agente aplica
+
+### O que o resultado trouxe (exemplo de comunidade de IA)
+- **Dados ao vivo:** puxou números atuais (ex.: contagem de membros) do site de origem, em vez de inventar
+- **Lateral "Fontes":** contador "fontes 0/9 → 6/9" que **destrava conforme o scroll avança**. É a materialização do "toda afirmação tem recibo"
+- **Seção "Reach":** o mapa vai sendo tomado por pontos azuis e conexões enquanto os números sobem (membros crescendo)
+- **Troca de tema** claro → escuro ao entrar numa seção de crescimento
+- **"Exhibits" A–F:** prova social em formato de dossiê (chamada ao vivo, depoimentos reais, leaderboards, sala de aula), com **scroll horizontal**
+- **Hero tipo capa de revista** (versão 2), cards com cor dinâmica no hover, texto que "digita" ao entrar, rostos entrando um a um
+- O agente **achou por conta própria** screenshots de leaderboard que não estavam no site original. Conferir a legenda de cada imagem é obrigatório (uma estava com o evento errado)
+
+### Rodada de feedback (como o autor deu, e como o agente respondeu)
+Feedback concreto e por seção, que serve de modelo para a nossa etapa de revisão:
+| Problema | Pedido |
+|----------|--------|
+| Hero "bland", sem profundidade e sem cara premium | Dar profundidade; hero é onde se prende a audiência |
+| Animação do globo/mapa rápida demais | **Desacelerar bastante** para dar tempo de entender |
+| Seções "bland" | Mais elementos que deem sensação premium (founder sem animação nenhuma → scroll animation) |
+| Animação da certificação curta | Alongar e **exagerar** |
+| Link errado do CTA | Usar o **link real** do site principal (lista de espera) |
+| Seção que não agrada ("Register") | **Remover** |
+| Imagem sem animação | Texto "digitado", revelação da imagem |
+- O agente também reescreveu cópia para ficar específica à oferta (cohort) e aplicou o link certo. Regerou com efeito de máquina de escrever
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Scroll = gancho** | Todo trecho deve ter algo que "acontece" quando o usuário rola; ele controla o ritmo e pode voltar |
+| **Entrevista antes de construir** | Jornada, crença final, assets disponíveis, calma × intensidade, movimento-assinatura |
+| **Uma frase de crença final** | "No que o visitante deve acreditar ao chegar no fim?" ancora todo o design |
+| **Movimento-assinatura** | Um único mecanismo diferenciador (ex.: "toda afirmação com recibo") em vez de efeitos soltos |
+| **Manter copy, marca e sensação; subir o nível de interação** | Transformar o site atual, não trocar a identidade |
+| **Sem template** | Estilo vem das emoções, da jornada e dos objetivos descritos; não de uma pasta de modelos |
+| **Instruir com emoção** | Descrever o que o visitante deve **sentir** em cada trecho rende melhor que listar efeitos |
+| **Dados reais, não inventados** | Buscar números atuais e links reais no site de origem |
+| **Assets: usar os reais, gerar o que falta** | Estilo gerado coerente (low-poly) e na paleta; imagem → vídeo → costura |
+| **Verificar sozinho** | Screenshots/keyframes da página rolando, inspecionados pelo próprio agente antes da entrega |
+| **Cuidar do ritmo** | O defeito mais comum de animação por scroll é velocidade: se não dá para ler, desacelere |
+| **Revisão por seção, com pedidos concretos** | "Hero sem profundidade", "mais lento", "remover X", "usar este link" |
+| **Remover o que não converte** | Cortar seções que não ajudam (ex.: formulário de registro redundante) |
+
+### Como aplicar na landing page rebuilder
+- A **Fase 1 (análise)** deve terminar com uma **mini-entrevista** (jornada, crença final, assets reais, onde calmo/intenso, movimento-assinatura) quando o usuário não tiver direção, sempre oferecendo uma recomendação por pergunta
+- Conserve **copy, marca e provas** do site de origem; o ganho vem da **estrutura de scroll** e do acabamento
+- Defina **o que acontece no scroll** em cada seção antes de escolher efeitos (ver 3.4 a 3.7 para as técnicas)
+- Inclua uma **etapa de verificação visual** (screenshots da página rolando, em desktop e mobile) antes de entregar, e a de **testes de interação** da 3.11
+- Faça a **rodada de feedback** no formato da tabela acima e aplique em lote
+
+---
+
+**Fonte**: *"I Built The Ultimate Claude Website Design Skill (steal this)" — QUI6Ug4cHnE (EN)* — 1 transcrição (auto-gerada), ~14KB. Treinado só pela transcrição (sem frames). A skill "ScrollCraft" em si é distribuída pelo autor numa comunidade e **não foi mostrada por dentro**; as perguntas da entrevista e o comportamento descritos vêm das telas narradas. O nome do hub de assets não é legível na legenda e por isso não foi registrado.
