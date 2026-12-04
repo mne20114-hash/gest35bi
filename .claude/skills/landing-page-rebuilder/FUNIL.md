@@ -610,3 +610,59 @@ O autor avisa que "funil é das coisas mais difíceis de implementar no digital;
 ---
 
 **Fonte**: *"Como criar um funil de vendas que vende todos os dias" — 33ZD-W2YrmY (PT)* — 1 transcrição (auto-gerada), ~8KB. Treinado só pela transcrição (sem imagens). Quantidades (12 mensagens, 30/60/90 dias) são **preferências do autor**. A divulgação de produto no fim foi omitida. A parte de "aplicação na LP" é sugestão da skill.
+
+---
+
+### 8.8 Funil de Conversão Básico + Nutrição de Leads (e o Funil que Se Alimenta)
+*Fonte: "O QUE É UM FUNIL DE VENDAS E COMO CRIAR O MELHOR DELES!" — IuwgrZu-DlA (Nerds de Negócios, PT, legenda automática, 10m29s)*
+
+> A legenda automática desse vídeo está **muito corrompida** (frases quebradas, palavras trocadas, trechos sem sentido). Registrei só as ideias que se sustentam. Boa parte repete o que já está no 8.2, 8.3 e 8.6; o que **acrescenta** é a ênfase na **nutrição de leads** e no funil **que se retroalimenta**.
+
+#### Definição e sequência
+- Funil de conversão = **sequência de etapas** que vai da **prospecção/captação** de possíveis clientes até a ponta estreita, onde estão **os que realmente compram**. Serve para **qualquer negócio** (inclusive canal de YouTube e perfil de Instagram)
+- **Topo:** começa com uma **chamada/promoção** que leva muita gente a clicar para saber do que se trata
+- **Lead** = potencial cliente que entrou no funil. **Trabalho do funil: transformar lead em cliente**
+- **Passagem:** o lead vai a um **formulário** e deixa **contato (e-mail, telefone)**. Depois disso você **tem acesso a ele**, o que é muito importante adiante
+- **Chamada para ação (CTA):** mais abaixo no funil, você **pede que a pessoa faça algo** (clique, inscreva-se, compre)
+- **Analogia do próprio vídeo:** o título e a capa atraem (topo), o conteúdo prende (meio), e **no fim vem o pedido** (inscrever-se). "Isso também é um funil"
+
+#### Taxa de conversão (com ressalva)
+- O autor cita uma pesquisa estrangeira com **média de conversão de e-commerce de ~4,3%** e diz que o valor varia por segmento. **Não verificado**; a legenda também está confusa nesse trecho. Use apenas como lembrete de que **é preciso comparar com um benchmark do seu nicho** (ver seção 6)
+- **Diagnóstico:** se o funil está feito e **cada etapa executada**, mas não converte, o que costuma faltar **não é um erro**, e sim **nutrição**
+
+#### Nutrição de leads (a ideia nova)
+- **Não basta prospectar e capturar:** é preciso **nutrir o relacionamento** com o lead e **engajá-lo**
+- **Por quê (segundo o autor):** a maioria dos leads (**"mais de 70%" em uma pesquisa estrangeira citada; não verificado**) **simplesmente não está preparada para comprar** naquele momento, ou não tem dinheiro ou intenção real. Então é preciso trabalhar antes
+- **O que é nutrir:** **passar confiança** e **entregar conteúdo/valor**, ouvir o lead (pesquisa, análise de dados), entender **o que ele quer e precisa** e **não só empurrar o link da próxima etapa**
+- **Efeitos:** **fideliza** o futuro cliente e **aumenta a chance** da 1ª compra e das seguintes
+- **Exemplo no vídeo:** o canal entrega muito conteúdo gratuito para converter o espectador em inscrito, "uma bola de neve" ("assim funciona o marketing digital: entregar valor para ter algo em troca")
+
+#### O funil que se retroalimenta
+- Depois da compra, as etapas extras formam um **segundo funil**, que pode **voltar ao primeiro**
+- **Upsell** (produto/serviço mais caro) e **cross-sell** (vários produtos/serviços): "o cliente chega por causa de uma coisa e **fica por causa de outra**"
+- **Meta:** identificação do cliente com a marca, com o cliente **fazendo propaganda de graça**. Para isso é preciso **entregar muito**, ter **engajamento** e **um produto bom que resolve a dor**
+
+#### Funil vs. venda rápida
+- O autor compara "jogar um vídeo com propaganda rápida" com um **funil de verdade**; a diferença é passar de **vender 1 produto** a **vender centenas** por cobrir **toda a jornada**
+- Afirma ter participado de lançamentos de **7 e até 8 dígitos**, e diz que é "trabalho árduo" com **estratégia e um bom produto**, para a pessoa **perceber que funcionou** (o 2º lançamento rende mais por isso). Declaração do autor, **não verificada**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Funil vale para qualquer negócio** | Inclusive conteúdo (YouTube/Instagram): atrair → prender → pedir |
+| **Capture o contato** | Passagem por formulário, para ter como falar com o lead depois |
+| **Nutra antes de vender** | A maioria não está pronta; entregue valor e confiança |
+| **Ouça o lead** | Pesquisa/dados para saber o que ele quer e precisa |
+| **Cada etapa executada e ainda assim não converte?** | Provável falta de nutrição |
+| **O cliente vira o topo do próximo funil** | Upsell, cross-sell e indicação realimentam |
+| **Produto bom sustenta o funil** | Sem entrega, o funil não se repete |
+
+#### Aplicação na reconstrução de LP
+- Na LP de **captura**, planeje **o que acontece depois do formulário**: sequência de **nutrição** (conteúdo, prova, perguntas ao lead), não só um e-mail de "obrigado"
+- Inclua **pergunta/pesquisa curta** (ex.: "qual seu maior desafio?") no formulário ou na página de obrigado para **ouvir o lead**
+- Na página de **obrigado** (ou de confirmação), abra o **segundo funil**: upsell/cross-sell ou indicação
+- Para scripts e cadências de nutrição, ver **LEAD.md** e os exemplos de 12 dias no **8.7**
+
+---
+
+**Fonte**: *"O QUE É UM FUNIL DE VENDAS E COMO CRIAR O MELHOR DELES!" — IuwgrZu-DlA (PT)* — 1 transcrição (auto-gerada, **qualidade muito baixa**), ~8KB. Treinado só pela transcrição (sem imagens). Números (4,3%, 70%, 7 a 8 dígitos) são **declarações do autor** ou citações de pesquisa não identificada; **não foram verificados**. Divulgação de curso foi omitida.
