@@ -316,3 +316,58 @@ Ordem: **atrair → relacionar → vender**.
 ---
 
 **Fonte**: *"FUNIL DE VENDAS" — Vxr1GiYqCn4 (PT)* — 1 transcrição (auto-gerada, qualidade baixa), ~8KB. Treinado só pela transcrição (sem imagens). Números do exemplo (R$ 10 a 50 mil, 20 a 60 pessoas) são **ilustrações do autor**, não verificadas. A divulgação de consultoria no fim foi omitida.
+
+---
+
+### 8.4 Funil na Prática: Processo Previsível e "Critérios de Passagem" entre Etapas
+*Fonte: "Funil de Vendas na Prática: como estruturar um processo que vende todo dia" — 9Suilg7SufY (VENDE-C, PT, legenda automática, 6m35s)*
+
+> **Sobreposição:** mesmo canal e mesmo esqueleto do 8.2 (prospecção → apresentação → acompanhamento → fechamento → pós-venda, com o "80% após o 5º contato"). O que este vídeo **acrescenta** está abaixo; para o detalhe das etapas e a técnica de objeções, veja o **8.2**.
+
+#### Ideia nova 1: processo vs. tentativa e erro
+- O erro que faz negócios perderem vendas todo dia: **não ter funil estruturado**. Falar com clientes aqui, mandar proposta ali e esperar que algumas vendas aconteçam = "sofrer vendas", **sem previsibilidade**
+- **Contraste dos dois vendedores:**
+  | Vendedor A | Vendedor B |
+  |------------|------------|
+  | Fala com clientes quando "aparece oportunidade" | Sabe **quantos entram**, **quantos avançam em cada etapa** e **quantos fecham** |
+  | Não consegue prever | Prevê as vendas e trabalha com mais eficiência |
+- O funil existe para **transformar venda em processo**; entender as etapas da jornada do cliente = controlar resultados
+
+#### Ideia nova 2: critérios de passagem
+Depois de desenhar o processo no papel, dê **um passo além**: para cada etapa, defina **o que precisa estar feito (e bem feito) para o cliente avançar à próxima**. Isso o autor chama de **critérios de passagem**.
+- Servem para garantir qualidade em cada etapa e para **medir com números** o que funciona: **atividade, jeito de falar, melhor momento, melhor canal**
+- Exemplos de critérios (sugestão da skill, **não do vídeo**; adapte ao negócio):
+  | Etapa → próxima | Critério de passagem possível |
+  |-----------------|-------------------------------|
+  | Visita à LP → lead | Formulário enviado com dados qualificadores |
+  | Lead → apresentação | Perfil dentro do público-alvo; dor identificada |
+  | Apresentação → acompanhamento | Interesse confirmado; próximo contato agendado |
+  | Acompanhamento → fechamento | Dúvidas respondidas; decisor identificado |
+  | Fechamento → pós-venda | Pagamento/contrato confirmado |
+
+#### Ideia nova 3: encontrar os "furos" do funil
+- Meça a conversão de **cada etapa** (ex.: 10 → 7 apresentações → 4 acompanhamentos → 2 negociações → 1 fechamento) e **veja em qual etapa perde mais clientes**
+- **Tapar furos** rende mais do que gerar mais leads: gerar demanda está "cada vez mais difícil e caro", então **trate muito bem quem já entrou** e reduza a dependência de novos leads
+- **Ordem de trabalho:** (1) clareza das etapas → (2) medir cada uma → (3) melhorar a taxa de conversão etapa por etapa
+- Acompanhamento: cada contato **tira dúvidas, mantém a conexão e o rapport** criados no começo; **não** espere que a apresentação já feche a venda
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Venda = processo, não sorte** | Etapas claras, números por etapa, previsibilidade |
+| **Critérios de passagem** | Cada etapa tem uma "porta": só avança quem cumpre o critério |
+| **Desenhar no papel antes de otimizar** | Fluxo: geração → apresentação → follow-up → negociação → fechamento → pós-venda |
+| **Achar onde o funil vaza** | Comparar a conversão etapa a etapa |
+| **Tapar furos antes de gerar mais demanda** | Lead está cada vez mais caro; aproveite o que já entrou |
+| **Apresente benefícios e solução, não características** | Pensar na dor e no desejo do cliente |
+| **Follow-up sustentado** | ~80% das vendas após o 5º contato (afirmação do autor, não verificada) |
+| **Pós-venda retroalimenta** | Cliente satisfeito recompra e indica |
+
+#### Aplicação na reconstrução de LP
+- Para **cada LP**, anote seu papel no funil (seção 1) e o **critério de passagem** que ela cobra do visitante (ex.: "formulário com 3 campos qualificadores")
+- Defina **o evento medido** na LP (visita → clique no CTA → lead → lead qualificado) para localizar o furo
+- Inclua na entrega o **mapa do processo** (etapas + critérios + taxas-alvo) além do `index.html`
+
+---
+
+**Fonte**: *"Funil de Vendas na Prática: como estruturar um processo que vende todo dia" — 9Suilg7SufY (PT)* — 1 transcrição (auto-gerada), ~5KB. Treinado só pela transcrição (sem imagens). Em grande parte repete o 8.2; foram registradas só as ideias novas. A tabela de exemplos de critérios é sugestão da skill.
