@@ -519,3 +519,63 @@ O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os cl
 ---
 
 **Fonte**: *"A MELHOR ESTRATÉGIA PARA GERAR LEADS QUALIFICADOS | FACEBOOK ADS" — cBymB95_fiM (PT)* — 1 transcrição (auto-gerada), ~12KB. Treinado só pela transcrição (sem ver a tela). Sem números de resultado; o exemplo de formulário e o público de R$ 30 mil/mês são ilustrativos do autor. Comportamento do algoritmo e do pixel é explicação simplificada dele, não verificada. Pontos que se repetem com 9.3 e 9.4 foram resumidos. Divulgação cortada. Os itens da seção "Aplicação na reconstrução de LP" são da skill.
+
+---
+
+### 9.9 Guia de Prospecção B2B: Mapear o Cliente, Cadência, Objeções e Meta pelo Funil Reverso
+*Fonte: "O Guia Completo de Prospecção De Clientes [2025] - (PASSO A PASSO + EXERCÍCIO)" — fyTdt7DV5mI (Victor Peixoto, PT, legenda automática, 24m40s)*
+
+> Mesmo autor das 9.2 e 9.6, em formato de **guia de processo comercial** (agência B2B). Complementa a **9.1** (ICP, lista, canal, meta de atividade). Registrado o que é novo. Afirmações como "98% mais fácil" e faturamento recorrente da agência são **declarações do autor, não verificadas**. Nomes de ferramentas aparecem distorcidos na legenda. Divulgação de mentoria cortada.
+
+#### Método
+| Etapa | O que fazer |
+|-------|-------------|
+| **1. Mapear o cliente** | Antes de abordar: modelo (físico, digital ou híbrido), tipo de negócio (rede, franquia, escola, padaria), **jargões do setor**, **dores reais** (a raiz, não o sintoma), o que dizem dele no Google/avaliações, notícias, **eventos recorrentes do setor**, presença no LinkedIn. Objetivo: comunicar-se com **assertividade e empatia** |
+| **2. Tomadores de decisão e influenciadores** | Em muitos setores a 1ª conversa é com **secretária ou gerente**, e só depois com o dono. Exemplo do autor (setor de pedras ornamentais): secretária → gerente de marketing/comercial → dono. Saber isso antes reduz ansiedade e melhora o roteiro |
+| **3. Canal** | Pela experiência dele, **ligação fria** rende mais; testa também Direct, WhatsApp e **e-mail** (ferramentas de envio em sequência, com plano gratuito de até ~300 e-mails/dia, **dado dele, desatualizado e não verificado**) |
+| **4. Regras da ligação** | **Energia e intensidade** (transmite segurança) e **sorriso na voz**; anotar tudo e **gravar/revisar** as ligações |
+| **5. Volume e taxas** | Medir quantas ligações geram quantas reuniões para **calibrar a agenda** |
+| **6. Objeções e descartes** | Manter um **documento de objeções**: cada objeção vira um contorno; todo lead descartado tem **motivo registrado** (sem orçamento, fechou com concorrente) para ajustar a abordagem e mapear concorrentes |
+| **7. Proposta de valor clara** | Dizer o **resultado** (aumentar faturamento, reduzir conta de energia, criar processo comercial) e o **mecanismo** (como). Sem isso o cliente pergunta "o que você quer fazer aqui?" |
+| **8. Vários contatos** | Nunca um contato só: pela "curva de consciência" (5 níveis), cada contato aproxima o lead da decisão |
+| **9. Origem da lista** | **Google** primeiro (também mostra concorrentes e quem anuncia), mais redes sociais (Instagram, LinkedIn) e ferramentas de dados de contato como complemento. "Melhor feito que perfeito": comece pelo gratuito em vez de adiar |
+| **10. Objetivo do contato** | **Agendar a reunião**; só nela se investiga a fundo (cita o método SPIN) e se conduz ao fechamento |
+| **11. Script por canal** | E-mail: mais espaço para explicar; WhatsApp/Direct: **chamar a atenção** e levar a uma ação. Não reutilizar a mesma mensagem |
+
+#### Meta por funil reverso (exemplo do autor)
+| Nível | Conta |
+|-------|-------|
+| **Objetivo** | 3 clientes fechados por mês |
+| **Taxa dele na época** | 30 reuniões para 3 clientes (≈10%) |
+| **Atividade** | 600 ligações/mês para 30 reuniões (≈5%) = **~27 ligações/dia** (≈ 3–4 h) e mais ~27 mensagens/dia no WhatsApp |
+| **Rotina** | Meta mensal → semanal → **diária na agenda** |
+
+Taxas são do **caso dele**; cada negócio deve medir as suas. Conselho: seja realista e não se compare com números alheios.
+
+#### Exercício final (proposto pelo autor)
+1. Definir **um setor** e pesquisar a fundo (como fala, dores, eventos, decisores) 2. Escrever **um script por canal** 3. **Gravar/anotar** as ligações e melhorar o discurso 4. Definir a meta pelo funil reverso
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Conheça o cliente antes de falar** | Pesquisa de setor/dores guia mensagem **e a LP** |
+| **Mapear quem decide** | Mais de uma pessoa pode influenciar a compra |
+| **O objetivo do 1º contato é a reunião** | O CTA mede o passo seguinte, não a venda |
+| **Registre objeções e motivos de descarte** | Vira base de FAQ e melhorias |
+| **Volume calculado de trás para frente** | Meta de venda → reuniões → contatos/dia |
+| **Proposta de valor com resultado + mecanismo** | Base da headline e da promessa |
+
+#### Aplicação na reconstrução de LP
+- **B2B com ligação/reunião:** a LP deve ter **um único CTA: agendar reunião/diagnóstico** (calendário embutido ou formulário curto), com **expectativa clara** do que acontece na call
+- **Mapa de dores e jargões do setor** vira a linguagem da headline, das dores e do FAQ; os **motivos de descarte** viram seção de objeções (SALES.md)
+- **Prova específica do setor** (casos do mesmo nicho) e menção a **eventos/entidades do setor**, quando houver
+- **Se há mais de um decisor**, incluir seção "para enviar ao seu sócio/gerente" (resumo curto e botão de compartilhar), **sugestão da skill**
+- Entrega: o **funil reverso** preenchido (meta → reuniões → contatos/dia) junto com a cadência, ao lado da seção 7
+
+#### Ressalvas
+- **LGPD e regras de contato frio** (ligação, WhatsApp, e-mail): ver alertas da 9.2; ligação fria B2B tem **regras de consumo e de telemarketing** que variam por país/setor, **verificar antes de escalar** (alerta da skill)
+- O guia assume **equipe e rotina de ligação**; negócios pequenos podem priorizar o que já tem (9.1: base, indicação)
+
+---
+
+**Fonte**: *"O Guia Completo de Prospecção De Clientes [2025] - (PASSO A PASSO + EXERCÍCIO)" — fyTdt7DV5mI (PT)* — 1 transcrição (auto-gerada), ~22KB. Treinado só pela transcrição (a tela e o documento de objeções não foram vistos). Números (98% mais fácil, faturamento recorrente da agência, 300 e-mails/dia grátis, taxas 10% e 5%) são **declarações do autor, não verificadas**; o funil reverso é o caso dele. Divulgação de mentoria cortada. Seção de aplicação na LP e ressalvas jurídicas são da skill.
