@@ -76,6 +76,27 @@ Aplica as 6 skills em camadas:
 - Se há captura de lead: entrega o texto da página de obrigado e a sequência de nutrição (5 mensagens)
 - Publica como artifact privado e dá o link
 
+## Orquestração com agentes (as 6 habilidades)
+
+Cada habilidade tem um agente próprio em `.claude/agents/`. A conversa principal coordena, chama os agentes com a ferramenta Agent (usando o nome do agente em `subagent_type`) e consolida o resultado num único `index.html`.
+
+| Habilidade | Agente (`subagent_type`) | Fonte |
+|---|---|---|
+| Copy e vendas | `lp-copy` | SALES.md |
+| Low ticket (oferta, upsell, downsell) | `lp-lowticket` | SALES.md seção 9, FUNIL 8.5 |
+| Funil | `lp-funil` | FUNIL.md |
+| Conversão de leads | `lp-conversao` | LEAD.md |
+| Animações CSS/JS | `lp-animacao` | DESIGN.md seção 1, 3.5, 3.7 |
+| Web design 3D | `lp-3d` | DESIGN.md seção 2 e 3 |
+
+**Ordem de execução:**
+1. `lp-funil` primeiro: define as páginas, a etapa do funil e o que cada página faz
+2. Em paralelo: `lp-copy`, `lp-lowticket`, `lp-conversao`, `lp-animacao` e `lp-3d`, cada um com o briefing completo e o resultado do `lp-funil`
+3. Coordenação (a conversa principal): consolida. Regras de desempate: o funil decide quais páginas existem; a copy decide a headline; a conversão decide o formulário; a animação e o 3D nunca tiram o CTA da tela
+4. Gera o `index.html` e o dossiê, e roda o checklist
+
+**Briefing para os agentes:** nicho, oferta, público, preço, canal de captação, prova disponível e o que o usuário já forneceu. Dado que não existe vai como `[PRECISA DE DADO]`, nunca como número inventado.
+
 ## Checklist antes de entregar
 
 - [ ] Headline tem hook + dor + promessa em ≤ 10 palavras
