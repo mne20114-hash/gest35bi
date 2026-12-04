@@ -2187,3 +2187,86 @@ Ferramenta de quadros de projeto (a legenda cita "Milanote", patrocinadora do v�
 ---
 
 **Fonte**: *"Stunning 3D Glass UI Explainer with Interactive Text — After Effects Tutorial" — qobkYjVL8Og (EN)* — 1 transcrição (auto-gerada), ~30KB. Treinado só pela transcrição (sem frames). Valores numéricos (tamanhos, opacidades, frames) vêm da fala do autor. Dependem de preset pago de mograph e de um documento de expressão que o autor compartilha na descrição; não reconstruí o conteúdo dessas expressões. A tabela de tradução para web é interpretação da skill.
+
+---
+
+## 3.14 Plataforma de IA Completa no Antigravity: Hero Scroll por Frames + Carrossel Duplo + Bento + Seção com Modelo 3D (GLB)
+*Fonte: "I Built This Interactive 3D Website With AI (Gemini 3.8 Flash)" — y1pM7bS6IY8 (MiladiCode, EN, legenda automática, 13m03s)*
+
+> Junta, num único projeto, as técnicas que já temos separadas: hero por **sequência de frames** (3.3 e 3.8) + **modelo GLB** (3.9 e 3.11), acrescentando **carrossel de logos em 2 linhas**, **bento grid** e o **ciclo "referência do Pinterest + prompt + screenshot de correção"**. Tudo com um agente (Antigravity), sem escrever código à mão. O autor entrega os prompts na descrição; os blocos abaixo são reconstruídos pela fala.
+
+### Estrutura do site (plataforma de geração de imagem e vídeo por IA, como exemplo)
+1. **Hero cinematográfico** com animação guiada pelo scroll (frames)
+2. **Carrossel infinito de logos**, 2 linhas em sentidos opostos
+3. **Bento grid** de recursos
+4. **Seção "3D creator tool"** com **modelo 3D interativo** no centro
+5. **Rodapé**
+
+### Fase 1: Assets do hero (primeiro e último frame → vídeo → frames)
+1. **Referências:** Dribbble e Pinterest. Escolha **uma imagem para o 1º frame** e **outra para o último**
+2. **Preparar as imagens** numa plataforma de IA "tudo em um" (a legenda grafa "RunDiffusion/Runnable"; faz imagem, vídeo e extração de frames):
+   - 1ª imagem: *melhorar qualidade e converter para 16:9*
+   - 2ª imagem: *alterar o estilo e ajustar as cores para combinar com a 1ª* + 16:9. As duas precisam ter **exatamente as mesmas dimensões**
+3. **Imagem → vídeo:** modo *image to video*; **renomeie os arquivos** ("first-frame", "last-frame") antes de subir. O prompt descreve **uma tomada contínua** (movimento, câmera, transições, luz, atmosfera, o que preservar). Se não ficar bom, **troque o modelo** e gere de novo (o autor usou um modelo de vídeo "Seedance" e aprovou)
+4. **Vídeo → frames:** pedir ao agente da plataforma para extrair, ou usar o EZgif. Baixar o **ZIP de frames**
+
+### Fase 2: Projeto e hero
+1. **Next.js vazio:** copiar o comando de nextjs.org e rodar no terminal do Antigravity **com `./` no fim** (instala na pasta atual)
+2. **Hero por referência:** salvar do Pinterest uma imagem de hero que agrade e enviar ao agente com o prompt *"recrie exatamente este design, adaptado à nossa marca/projeto"* (modelo rápido/barato, tipo "Flash")
+3. **Ajuste:** remover a imagem central e **todos os efeitos de fundo** (para liberar o fundo à animação de scroll)
+4. **Prompt de animação por scroll (um só):** antes de enviar, **edite 3 coisas**:
+   - o **número do último frame** (confira no ZIP)
+   - o **padrão do nome** dos arquivos (ex.: `frame_0001.jpg`), também na lógica de scroll
+   - o **caminho relativo do ZIP/pasta** (ex.: dentro de `public/`, clique direito → copiar caminho relativo)
+5. **Legibilidade:** o texto some sobre o fundo animado. Peça ao agente: **título mais forte (bold)** + **text-shadow**; pode refinar o hero no ChatGPT e mandar a imagem refinada como referência ao agente
+
+### Fase 3: Carrossel de logos + bento
+**Prompt (estrutura):**
+```
+Create an infinite logo carousel with TWO rows. Row 1 scrolls continuously right→left;
+row 2 scrolls left→right. Below it, create a bento grid section based on the attached
+reference image (cards with visuals in a clean modern layout).
+```
+- **Correções por screenshot:** tire print dos 3 cards com problema e peça: consertar, **remover a caixa ao redor de cada logo** e **logos em preto e branco**
+
+### Fase 4: Seção com modelo 3D
+1. **Imagem do objeto limpa:** no ChatGPT, remover fundo, terreno e texto da imagem (no exemplo, um astronauta num ônibus laranja); o autor **recolocou a escada** removida por engano, pois ficava melhor
+2. **Imagem → 3D** (gerador de 3D por imagem; a legenda grafa "Trepo"): comparou **"melhor qualidade"** × **"smart mesh" com "generate multi-views"**. O segundo ficou melhor. Clicar em **Texture** e **exportar em GLB**
+3. **Colocar o GLB no projeto:** pasta nova dentro de `public/` (ex.: `public/3d-model/`)
+4. **Seção por referência:** salvar uma imagem de design de "3D creator tool" e pedir ao agente para criá-la. Depois: screenshot do container grande + prompt *"remova essa seção e substitua pelo meu modelo 3D"* + **caminho do GLB**
+5. Resultado: o modelo no centro, com controles interativos de verdade (não é mockup)
+6. **Acabamento:** mudar cores/design da seção, **adicionar imagem de fundo**, trocar as imagens dos cards do bento por visuais melhores, **adicionar footer**
+
+### Ciclo de trabalho (o padrão do vídeo)
+```
+Pinterest/Dribbble → imagem de referência
+→ prompt "recrie este design para a minha marca" (+ imagem)
+→ screenshot do que ficou ruim → prompt de correção (+ screenshot)
+→ próximo componente
+```
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Primeiro e último frame bem definidos** | Duas imagens no mesmo formato, mesma dimensão e estilo, para a IA interpolar |
+| **16:9 e mesmas dimensões nas duas** | Evita saltos e cortes na animação |
+| **Nomear arquivos de forma clara** | `first-frame` / `last-frame` antes de enviar ao modelo de vídeo |
+| **Trocar de modelo se não gostar** | Mesmo prompt, outro modelo de vídeo |
+| **Parametrizar o prompt de scroll** | Nº do último frame, padrão do nome e caminho da pasta têm que bater com os arquivos reais |
+| **Fundo limpo para a animação** | Remover efeitos e imagens do hero antes de aplicar o scroll |
+| **Legibilidade sobre animação** | Título bold + text-shadow; refine com uma segunda IA se precisar |
+| **Referência visual + screenshot de correção** | Cada seção nasce de uma imagem de referência e é corrigida por print |
+| **Modelo barato para UI, forte onde precisa** | "Flash" para seções, modelo de topo só quando necessário |
+| **3D: objeto limpo → multi-views → texture → GLB** | Entrada limpa e várias vistas melhoram o modelo |
+| **Logos em P&B sem caixa** | Carrossel mais sóbrio e premium |
+| **Carrossel em 2 linhas opostas** | Dá movimento sem exigir interação |
+
+### Quando usar na landing page rebuilder
+- O cliente tem **produto/SaaS de IA ou tecnologia** e quer hero com scroll + prova social por logos + bento de recursos + demonstração 3D
+- **Tarefa típica da skill:** analisar a LP original, extrair as seções (hero, logos, recursos, produto) e reproduzir cada uma por referência + prompt
+- Para HTML puro (sem Next.js), copie a lógica: **frames em canvas com scroll** (3.6), **marquee CSS em 2 direções** (3.7), **bento em CSS grid** e `<model-viewer>`/Three.js para o GLB
+
+---
+
+**Fonte**: *"I Built This Interactive 3D Website With AI (Gemini 3.8 Flash)" — y1pM7bS6IY8 (EN)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem frames). Os prompts completos ficam na descrição do vídeo; os blocos acima são reconstruídos. Nomes de ferramentas aparecem distorcidos na legenda e foram identificados pelo contexto.
