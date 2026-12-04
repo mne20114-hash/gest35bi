@@ -438,3 +438,42 @@ O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os cl
 ---
 
 **Fonte**: *"Como Gerar Leads Ilimitados Para Prospecção Utilizando Claude" — nhR_8D4xP7A (PT)* — 1 transcrição (auto-gerada), ~5KB. Treinado só pela transcrição (sem ver a tela). Detalhes do vídeo: o URL veio com parâmetro de tempo (`t=342s`), mas a transcrição foi lida inteira. Sem números de resultado. Divulgação de plataforma própria e links de afiliado cortada. Alertas de LGPD e de conferência são da skill.
+
+---
+
+### 9.7 Lista de Perfis por Seguidores/Comentários e Grupos (baixa relevância; usar com cautela)
+*Fonte: "COMO GERAR 1000 LEADS GRÁTIS EM 5 MINUTOS" — m2eAkyV3vdk (Athos IA, PT, legenda automática, 5m42s)*
+
+> **Pouco aproveitável pela skill.** Parte da ideia é boa (público de **influenciador do nicho** como filtro de interesse), mas o método é **coleta em massa de perfis de terceiros** seguida de mensagem fria. Registrado para completude; **não incorporar às entregas** sem as ressalvas abaixo. Divulgação de consultoria e de solução de envio automático cortada.
+
+#### O que o vídeo mostra
+| # | Passo | Detalhe |
+|---|-------|---------|
+| 1 | **Achar um influenciador do nicho** | Com 10 mil+ seguidores, cujo público seja o ICP (9.1). Ex.: para quem vende a empreendedores, um perfil de negócios; para fitness, um perfil fitness |
+| 2 | **Escolher um post recente** | Coletar quem **comentou** (ou curtiu) |
+| 3 | **Extensão gratuita de raspagem de tabela** ("Instant Data Scraper") | Rolagem automática; o plugin identifica a lista; ao parar, copia a coluna com os **links dos perfis** para uma planilha |
+| 4 | **Repetir** | Em 10 ou 20 posts, para somar volume. No exemplo: ~**128 perfis em menos de 1 minuto** (declaração dele) |
+| 5 | **Facebook: grupos do setor** | Buscar o setor → aba grupos → abrir um grupo → aba pessoas → mesmo processo com **membros** |
+| 6 | **Abordar** | Mensagem para cada perfil (ele vende uma automação de envio, cortada) |
+
+- O título promete **1000 leads qualificados em 5 min**; a demonstração mostra **~128 perfis por post**, e a "qualificação" é só **ter comentado num perfil do nicho**. Isso é **sinal de interesse fraco**, não lead qualificado (**avaliação da skill**)
+
+#### O que aproveitar
+| Ideia | Uso |
+|-------|-----|
+| **Público de influenciador/grupo como proxy do ICP** | Escolha de onde **anunciar, comentar e criar conteúdo**; ótima para **pesquisa de público** da LP (linguagem, dores, objeções nos comentários) |
+| **Grupos do setor como lugar de presença** | Participar e ajudar, sem spam, para ganhar indicação (ligação com 9.1) |
+
+#### Ressalvas (alertas da skill, não do autor)
+- **Termos de uso:** raspagem automática e mensagens em massa costumam violar as regras do Instagram/Facebook e podem levar a **bloqueio de conta**
+- **LGPD e privacidade:** perfis e nomes são **dados pessoais**; contato frio sem base legal, sem informar a origem e sem descadastro é **risco jurídico e de reputação**
+- **Qualidade:** quem comentou num post de terceiro **não pediu contato**; a taxa de resposta tende a ser baixa e a abordagem pode queimar a marca
+- **Alternativa mais segura (e já na skill):** lista de empresas/profissionais (9.2, 9.6), indicação e base própria (9.1), isca e conteúdo (9.5)
+
+#### Aplicação na reconstrução de LP
+- **Nenhuma na página.** Usar apenas a **pesquisa de público** (comentários de perfis do nicho) para refinar **headline, dores e objeções** da LP e do anúncio (9.3)
+- Se o usuário pedir envio em massa por esse método, **avisar dos riscos** antes de montar cadência
+
+---
+
+**Fonte**: *"COMO GERAR 1000 LEADS GRÁTIS EM 5 MINUTOS" — m2eAkyV3vdk (PT)* — 1 transcrição (auto-gerada), ~4KB. Treinado só pela transcrição. Número citado (~128 perfis) é **declaração do autor**, em uma demonstração. Perfil de pessoa usado como exemplo no vídeo omitido de propósito. Divulgação cortada. Ressalvas de termos de uso, LGPD e qualidade são da skill.
