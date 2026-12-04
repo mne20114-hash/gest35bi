@@ -881,3 +881,255 @@ prevBtn.onclick = () => {
 | **Sombra com blur** | `::before` com `border-radius:50%` + `filter:blur()` = sombra orgânica sem `box-shadow` |
 | **JS só gerencia classes** | Toda a animação é CSS; o JS apenas adiciona/remove `.active` — separação de responsabilidades |
 | **lastPos automático** | `items.length - 1` — ao adicionar/remover itens no HTML, o JS se adapta sozinho |
+
+---
+
+## 2.6 Site 3D com Scroll: Locomotive Scroll + GSAP ScrollTrigger + Sequência de Imagens em Canvas
+
+> Técnica dos sites "premium" (estilo Apple / Rejouice): o produto parece girar em 3D conforme o usuário rola a página — na verdade é uma **sequência de frames desenhada num `<canvas>`**, sincronizada ao scroll com GSAP.
+
+**Fonte**: *"Create a 3D Animated Website Using HTML, CSS & JS | Scrolling Animations with Canvas" — n6UPwT2hf_g (legendas automáticas em Hindi; narração esparsa — trechos de código marcados como "(reconstruído)" seguem a implementação padrão descrita no vídeo)*
+
+### Estrutura da página (10 seções empilhadas)
+
+| Seção | Conteúdo | Técnica |
+|-------|----------|---------|
+| `#page1` | Hero com **vídeo de fundo** + nav + H1 grande no rodapé | `video autoplay loop muted` + `object-fit: cover` |
+| `#page2` | Parágrafo grande que **"acende" palavra por palavra** ao rolar | Split em `<span>` + GSAP `stagger` + `scrub` |
+| `#page3` | **Canvas com sequência de imagens** (produto girando) | `canvas` + array de `Image()` + ScrollTrigger `pin` |
+| `#page4–6` | Blocos de texto centralizados (70% largura) | Tipografia grande, `margin-bottom` generoso |
+| `#page7` | **Segundo canvas** + círculos concêntricos animados | Círculo `.circle` + `.circle-inner` com `scale` no scroll |
+| `#page8` | Vídeo com `border-radius` + botão CTA | `position: absolute; top:50%; transform: translate(-50%,-50%)` |
+| `#page9–10` | Layout esquerda/direita, cards | Flex `space-between` |
+| Footer | Links sociais com **underline animado no hover** | `::after` com `width 0 → 100%` + `transition` |
+
+### 1. Wrapper principal
+
+```css
+#main {
+  position: relative;
+  overflow: hidden;   /* nada vaza entre as seções, nada gera scroll lateral */
+}
+#page1 video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* vídeo preenche sem distorcer */
+}
+```
+
+```html
+<video autoplay loop muted playsinline src="hero.mp4"></video>
+```
+
+> **Regra**: sem `muted`, o navegador **não** dá autoplay. Sempre `autoplay loop muted playsinline`.
+
+### 2. Integrar Locomotive Scroll com GSAP ScrollTrigger (reconstruído)
+
+Os dois são poderosos, mas **não conversam sozinhos** — Locomotive "sequestra" o scroll nativo, então o ScrollTrigger precisa de um *proxy* que leia a posição dele.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4/dist/locomotive-scroll.min.css">
+<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4/dist/locomotive-scroll.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+```
+
+```js
+gsap.registerPlugin(ScrollTrigger);
+
+const locoScroll = new LocomotiveScroll({
+  el: document.querySelector('#main'),
+  smooth: true
+});
+locoScroll.on('scroll', ScrollTrigger.update);
+
+ScrollTrigger.scrollerProxy('#main', {
+  scrollTop(value) {
+    return arguments.length
+      ? locoScroll.scrollTo(value, 0, 0)
+      : locoScroll.scroll.instance.scroll.y;
+  },
+  getBoundingClientRect() {
+    return { top: 0, left: 0, width: window.innerWidth, height: window.innerHeight };
+  },
+  pinType: document.querySelector('#main').style.transform ? 'transform' : 'fixed'
+});
+
+ScrollTrigger.addEventListener('refresh', () => locoScroll.update());
+ScrollTrigger.refresh();
+```
+
+```html
+<!-- Velocidade diferente por elemento = parallax gratuito -->
+<div id="main" data-scroll-container>
+  <h1 data-scroll data-scroll-speed="-2">Título que "flutua"</h1>
+</div>
+```
+
+> **Gotcha**: toda animação ScrollTrigger dentro desse site precisa de `scroller: '#main'`, senão ela escuta o scroll nativo (que não se move).
+
+### 3. Texto que acende palavra por palavra (#page2)
+
+```js
+// Quebra o texto em <span> — cada palavra vira um alvo animável
+let clutter = '';
+const h1 = document.querySelector('#page2 h1');
+h1.textContent.split(' ').forEach(dets => {
+  clutter += `<span>${dets} </span>`;
+});
+h1.innerHTML = clutter;
+
+gsap.to('#page2 h1 span', {
+  color: '#fff',            // começa cinza escuro (via CSS), termina branco
+  stagger: 0.2,             // uma palavra depois da outra
+  scrollTrigger: {
+    trigger: '#page2 h1',
+    scroller: '#main',
+    start: 'top bottom',    // 1º valor = elemento, 2º = tela
+    end: 'bottom top',
+    scrub: 0.5              // acompanha o scroll nos dois sentidos
+  }
+});
+```
+
+```css
+#page2 h1 { color: #333; }  /* estado "apagado" */
+```
+
+> **Leitura do `start`**: `'top bottom'` = quando o **topo do elemento** encosta no **fundo da tela**. O primeiro valor é sempre o elemento; o segundo, a viewport.
+
+### 4. Sequência de imagens em canvas (#page3) — o efeito "3D" (reconstruído)
+
+**Preparação dos frames**: exportar o vídeo do produto girando em imagens (ex.: EZgif, 25 fps → `frame_001.jpg … frame_067.jpg`; ver Seção 2.3).
+
+```html
+<div id="page3"><canvas></canvas></div>
+```
+
+```js
+const canvas = document.querySelector('#page3 canvas');
+const context = canvas.getContext('2d');
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+window.addEventListener('resize', () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  render();
+});
+
+// Lista de URLs — uma por linha, na ordem dos frames
+function files(index) {
+  const data = `
+    ./frames/frame_001.jpg
+    ./frames/frame_002.jpg
+    ...
+  `;
+  return data.split('\n').map(s => s.trim()).filter(Boolean)[index];
+}
+
+const frameCount = 67;        // = número EXATO de imagens; se for menor, a animação "trava" antes do fim
+const images = [];
+const imageSeq = { frame: 1 };
+
+for (let i = 0; i < frameCount; i++) {
+  const img = new Image();
+  img.src = files(i);
+  images.push(img);           // pré-carrega todos os frames
+}
+
+gsap.to(imageSeq, {
+  frame: frameCount - 1,
+  snap: 'frame',              // só números inteiros (não existe frame 3.7)
+  ease: 'none',               // velocidade linear = proporcional ao scroll
+  scrollTrigger: {
+    trigger: '#page3',
+    scroller: '#main',
+    start: 'top top',
+    end: '250% top',          // quanto maior, mais "lento" o giro
+    scrub: 0.5
+  },
+  onUpdate: render
+});
+
+images[1].onload = render;    // desenha o primeiro frame assim que carregar
+
+function render() {
+  scaleImage(images[imageSeq.frame], context);
+}
+
+// Equivalente ao object-fit: cover, mas para canvas
+function scaleImage(img, ctx) {
+  const c = ctx.canvas;
+  const hRatio = c.width / img.width;
+  const vRatio = c.height / img.height;
+  const ratio = Math.max(hRatio, vRatio);
+  const centerShiftX = (c.width - img.width * ratio) / 2;
+  const centerShiftY = (c.height - img.height * ratio) / 2;
+  ctx.clearRect(0, 0, c.width, c.height);   // apaga o frame anterior (senão "suja")
+  ctx.drawImage(img, 0, 0, img.width, img.height,
+                centerShiftX, centerShiftY, img.width * ratio, img.height * ratio);
+}
+
+// Prende o canvas na tela enquanto a sequência toca
+ScrollTrigger.create({
+  trigger: '#page3',
+  pin: true,
+  scroller: '#main',
+  start: 'top top',
+  end: '250% top'
+});
+```
+
+### 5. Círculos concêntricos (#page7)
+
+```css
+.circle, .circle-inner {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+.circle       { width: 30vw; height: 30vw; background: #6b2fd9; }
+.circle-inner { width: 25vw; height: 25vw; background: #8e5cf0; } /* tom mais claro */
+```
+
+```js
+gsap.to('.circle-inner', {
+  backgroundColor: '#0a3bce',
+  scrollTrigger: { trigger: '.circle', scroller: '#main', start: 'top center', end: 'bottom top', scrub: 0.5 }
+});
+gsap.to('.circle', {
+  scale: 1.5,
+  scrollTrigger: { trigger: '.circle', scroller: '#main', start: 'top center', end: 'bottom top', scrub: 0.5 }
+});
+```
+
+### 6. Underline animado no hover (footer)
+
+```css
+.footer-link { position: relative; }
+.footer-link::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -4px;
+  width: 0; height: 2px;
+  background: #fff;
+  transition: width 0.4s ease;
+}
+.footer-link:hover::after { width: 100%; }
+```
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **"3D" barato** | Não é WebGL — é um vídeo renderizado virado em frames JPG e desenhado no canvas conforme o scroll. Leve, funciona em qualquer navegador |
+| **`frameCount` = nº real de imagens** | Se declarar menos frames do que existem, a animação para no meio; se declarar mais, carrega imagens inexistentes |
+| **`snap: 'frame'` + `ease: 'none'`** | Frames inteiros e velocidade proporcional ao scroll — sem "pulo" nem aceleração artificial |
+| **`clearRect` antes de `drawImage`** | Sem limpar, frames se sobrepõem e o produto fica com "rastro" |
+| **`end` controla a velocidade** | `end: '250% top'` = o giro completo leva 2,5 telas de scroll. Aumente para girar mais devagar |
+| **Proxy obrigatório** | Locomotive + ScrollTrigger só funcionam juntos via `scrollerProxy` e `scroller: '#main'` em cada animação |
+| **Split em `<span>` + `stagger`** | Qualquer texto vira animação palavra-a-palavra; `scrub` faz o efeito reverter ao rolar para cima |
+| **Vídeo de fundo** | Sempre `autoplay loop muted playsinline` + `object-fit: cover` |
