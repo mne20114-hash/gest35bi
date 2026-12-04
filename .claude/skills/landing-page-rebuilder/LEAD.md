@@ -579,3 +579,44 @@ Taxas são do **caso dele**; cada negócio deve medir as suas. Conselho: seja re
 ---
 
 **Fonte**: *"O Guia Completo de Prospecção De Clientes [2025] - (PASSO A PASSO + EXERCÍCIO)" — fyTdt7DV5mI (PT)* — 1 transcrição (auto-gerada), ~22KB. Treinado só pela transcrição (a tela e o documento de objeções não foram vistos). Números (98% mais fácil, faturamento recorrente da agência, 300 e-mails/dia grátis, taxas 10% e 5%) são **declarações do autor, não verificadas**; o funil reverso é o caso dele. Divulgação de mentoria cortada. Seção de aplicação na LP e ressalvas jurídicas são da skill.
+
+---
+
+### 9.10 Claude + Apify com Briefing do Negócio e Filtros de Perfil (complemento da 9.6)
+*Fonte: "Como conectar Claude + Apify e gerar 100 leads qualificados no automático" — Z0VnVbgciXc (Matheus Santos, PT, legenda automática, 11m35s)*
+
+> **Repete a 9.6** (instalar o app, token de API, conector, ativar, testar). Registrado só o que é novo: o **briefing** que guia a busca, os **filtros** e a **abordagem**. O prompt do autor está num link na descrição e **não aparece na legenda**: abaixo, só a descrição das perguntas. Na legenda, "cloud" = Claude e "APIFI/Payfi" = Apify.
+
+#### O que acrescenta
+| Ideia | Detalhe |
+|-------|---------|
+| **Prompt-briefing antes da busca** | Um prompt faz o assistente **perguntar** ao usuário antes de buscar: o que vende, **diferencial**, nicho, **localização**, **porte**, perfil de renda (ex.: acima de R$ 40 mil/mês), mais informações do público, **filtros de exclusão**, **tempo mínimo de atividade**, **quantidade de leads**. Quem não quiser, não responde |
+| **Quanto mais contexto, melhor o lead** | O autor afirma que, sem contexto ("quero leads de fotografia"), a busca é genérica |
+| **Filtros por critério verificável** | Exemplo dele: infoprodutores com mais de ~20 mil seguidores no Instagram **sem site ou com link da bio fraco**; outro teste: médicos para venda de automação. Diz ter conferido que **todos** os retornados batiam com o perfil (teste dele, **não verificado**) |
+| **Saída em tabela** (Excel) | O assistente devolve a planilha |
+| **Custo** | Testou no plano gratuito; estimou **~US$ 0,28 para ~100 leads** (conta aproximada, ele mesmo diz "chute"; na fala também aparece "0,028" por lead, valor inconsistente). **Cobrança por uso e limite mensal** do plano gratuito |
+| **Cuidado com WhatsApp** | Se o contato for **pessoal**, não abordar; se for da **empresa**, Instagram ou e-mail, vale abordar. Evite **spam** |
+| **Abordagem diferente** | Entregar **uma prévia gratuita** (feita com IA em minutos) que gera valor e **convida para reunião/consultoria**, por e-mail ou Direct |
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Briefing completo vira filtro** | Oferta, diferencial, ICP, porte, local e exclusões antes da busca |
+| **Critério verificável** | Seguidores, ausência de site, tempo de atividade: confirmáveis em segundos |
+| **Dor visível = gancho** | "Sem site/LP boa" é um motivo concreto para abordar quem vende LP |
+| **Prévia gratuita antes da reunião** | Mostrar algo pronto abre a conversa melhor que um pitch |
+| **Contato da empresa, não pessoal** | Canal profissional reduz risco e rejeição |
+
+#### Aplicação na reconstrução de LP
+- Para quem **vende a reconstrução de LPs** (agência/freelancer): esta skill faz a **"prévia gratuita"** da abordagem: analisar a LP do prospect e entregar uma versão reconstruída ou um relatório curto como isca. O filtro "sem site ou LP fraca" encontra quem precisa
+- **A LP de destino** do contato: foco em **agendar reunião** (9.9) e mostrar a prévia
+- Entrega opcional: **prompt-briefing** adaptado ao negócio do cliente (campos acima) e **mensagem inicial** que cita a prévia
+
+#### Ressalvas
+- **Custos e limites** do serviço de extração e dos planos do assistente: o autor **não testou** o plano gratuito do assistente; confira antes de depender
+- **LGPD, termos das plataformas, contato frio:** ver 9.2, 9.6 e 9.9. Criar e enviar **prévia sobre o negócio de um terceiro** sem pedir é possível, mas **não use marca ou conteúdo dele de forma que sugira vínculo ou autorização** (alerta da skill)
+- A interface de conectores muda; o autor relata erro na 1ª instalação resolvido **reiniciando o app**
+
+---
+
+**Fonte**: *"Como conectar Claude + Apify e gerar 100 leads qualificados no automático" — Z0VnVbgciXc (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem ver a tela nem o prompt). Resultados (leads conferidos, ~100 leads, custo) são **declarações do autor, não verificadas**. Divulgação e pedidos de inscrição cortados. A aplicação à venda de LPs e os alertas são da skill.
