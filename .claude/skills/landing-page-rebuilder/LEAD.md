@@ -249,3 +249,54 @@ Checklist rápido:
 ---
 
 **Fonte**: *"Como Gerar Leads Ilimitados Para Prospecção Utilizando ChatGPT" — Lo_lYsxWhR0 (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem ver a tela). Sem números de resultado citados. Divulgação de assistente paga e de outras aulas cortada. Alertas de LGPD/termos de uso são da skill.
+
+---
+
+### 9.3 Captar Lead Qualificado: Custo por Venda, Criativo como Segmentação e Análise de Dados
+*Fonte: "Como Captar Leads Qualificados em 2026 (Guia Completo e Atualizado)" — 3tloEGD3tEg (João Lima | Tráfego Pago, PT, legenda automática, 12m25s)*
+
+> Visão de **gestor de tráfego** sobre captação para vendas. Reforça as seções 1 e 7 e a 9.1: aqui o foco é **atrair** o lead certo (anúncio e página), antes de nutrir. Números de mercado e de carteira de clientes são **declarações do autor, não verificadas**. Divulgação de curso e de agência cortada.
+
+#### Tese
+| Ideia | O que o autor diz |
+|-------|-------------------|
+| **Lead pelo lead não faz sentido** | Mil leads e 10 vendas é pior que 200 leads e 20 vendas. Capturar sem qualificar é "rasgar dinheiro" |
+| **O lead ficou mais caro** | Exemplo dele: lead de R$ 2 virou R$ 6; com a mesma verba (R$ 1.000), 500 leads viram ~166. Para ter os mesmos 500, gasta-se R$ 3.000 (R$ 2.000 a mais) |
+| **Causas citadas** | CPM em alta (exemplo: de R$ 5 para R$ 20 a cada mil impressões); novo imposto sobre anúncios da Meta no Brasil (ele cita **12,15%**, **não verificado**); mais concorrência todo ano; atenção dividida (eleição, Copa, feriados) |
+| **Regra 20/80** | ~**20%** do resultado vem da **segmentação do gerenciador** (interesses, públicos, lookalike); ~**80%** vem de **criativos** e **análise de dados**. Proporção é **opinião do autor**, não medida |
+
+#### Como qualificar (segundo o autor)
+1. **Segmentação do gerenciador o mais simples possível**: sem exclusões e ultrassegmentação; vários interesses e públicos personalizados juntos. Mexer pouco aqui
+2. **O criativo é a segmentação**: diga **para quem é** nos **3 primeiros segundos** (vídeo), na **headline** e em destaque na imagem. Exemplos dele: "atenção, pais de crianças de até 5 anos"; "exclusivo para engenheiras e arquitetas". Mesmo assim entra gente fora do perfil, mas é o melhor filtro
+3. **Analise por público e criativo quem vira venda**, não quem dá lead barato
+4. **Evite o público Advantage+ para captar leads**: na experiência dele traz lead barato e raramente qualificado (funcionou em 1 cliente de uma carteira grande; ele cita ~R$ 500–700 mil/mês de mídia). Para outros objetivos, "é outra história". **Depende do momento e da conta**; vale como hipótese a testar
+
+#### Exemplo de análise (do autor)
+| | Público A | Público B |
+|---|-----------|-----------|
+| Custo por lead | R$ 5 | R$ 8 |
+| Conversão lead → venda | 1% | 2,5% (usa 3% na conta) |
+| Custo de 100 leads | R$ 500 | R$ 800 |
+| **Custo por venda** | **R$ 500** | **~R$ 320 (2,5%) ou ~R$ 267 (3%)** |
+
+Conclusão: o público mais caro por lead (B) vence **por venda**. Observação da skill: ele alterna 2,5% e 3% na fala; usei os dois para mostrar o intervalo.
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Meça custo por venda, não por lead** | Confirma a seção 7 ("lead barato que não compra é caro") |
+| **Filtre no anúncio e na página** | A mensagem diz para quem é e para quem não é |
+| **Criativo > segmentação fina** | O texto e a imagem fazem a triagem antes do clique |
+| **Cruze público × criativo × venda** | Só dá para decidir com dado de venda, não de lead |
+| **Qualificação pesa mais com lead caro** | Quanto maior o CPL, menos espaço para lead fraco |
+
+#### Aplicação na reconstrução de LP
+- **Headline e 1ª dobra com o "para quem é"** na primeira linha, igual ao primeiro segundo do vídeo. Repita a **mesma frase do anúncio** (continuidade de mensagem)
+- **Filtro na própria página:** seção "Para quem é / para quem não é" e 2–3 perguntas de qualificação no formulário (seção 3), sem exagerar nos campos
+- **UTM por público e criativo** em todos os links, e o **ID do lead** levado até a venda no CRM, para calcular custo por venda
+- **Taxa de conversão da LP** (seção 7) é a variável que muda a conta do exemplo A × B: melhorar a LP reduz o custo por venda sem mexer no anúncio
+- Entrega sugerida: lista de **3 variações de abertura de criativo** (primeiros 3 segundos) que chamem o público certo da LP
+
+---
+
+**Fonte**: *"Como Captar Leads Qualificados em 2026 (Guia Completo e Atualizado)" — 3tloEGD3tEg (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição. Números (CPL R$ 2→6, CPM R$ 5→20, imposto 12,15%, 20/80, verba da carteira, resultado do Advantage+) são **declarações do autor, não verificadas**. A tabela A × B é exemplo hipotético dele. A divisão entre 2,5% e 3% é da fala. Divulgação de curso e de agência cortada.
