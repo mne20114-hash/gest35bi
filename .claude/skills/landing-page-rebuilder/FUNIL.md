@@ -371,3 +371,96 @@ Depois de desenhar o processo no papel, dê **um passo além**: para cada etapa,
 ---
 
 **Fonte**: *"Funil de Vendas na Prática: como estruturar um processo que vende todo dia" — 9Suilg7SufY (PT)* — 1 transcrição (auto-gerada), ~5KB. Treinado só pela transcrição (sem imagens). Em grande parte repete o 8.2; foram registradas só as ideias novas. A tabela de exemplos de critérios é sugestão da skill.
+
+---
+
+### 8.5 O Funil Low Ticket Mais Fácil: 1 Criativo + 1 Página de Vendas + Produto Barato (Leandro Ladeira)
+*Fonte: "O Funil LOW TICKET Mais Fácil (Vende Há 7 Anos) | Leandro Ladeira" — b2rMw4GblwA (Hotmart, PT, legenda automática, 20m33s)*
+
+> Palestra de evento. O trecho de **high ticket** (convidar para uma aula pelo WhatsApp, sem página nem anúncio) **foi cortado**: o vídeo termina no começo dessa parte, com uma chamada da produtora para o próximo vídeo. Aqui só há conteúdo sólido sobre **low ticket**. Resultados e números de alunos são **declarações do palestrante**, não verificados.
+
+#### Contexto de mercado (como ele apresenta)
+- Era da **velocidade**, não da intensidade: ele diz ter criado neste ano mais cursos/produtos do que nos 4 anos anteriores
+- O mercado está indo **para os extremos**: menos cursos de R$ 300 a 2.000 (ainda a maior parte do faturamento da plataforma), **mais low ticket e mais high ticket**
+- **Referência de comportamento:** criar um produto e **colocar para vender no mesmo dia** (a "técnica da Lu Santana")
+- **Tese "ser burro é vantagem":** o otimista que age vence o analítico que faz contas e desiste; **simplicidade** (funil "para burro") sustenta o negócio há 7 anos
+
+#### O funil (3 peças)
+```
+Criativo (anúncio) → Página de vendas → Compra
+```
+É "o funil mais fácil do mundo": **um criativo, uma página de vendas e o produto low ticket**. Sem funil elaborado (ver 8.1).
+
+#### 1. Produto low ticket
+- Exemplos: **planilha**, **mapa mental** (ex.: apostila de concurso transformada em mapa mental, que gera faturamento alto segundo ele), apostila, template
+- **Prefira o formato simples ao sofisticado:** uma aluna trocou a planilha por um aplicativo "mirabolante" e as vendas pararam; voltou à planilha e voltaram. "Nerds gostam do app, o mercado compra a planilha"
+
+#### 2. Criativo
+- **Criativo = ângulo.** A primeira decisão é o ângulo, não o formato. Ângulos citados (todos produzidos com **IA**):
+  | Ângulo | Ideia |
+  |--------|-------|
+  | **Objeto estranho** | Imagem inusitada que intriga |
+  | **Jogo dos 7 erros** | Interação visual |
+  | **Fofinho** | Apelo emocional forte (ex.: filhotes) |
+  | **Mental negativo** | Gatilho de dor/perda |
+  | **Surreal** | Exagero visual (ex.: stories "10×") |
+  | **UGC** | Estilo conteúdo de usuário |
+  | **Jeito errado × certo** | Comparação |
+  | **Notícia** | Formato jornalístico |
+  | **Checklist de comparação** | Lista visual |
+  | **Meme** | Ex.: "inveja" de quem chega antes do amigo |
+  | **Exagero / Quadrinhos** | Estilo ilustrado |
+  | **Autoridade** | "O curso que mais vende há X anos" |
+  | **"Leia a legenda"** | A imagem convida a ler o texto (ex.: "você está mais doente que seus pacientes de tanto plantão. Você pode ir pro digital") |
+- **"Criativo de IA não converte" é mito**, segundo ele: mostra criativos de IA vendendo desde o primeiro dia, com ROI
+- **Criativo em vídeo:** fazer **quebra de padrão** nos primeiros segundos (algo visual inesperado) e **depois explicar o que você vende**. Exemplo: um pé ("pack do pezinho") + "se não der certo vou aprender a ganhar dinheiro com produtos digitais"
+- **O começo do criativo decide o projeto.** Não comece com "**oi, gente**". Exemplo contado: um criativo estava fraco (faturou ~R$ 2.000) até trocar a abertura por **um padrão visual** (um doce de leite sendo comido), e passou a faturar ~R$ 20.000
+- **Explique o produto no próprio criativo:** o Érico "não entendeu" o produto até ela dizer "é para quem tem barriguinha saliente igual à sua"; depois: **R$ 2.000 investidos → 75 vendas → R$ 37.000** (números dele)
+- **Você não precisa atuar bem:** encenação simples funciona (aluna que ensina cachorro a passear sem latir, com **encenação** das vizinhas fofocando). Um criativo animado "difícil e trabalhoso" não é recomendado
+- Estratégia de lançamento citada: **evento pago de R$ 97** em que "a pessoa te paga para virar um lead qualificado" (lançamento pago, 3 dias, 10h–18h, com material didático e planilhas)
+
+#### 3. Página de vendas (por tipo de produto)
+| Produto | O que a página precisa |
+|---------|------------------------|
+| **Planilha / ferramenta / software / app** | **Vídeo curto (≈2 min) de demonstração**, **headline simples**, alguns pontos de curiosidade e **mostrar como é barato**. Não precisa de VSL mirabolante |
+| **Evento** | Explica que "você cria seu produto em 3 dias" e o participante sai vendendo. Página funcional: ele diz ter vendido **mais de 19 mil ingressos** com ela, mesmo com crítica de terceiros |
+| **Produto educacional (ex.: aprender a "dropar" no surf)** | **"Dor espelhada":** texto que faz a pessoa **imaginar a si mesma tentando e falhando**. "Você precisa fazer a pessoa **sentir** para comprar, mesmo sendo barato" |
+| **Utilitário/óbvio** | Não precisa fazer sentir; o público já sabe que precisa (ex.: faca) |
+
+- **Caso do vídeo de demonstração:** um aluno que ensina a decorar a "lei seca" por app **não tinha mostrado o app na página**; ao incluir um vídeo de 2 min, passou de ~R$ 25 mil/dia para mais de R$ 80 mil/dia (declaração do palestrante)
+- **Erro de promessa sem explicação:** "Faça seu filho obedecer de primeira, sem gritar", por R$ 39, sem explicar **como**. Faltou **o mecanismo**
+- **Botão de compra na primeira dobra:** para produto educacional **não é obrigatório**; "quem diz que precisa deve vender faca" (produto óbvio)
+
+#### 4. Tráfego (Meta Ads), versão simples
+1. **Configurar a conta** (6 passos; a Hotmart fornece o passo a passo)
+2. **Instalar o pixel e integrar à plataforma de vendas**: é "copiar e colar"; o pixel é quem precisa ser inteligente, você não
+3. **Subir a campanha do jeito mais fácil**, sem "escala baiana" nem estruturas complexas: "não ensino a melhor, ensino a que você vai conseguir fazer; vende igual à complicada"
+4. **Subir 10 criativos** (volume de ângulos)
+- Exemplo de início: uma aluna investiu **R$ 160/dia**, fez os primeiros R$ 3.000, escalou até ~R$ 23 mil/dia em poucos dias; outra, com **817 seguidores**, faturou R$ 100.000. Mensagem: **não precisa de seguidor, precisa de anúncio**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Funil mínimo** | Criativo + página de vendas + produto barato; nada de funil elaborado no início |
+| **Ângulo antes de formato** | Defina o ângulo do criativo (dor, curiosidade, comparação, humor, autoridade) |
+| **Teste volume de ângulos** | ~10 criativos por campanha |
+| **Quebra de padrão nos primeiros segundos** | Visual inesperado primeiro; explicação do produto depois; nunca "oi, gente" |
+| **Explique o produto no criativo** | Quem vê precisa entender para quem é e o que resolve |
+| **Simples vence sofisticado** | Planilha > app; encenação simples > produção complexa |
+| **Demonstração em vídeo na página (ferramentas/apps)** | Vídeo curto + headline simples + preço baixo visível |
+| **Dor espelhada em produto educacional** | A página faz o leitor sentir o problema; promessa sem mecanismo não converte |
+| **Botão na primeira dobra depende do produto** | Óbvio/utilitário: sim; educacional: deixe a dor trabalhar |
+| **Pixel + campanha simples** | Configurar, integrar, subir, voltar a olhar os números |
+| **Agir rápido** | Criar, colocar para vender no mesmo dia; ajustar depois com dado |
+
+#### Aplicação na reconstrução de LP
+- **Classifique o produto** (utilitário/ferramenta × educacional × evento) e escolha o modelo de página da tabela
+- **Ferramenta/app/planilha:** hero com **headline simples + vídeo de demonstração (~2 min) + preço baixo + CTA**
+- **Educacional:** abra com a **dor espelhada**; explique o **mecanismo** antes do preço
+- **Evento:** promessa concreta de resultado ("crie seu produto em 3 dias"), prova e ingresso barato
+- **Coerência anúncio → página:** repita o **ângulo do criativo** no hero para não quebrar a promessa (seção 5)
+- Liste na entrega: **ângulos de criativo sugeridos (≥ 5)**, evento do pixel (compra) e a integração com a plataforma de vendas
+
+---
+
+**Fonte**: *"O Funil LOW TICKET Mais Fácil (Vende Há 7 Anos) | Leandro Ladeira" — b2rMw4GblwA (PT)* — 1 transcrição (auto-gerada), ~20KB. Treinado só pela transcrição (sem imagens dos slides e dos criativos). A parte de **high ticket** foi cortada no vídeo e **não foi treinada**. Números de faturamento e casos de alunos são **declarações do palestrante**. Trechos de prova social, humor e divulgação de evento foram resumidos ou omitidos; linguagem de palco foi neutralizada.
