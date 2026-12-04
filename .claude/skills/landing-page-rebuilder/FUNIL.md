@@ -255,3 +255,64 @@ Não saia "esbaforido" resolvendo a primeira objeção; toda objeção resolvida
 ---
 
 **Fonte**: *"Como criar um FUNIL DE VENDAS para VENDER MUITO MAIS | VENDE-C" — n-uRU6hmlhg (PT)* — 1 transcrição (auto-gerada), ~11KB. Treinado só pela transcrição (sem imagens). Estatísticas (80% após o 5º contato; "à frente de 90%") são **declarações do autor**. A cadência D0/D1/D3/D5 e os itens de "aplicação na LP" são sugestões da skill, não do vídeo.
+
+---
+
+### 8.3 Funil em 3 Camadas: Topo = Promessa (Lide), Meio = Explicação (Mecanismo), Fundo = Oferta
+*Fonte: "FUNIL DE VENDAS" — Vxr1GiYqCn4 (Conrado Adolpho, PT, legenda automática, 10m01s)*
+
+> Vídeo curto cuja legenda automática tem **muitas falhas** (palavras trocadas, trechos truncados). O esqueleto abaixo é o que se sustenta com segurança; detalhes do exemplo estão marcados como aproximados.
+
+#### Modelo central
+Pessoas **fora** do funil (navegando, buscando) entram quando veem uma **comunicação** (anúncio, banner, post). Cada camada tem **uma pergunta** que o visitante precisa responder "sim" para avançar:
+
+| Camada | Função da comunicação | Pergunta que o visitante faz | Ação que faz avançar |
+|--------|----------------------|------------------------------|----------------------|
+| **Topo** | **Promessa / "Lide"** (o início da comunicação): mostrar a **oportunidade**, só aventar | "Quero saber mais?" | Clicar, ver o vídeo, deixar e-mail/WhatsApp |
+| **Meio** | **Explicação / mecanismo**: como funciona, quebra objeções, valoriza o produto | "Isso é para mim?" | Aceitar ouvir a oferta |
+| **Fundo** | **Oferta**: produto, preço, condição especial, escassez | "Quero comprar?" | Comprar |
+
+- **Topo é simples de propósito:** explique **pouco**; algumas comunicações de topo nem explicam, só **reforçam a promessa**
+- **Página do topo:** pode pedir e-mail, WhatsApp ou endereço; ou **não pedir nada** (vídeo, conteúdo), o que é mais "frio" mas ainda dá informação. Quem assistiu 3m30s de um vídeo de 4 min já está dentro do funil
+- **Passar de camada exige uma ação do visitante** ("quero saber mais"): desenhe um convite claro para ela ("deixe seu e-mail e receba o infográfico", "ligue para um consultor", "quer saber como funciona?")
+- **Fundo:** é onde a oferta aparece; o autor diz que é onde está "o maior mercado" (quem já está pronto)
+
+#### As 3 grandes fases operacionais
+| Fase | O que é | Exemplo |
+|------|---------|---------|
+| **Atração** | Juntar as pessoas no funil | Anúncios |
+| **Relacionamento** | Explicar, engajar, aquecer | Conteúdo, mecanismo, e-mails/WhatsApp |
+| **Conversão** | Vender | Oferta, página de vendas, mesa de vendas |
+Ordem: **atrair → relacionar → vender**.
+
+#### Exemplo usado: "palestra beneficente" (resumo aproximado)
+| Camada | Comunicação |
+|--------|-------------|
+| **Topo (anúncio)** | Só aventa a oportunidade: "gerar de R$ 10 a 50 mil em uma semana". **Não** diz como (nem "palestra") |
+| **Meio (explicação)** | Convite para saber mais → explica o **mecanismo**: reunir ~20 a 60 pessoas num local (evento grátis na rede social, convite a amigos e amigos de amigos), 1h30: **~30 min de conteúdo (problema → solução, sem falar do produto)**, depois um **pitch de vendas** |
+| **Fundo (oferta)** | Apresentação do produto com **oferta especial, exclusiva e com escassez** + **mesa de vendas** |
+- **Dica de naming:** "**beneficente**" em vez de "gratuita": o autor afirma que as pessoas valorizam mais, e continua sendo barata
+- **Conteúdo do meio:** problema → solução, **antes** do produto (a solução "dieta boa", depois o produto que a entrega)
+- **Exposição de preço:** sempre mostrar o **preço real** e a oferta especial com **escassez** naquele momento
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Uma pergunta por camada** | "Quero saber mais?" → "É para mim?" → "Quero comprar?" |
+| **Topo só promete** | A comunicação inicial aventa a oportunidade; não despeja explicação |
+| **Cada passo exige uma ação** | Convite explícito para avançar (clicar, deixar contato, aceitar ouvir) |
+| **Explicação = mecanismo** | O meio mostra **como** a promessa se cumpre e quebra objeções |
+| **Conteúdo antes do produto** | Problema → solução primeiro; o produto entra como a forma de chegar à solução |
+| **Oferta com escassez e preço real** | Condição especial e clara no fundo |
+| **Atrair → relacionar → converter** | Todo funil tem as 3 fases; não pule o relacionamento quando o público é frio |
+| **Nomeação importa** | "Beneficente" vs. "gratuita": o rótulo altera o valor percebido |
+
+#### Aplicação na reconstrução de LP
+- **Posicione a LP na camada certa** (seção 1): se for **topo**, a página **promete** e pede **um** passo pequeno; se for **meio**, explica o **mecanismo** e responde "é para mim?"; se for **fundo**, vai direto à **oferta** com preço e escassez
+- **Hero = promessa (lide)**; **seção seguinte = mecanismo**; **seção final = oferta** (reforça a estrutura de SALES.md)
+- **CTA de transição** em cada camada, com linguagem de "quero saber mais" no topo e de "quero comprar" no fundo
+- Ao reconstruir, **não misture** as três camadas na mesma página fria (promessa + mecanismo + oferta completa sem aquecimento), a menos que o público já esteja pronto
+
+---
+
+**Fonte**: *"FUNIL DE VENDAS" — Vxr1GiYqCn4 (PT)* — 1 transcrição (auto-gerada, qualidade baixa), ~8KB. Treinado só pela transcrição (sem imagens). Números do exemplo (R$ 10 a 50 mil, 20 a 60 pessoas) são **ilustrações do autor**, não verificadas. A divulgação de consultoria no fim foi omitida.
