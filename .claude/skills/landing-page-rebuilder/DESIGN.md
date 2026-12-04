@@ -198,3 +198,223 @@ document.querySelectorAll('.card-3d').forEach(card => {
 - [ ] Nenhum elemento sem `border-radius` (mínimo 8px)
 - [ ] Sombras em camadas (`--depth-1/2/3`) — nunca só `box-shadow: 0 2px 4px`
 - [ ] Imagens com `loading="lazy"` e `aspect-ratio` definido
+
+---
+
+## 2. Treinamento — Vídeos de Referência
+
+### 2.1 Workflow: Sites Animados com Claude AI
+*Fonte: "COMO CRIAR SITES ANIMADOS COM CLAUDE" — hCD7HhpszfA*
+
+#### O problema padrão
+Quando você pede um site ao Claude sem referências, ele entrega algo com "cara de ar" — layout genérico, sem personalidade, animações ausentes ou inconsistentes.
+
+#### Os 3 recursos que transformam o resultado
+
+**1. motionsites.ai** — biblioteca de heroes prontos com prompt copiável
+- Acesse → filtre por "Hero" + "Popular" + "Gratuito"
+- Escolha o hero que encaixa na proposta visual do produto
+- Copie o prompt gerado pelo site
+
+**2. pinstech.app** — referências visuais com acesso ao Figma
+- Similar ao motionsites.ai, mas com arquivo Figma editável
+- Permite copiar partes específicas e adaptar ao projeto
+
+**3. Banco de animações CSS/JS** (referência criada pelo autor)
+- 60+ animações prontas em CSS e JS
+- O Claude usa como cardápio para escolher o que combina com cada seção
+
+#### Prompt estruturado para Claude
+
+```
+Utilize essa animação de Hero como referência para a primeira dobra da minha página [colar código do hero].
+
+Além disso, utilize as animações do banco de referência abaixo para complementar todas as outras seções. 
+Escolha animações que combinem com o estilo do site e a proposta do produto.
+Desejo que a experiência seja fluida — o usuário deve ter a sensação de que está rolando um site contínuo, sem quebras.
+Ao aplicar o hero, combine a identidade visual ao componente, mantendo coerência em cores, tipografia e espaçamento.
+
+[URL ou código do banco de animações]
+[Código/link do site já existente]
+```
+
+**Resultado esperado com esse workflow:**
+- Mouse tracking no hero
+- Hover effects em todos os CTAs
+- Scroll-triggered animations por seção
+- Cards com parallax no mouseover
+- Logo carousel com hover
+- Letter-reveal on scroll
+- Before/after comparison animation
+- Menu color-swap ao cruzar seção escura→clara
+- Pricing toggle animado
+- Interatividade em elementos funcionais (checkboxes, aprovações)
+
+#### Princípio do autor
+> "A maior habilidade que você precisa ter é conseguir entender quais são as ideias que vão combinar dentro do seu site, que vai trazer a ideia para o cliente de que você teve cuidado e pensou muito bem em como casar as ideias para gerar fluidez."
+
+#### Impacto no preço percebido
+| Versão | Aparência | Preço que o cliente aceita |
+|--------|-----------|---------------------------|
+| Sem referência | Página branca genérica | ~R$ 500 |
+| Com hero + banco de animações | Fluido, premium, responsivo | R$ 2.000–2.500 |
+
+---
+
+### 2.2 Integração 3D com Spline + HTML/CSS
+*Fonte: "Build a Stunning 3D Website with HTML, CSS & Spline" — oskiEydAaok*
+
+#### O que é Spline
+Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3D avançada. Permite criar, animar e exportar objetos 3D com interatividade (cursor tracking, rotação, etc.) direto para a web.
+
+#### Fluxo de integração
+
+```
+1. spline.design → criar conta grátis
+2. Sidebar → Community → escolher objeto 3D
+3. Clicar em Remix → customizar (ou usar pronto)
+4. Play → Export → Public URL → Viewer
+5. Copiar o embed code (spline-viewer + script)
+6. Colar no HTML antes do </body>
+```
+
+**Embed code gerado:**
+```html
+<!-- No <head> ou antes de </body> -->
+<script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+
+<!-- No <body> -->
+<spline-viewer url="https://prod.spline.design/SEU-ID/scene.splinecode"></spline-viewer>
+```
+
+#### Posicionamento do objeto 3D
+
+```css
+.robot-3d {
+  position: absolute;
+  top: 0;
+  right: -20%; /* leve overflow para esconder logo do plano gratuito */
+  z-index: 1;
+}
+```
+
+#### Responsividade do 3D
+
+```css
+/* Tablet */
+@media (max-width: 1300px) {
+  .robot-3d {
+    transform: scale(0.8);
+    margin-top: -20%;
+    right: 2%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .robot-3d {
+    transform: scale(0.6);
+    right: -10%;
+    top: auto;
+    bottom: 0;
+  }
+}
+```
+
+#### Efeito de fundo: gradient + glow
+
+```html
+<img class="image-gradient" src="gradient.png" alt="">
+<div class="layer-blur"></div>
+```
+
+```css
+.image-gradient {
+  position: absolute;
+  top: 0;
+  right: 0;
+  opacity: 0.5;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.layer-blur {
+  position: absolute;
+  top: 20%;
+  right: 0;
+  width: 30rem;
+  height: 0;
+  box-shadow: 0 0 120px 80px rgba(120, 60, 255, 0.3);
+  rotate: 30deg;
+  z-index: -1;
+}
+```
+
+#### Badge/tag com gradiente animado
+
+```css
+.tag-box {
+  position: relative;
+  width: 18rem;
+  height: 2.5rem;
+  border-radius: 50px;
+  background: linear-gradient(to right, #7c3aed, #3b82f6, #7c3aed);
+  background-size: 200%;
+  animation: gradient-animation 2.5s linear infinite;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+}
+
+.tag {
+  position: absolute;
+  inset: 3px;
+  background: #000;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.5s ease;
+  cursor: pointer;
+}
+
+.tag:hover { color: #7c3aed; }
+
+@keyframes gradient-animation {
+  to { background-position: 200%; }
+}
+```
+
+#### AOS (Animate On Scroll) — setup rápido
+
+```html
+<!-- No <head> -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+<!-- Antes de </body> -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>AOS.init();</script>
+```
+
+**Uso nos elementos:**
+```html
+<h1 data-aos="fade-down" data-aos-duration="1500">Título</h1>
+<nav>
+  <a data-aos="fade-down" data-aos-duration="1500">Link 1</a>
+  <a data-aos="fade-down" data-aos-duration="2000">Link 2</a>  <!-- +500ms cascata -->
+  <a data-aos="fade-down" data-aos-duration="2500">Link 3</a>
+</nav>
+<div data-aos="fade-zoom-in" data-aos-duration="1500">Hero content</div>
+<spline-viewer data-aos="fade-zoom-in" data-aos-duration="2000"></spline-viewer>
+```
+
+**Gotcha importante — z-index e hover:**
+```css
+/* ERRADO: aplica z-index no header inteiro → bloqueia hover nos links abaixo */
+header { z-index: 999; }
+
+/* CORRETO: aplica somente nos elementos que precisam ficar acima */
+nav a, .btn-signin { z-index: 999; position: relative; }
+```
+
+---
+
+**Fontes**: *"COMO CRIAR SITES ANIMADOS COM CLAUDE" (hCD7HhpszfA, PT)* + *"Build a Stunning 3D Website with HTML, CSS & Spline" (oskiEydAaok, EN)* — 2 transcrições, ~36KB processados.
