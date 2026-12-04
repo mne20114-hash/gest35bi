@@ -206,7 +206,7 @@ document.querySelectorAll('.card-3d').forEach(card => {
 
 ## 3. Treinamento — Vídeos de Referência
 
-### 3.1 Workflow: Sites Animados com Claude AI
+#### 3.1 Workflow: Sites Animados com Claude AI
 *Fonte: "COMO CRIAR SITES ANIMADOS COM CLAUDE" — hCD7HhpszfA*
 
 ### O problema padrão
@@ -264,7 +264,7 @@ Ao aplicar o hero, combine a identidade visual ao componente, mantendo coerênci
 
 ---
 
-### 3.2 Integração 3D com Spline + HTML/CSS
+#### 3.2 Integração 3D com Spline + HTML/CSS
 *Fonte: "Build a Stunning 3D Website with HTML, CSS & Spline" — oskiEydAaok*
 
 ### O que é Spline
@@ -424,7 +424,7 @@ nav a, .btn-signin { z-index: 999; position: relative; }
 
 ---
 
-### 3.3 Site de Produto 3D com Scroll Animation + IA
+#### 3.3 Site de Produto 3D com Scroll Animation + IA
 *Fonte: "I Built an Animated Product Website in 10 Minutes using AI" — krBzfkpFPP8*
 
 ### O resultado esperado
@@ -510,7 +510,7 @@ npm run build
 
 ---
 
-### 3.4 Parallax 3D com Mouse (Multi-camadas)
+#### 3.4 Parallax 3D com Mouse (Multi-camadas)
 *Fonte: "This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c*
 
 ### O que é e por que usar
