@@ -1922,3 +1922,107 @@ Alternativas equivalentes: Netlify (3.3) ou qualquer hospedagem estática.
 ---
 
 **Fonte**: *"Master Creative Frontend in 2 Hours with React, Three.js & GSAP" — DEeaT6FxEws (EN)* — 1 transcrição (auto-gerada), ~123KB lida por inteiro. Treinado só pela transcrição (sem frames). Valores de posição/intensidade da iluminação, nomes de arquivos e trechos de código são reconstruídos da fala do autor: confira no repositório/kit do autor se precisar de fidelidade exata. Trechos de patrocinadores (hospedagem, ferramenta de revisão de código, IDE) foram omitidos.
+
+---
+
+## 3.11 Hero 3D Cinematográfico com Claude Code: Imagem → GLB → Prompt de Cena → Som → Testes com IA
+*Fonte: "How to Built a Cinematic 3D Website with Claude Code & Three.js" — uQ_nqJSrZ_s (MiladiCode, legenda automática em PT, 14m04s)*
+
+> Fluxo ponta a ponta de um site de visualização arquitetônica ("Forma Studio"): hero 3D com **5 movimentos de câmera guiados pelo scroll**, parallax pelo cursor, efeito de "inspeção" no hover, seções com revelação por scroll, **música/efeitos sonoros** e, no fim, **bateria de testes automatizados** com agente. Complementa a 3.9 (GLB + Three.js) com a parte de **prompt de cena, assets por MCP, som e QA**.
+
+### Pipeline
+**1. Referência visual**
+- Inspiração em **Awwwards** ou **Pinterest**. No exemplo: um edifício asiático tradicional, que vira o ambiente 3D do hero
+- Alternativa a gerar: baixar um modelo pronto (ex.: **Sketchfab**). O autor não achou o visual e gerou o dele
+- Abra uma **pasta de projeto nova** no Claude Code (qualquer IDE/agente serve; o processo é o mesmo)
+
+**2. Isolar o objeto (gerador de imagem)**
+- Suba a referência e peça: *"extraia este edifício tradicional, mantenha o edifício inteiro visível e apague todos os outros elementos e o fundo"*
+- Escolha modelo, proporção e resolução; gere. O resultado é o objeto isolado e em alta qualidade
+- Ferramenta usada (a legenda grafa "Hexfield", que pelo contexto parece ser um gerador de imagem/vídeo/áudio com MCP e CLI): é a mesma que depois gera imagens, vídeos, efeitos sonoros e música dentro do agente
+
+**3. Imagem → modelo 3D (GLB)**
+- Gerador de 3D por imagem (a legenda grafa "Trepo"; pelo contexto, um serviço de imagem-para-3D com opção de topologia limpa). Teste é grátis, **exportar exige assinatura**
+- Opções: *melhor qualidade* vs. **topologia limpa** (escolhida) → Gerar → botão **Texture** → exportar em **GLB**
+- Mova o `.glb` para a **pasta do projeto**, para o agente poder abri-lo
+
+**4. Prompt 1: hero (um único prompt grande)**
+O autor entrega o prompt completo na descrição; estrutura, pelo que descreve:
+```
+Build ONLY an interactive, cinematic 3D hero for [MARCA], a premium [SEGMENTO] studio.
+Find the building GLB in the project folder; preserve its architecture,
+materials and the existing snow. Use Three.js / Blender / suitable tools,
+and take creative liberties on finishing details.
+
+3D environment: water with reflections, falling snow, lighting, overall atmosphere.
+Camera: 5 scroll-triggered camera transitions (one full camera move per scroll
+gesture, each showing the building from a different angle, with the title and
+supporting info updating). Smooth cursor-driven camera parallax.
+Hover: interactive "inspection" effect on the building revealing part of the structure.
+UI: expressive typography, specific words in italic + accent color, refined wordmark,
+animated nav hover states, a translucent "views" panel across all 5 stages.
+Make the hero responsive across screen sizes.
+```
+- **Modelo mais forte + esforço máximo** (o autor usa o modelo de topo do Claude Code com *effort = max*, por ser tarefa exigente)
+- O agente quebra em ~7 etapas: inspecionar a pasta e o GLB (geometria/materiais), configurar Three.js, construir cena, UI, animações, efeitos finais. Entrega em poucos minutos
+
+**5. Prompt 2: seções restantes + rodapé + som**
+- **Nova referência em vídeo:** grave a tela de um site de referência rolando (o autor achou em um showcase de sites premiados). Pontos que gostou: a imagem arquitetônica **se revela progressivamente** e o desenho da planta **aparece camada por camada** no scroll
+- **Conectar o gerador de assets ao agente (MCP/CLI):** painel → seção MCP → copiar o *prompt de configuração* → colar no Claude Code. Ele instala a CLI globalmente, pede login e autorização do dispositivo; depois confirma "pronto para usar". Use esforço baixo nessa etapa
+- Anexe a gravação e envie o prompt 2:
+```
+Extend the current [MARCA] site with two distinct sections and a polished footer.
+Preserve the finished hero and its five camera stages.
+Analyze the attached recording for its animation techniques, especially the
+top-down architectural reveal and the floor plan that assembles progressively on scroll.
+Create ORIGINAL compositions and assets that fit our winter atmosphere, navy palette,
+icy-cyan accents, warm architectural materials and editorial typography.
+[descrição das 2 seções: estrutura, atmosfera, design]
+[geração de assets via MCP] [som e interações] [rodapé] [verificações finais]
+```
+- Esforço **alto** nessa etapa
+
+**6. Resultado**
+- Música de fundo atmosférica, **sons sutis de hover** e **som de transição** entre os 5 estágios da câmera
+- Seção 1: "atmosfera estruturada", título grande + revelação arquitetônica guiada por scroll
+- Seção 2: sequência de scroll em que camadas do desenho arquitetônico surgem com descrições e SFX
+- Rodapé simples para fechar
+
+### QA com agente: testes automatizados antes de lançar
+Ferramenta usada: **TestSprite** (plataforma de testes por IA com plano grátis, MCP e CLI; patrocinadora do vídeo, e a legenda grafa "Test Sprite/TestRrite"). Fluxo:
+1. **Instalar a CLI** e **configurar** (escolher a ferramenta de IA = Claude Code; **criar uma API key** no painel e colar no terminal)
+2. **Prompt ao agente:** `Use the TestSprite CLI to test this project and fix what fails. Please run 20 front-end tests.` (esforço médio)
+3. O agente: verifica a CLI → cria o projeto de teste + 20 testes de front-end → executa → inspeciona falhas → corrige → **reexecuta** só os afetados
+4. No painel: gravação da sessão do navegador de cada teste, erro reportado, explicação da falha, **prompt de correção sugerido**, código do teste gerado
+- Resultado do vídeo: começou com **11 falhas, 3 aprovados, 1 bloqueado**; foi para 10 → 6 → 5 → 3 → 2 → **0 falhas, 20/20 aprovados**
+- Exemplo de falha: o botão "Explorar a estrutura" clicava e a resposta esperada não aparecia; exemplo de aprovado: linha de copyright do rodapé
+- Extras: **GitHub Action** (roda testes em push/PR e posta o resultado no PR), **Fontes** (anexar requisitos/specs ou deixar o agente explorar o site), **Insights** (taxa de aprovação, problemas abertos, regressões)
+- Alternativa: se o site já está no ar, dá para só informar a URL e escolher teste de UI (front-end) ou de API (back-end)
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Comece de uma referência visual** | Awwwards/Pinterest; um bom ponto de partida vale mais que prompt genérico |
+| **Isolar o objeto antes de modelar** | "Extraia só o objeto, apague o fundo" dá ao gerador 3D uma entrada limpa |
+| **Topologia limpa para web** | Malha leve e limpa, exportada em GLB e já texturizada |
+| **Um prompt completo, não vários pequenos** | Propósito + ambiente + câmera + interação + UI + responsivo no mesmo prompt |
+| **Preservar o que já existe** | "Preserve o hero e os 5 estágios" evita regressão ao estender o site |
+| **Câmera narrada pelo scroll** | 1 gesto = 1 movimento de câmera completo; título e info atualizam junto |
+| **Parallax pelo cursor + hover de inspeção** | A cena responde ao mouse, o que dá sensação de produto "vivo" |
+| **Peça composições ORIGINAIS a partir de referência em vídeo** | O agente analisa a técnica (revelação por camadas) e recria com a identidade da marca |
+| **Som como camada de acabamento** | Música ambiente + SFX de hover e de transição; combinam com o clima visual |
+| **Agente com acesso direto aos geradores (MCP/CLI)** | Imagens, vídeo, SFX e música gerados dentro do fluxo, sem exportar e importar à mão |
+| **Esforço do modelo por etapa** | Máximo na cena 3D; alto na extensão; baixo na configuração; médio nos testes |
+| **Testar antes de publicar** | Visual bonito pode esconder interação quebrada; 20 testes de front-end + correção automática |
+| **Fechar o ciclo falha → correção → reteste** | Agente lê o relatório, corrige e reexecuta só o que mudou |
+
+### Quando usar na landing page rebuilder
+- Marcas de **alto valor percebido** (arquitetura, imobiliário de luxo, hotelaria, produtos premium) em que o clima visual vende
+- Quando o cliente fornece **uma foto/objeto** e quer um hero cinematográfico: siga imagem isolada → GLB → prompt único
+- **Sempre** inclua o passo de QA (testes de interação + responsivo) antes de entregar uma LP com 3D/scroll complexo
+- Cuidados: peso do GLB e dos áudios (autoplay de som é bloqueado pelo navegador: comece mudo/com botão de som), fallback em imagem no mobile, e `prefers-reduced-motion`
+
+---
+
+**Fonte**: *"How to Built a Cinematic 3D Website with Claude Code & Three.js" — uQ_nqJSrZ_s (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem frames). Os prompts completos ficam na descrição do vídeo, por isso os blocos acima são reconstruídos pela fala do autor. Nomes de ferramentas aparecem distorcidos na legenda; foram identificados pelo contexto e marcados como tal.
