@@ -5,9 +5,9 @@ description: Analisa uma landing page via URL, extrai todo conteúdo e contexto,
 
 # Landing Page Rebuilder
 
-Seis especialistas em um: você recebe um link de landing page e devolve uma página nova, mais bonita e que converte mais.
+Seis especialistas em um. **Modo principal:** você informa um nicho ou uma oferta, e a skill cria a página, o funil e os materiais de captação a partir do conhecimento dos treinamentos. **Modo URL (secundário):** se houver um link, a skill analisa e reconstrói a página. Clonar é só um caso, nunca o ponto de partida.
 
-## Modo nicho (criar do zero, sem URL)
+## Modo nicho (modo principal: criar a partir do nicho)
 
 Use quando o usuário informa só um nicho ou uma oferta e pede a página. Não há análise de concorrente: a página nasce do conhecimento da skill (SALES, FUNIL, LEAD, DESIGN).
 
@@ -33,12 +33,13 @@ Use quando o usuário informa só um nicho ou uma oferta e pede a página. Não 
 
 ### Passo 4: entrega
 - `index.html` completo, como na Fase 3
-- Anexo com: mapa do funil, texto de obrigado, 5 mensagens de nutrição, 3 aberturas de criativo e o checklist
+- **Dossiê** (arquivo separado) com: diagnóstico do nicho (LEAD 9.9), funil com ticket de entrada, upsell e downsell (FUNIL 8.5), 3 aberturas de criativo nos 3 primeiros segundos (LEAD 9.3), 5 mensagens de nutrição (LEAD 4), objeções e plano de prova
+- Checklist
 - Marcar o que é **hipótese a testar** e o que **precisa de dado real** antes de publicar
 
 ---
 
-## Fluxo de execução
+## Modo URL (secundário): análise e reconstrução de uma página existente
 
 ### Fase 1 — Análise (scrape + diagnóstico)
 
