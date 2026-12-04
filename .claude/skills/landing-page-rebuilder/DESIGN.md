@@ -695,3 +695,189 @@ window.addEventListener('resize', setMainHeight);
 ---
 
 **Fonte**: *"This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c (EN)* — 1 transcrição, ~60KB processados.
+
+---
+
+## 2.5 Carrossel com CSS Transitions + JavaScript Puro
+
+> Técnica para criar sliders/carrosséis com animações direcionais usando CSS custom properties e JavaScript vanilla — sem bibliotecas externas.
+
+**Fonte**: *"Projeto criativo com HTML, CSS e JavaScript: A criação de um site com animações" — AZ1drCVTDgs (PT)*
+
+### Arquitetura HTML
+
+```html
+<section>
+  <!-- Lista de itens: apenas 1 fica .active por vez -->
+  <div class="list">
+    <div class="item active">          <!-- item visível -->
+      <div class="car-image">
+        <img src="img/car1.png" alt="car">
+      </div>
+      <div class="content">
+        <p class="car-information">Sole owner</p>
+        <h2>Ferrari</h2>
+        <p class="description">Lorem ipsum...</p>
+        <button class="information">Saiba mais</button>
+      </div>
+    </div>
+    <div class="item">...</div>  <!-- item oculto -->
+    <div class="item">...</div>  <!-- item oculto -->
+  </div>
+
+  <!-- Botões prev/next fora da .list -->
+  <div class="arrows">
+    <button id="prev"><img src="img/arrow.svg"></button>
+    <button id="next"><img src="img/arrow.svg"></button>
+  </div>
+
+  <!-- Indicadores de posição -->
+  <div class="indicators">
+    <div class="number">01</div>
+    <ul>
+      <li class="active"></li>
+      <li></li>
+      <li></li>
+    </ul>
+  </div>
+</section>
+```
+
+### CSS — Estado Inicial (itens fora da tela)
+
+```css
+/* Variável CSS que controla a direção do slide */
+.list {
+  --calculation: 1;  /* 1 = direita → esquerda | -1 = esquerda → direita */
+}
+
+/* Todos os itens começam fora da tela */
+.list .item {
+  position: absolute;
+  inset: 0;
+  transform: translateX(calc(100vw * var(--calculation)));
+  opacity: 0;
+  transition: 0.7s;
+}
+
+/* Item ativo: posição final */
+.list .item.active {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Imagem do carro: entra reta, depois inclina */
+.list .item .car-image img {
+  transform: rotate(0deg);          /* estado inicial (reta) */
+  transition: 1s 0.3s;              /* delay 0.3s — espera o item entrar */
+}
+.list .item.active .car-image img {
+  transform: rotate(-20deg);        /* estado final (inclinada) */
+}
+
+/* Textos entram com pequeno deslocamento X */
+.list .item .content .car-information,
+.list .item .content h2,
+.list .item .content .description,
+.list .item .content .information {
+  transform: translateX(200px);
+  opacity: 0;
+  transition: 0.7s 0.5s;           /* transition + delay base */
+}
+.list .item.active .content .car-information,
+.list .item.active .content h2,
+.list .item.active .content .description,
+.list .item.active .content .information {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Entrada em cascata: delay cresce a cada elemento */
+.list .item .content h2           { transition-delay: 0.5s; }
+.list .item .content .description { transition-delay: 0.7s; }
+.list .item .content .information { transition-delay: 0.9s; }
+```
+
+### CSS — Utilitários
+
+```css
+/* Flipar seta do botão prev (mesma imagem, espelhada) */
+.arrows button:nth-child(1) img {
+  transform: scale(-1);
+}
+
+/* Sombra embaixo da imagem com ::before + blur */
+.car-image::before {
+  content: '';
+  position: absolute;
+  background: #000;
+  width: 100%;
+  height: 100px;
+  top: 150%;
+  left: 50px;
+  border-radius: 50%;
+  filter: blur(50px);
+}
+
+/* Dot ativo muda cor */
+.indicators ul li { background: #bfff1b; transition: 0.3s; }
+.indicators ul li.active { background: #fff; }
+```
+
+### JavaScript — Lógica do Carrossel
+
+```js
+const prevBtn   = document.getElementById('prev');
+const nextBtn   = document.getElementById('next');
+const container = document.querySelector('.container');   // <section class="container">
+const items     = container.querySelectorAll('.item');
+const indicators = document.querySelector('.indicators');
+const dots       = indicators.querySelectorAll('li');
+
+let active        = 0;
+const firstPos    = 0;
+const lastPos     = items.length - 1;   // automático — não fixar número
+
+// Remove .active do item/dot atual e reaplica no novo
+function setSlider() {
+  // Remove item antigo
+  container.querySelector('.item.active').classList.remove('active');
+  // Remove dot antigo
+  indicators.querySelector('li.active').classList.remove('active');
+  // Adiciona no novo índice
+  items[active].classList.add('active');
+  dots[active].classList.add('active');
+  // Atualiza número
+  indicators.querySelector('.number').innerHTML = '0' + (active + 1);
+}
+
+nextBtn.onclick = () => {
+  // Direção: da direita para esquerda (padrão)
+  container.querySelector('.list').style.setProperty('--calculation', '1');
+
+  // Avança índice (volta ao 0 ao chegar no fim)
+  active = active + 1 > lastPos ? 0 : active + 1;
+  setSlider();
+};
+
+prevBtn.onclick = () => {
+  // Direção: da esquerda para direita (reverso)
+  container.querySelector('.list').style.setProperty('--calculation', '-1');
+
+  // Recua índice (vai ao último ao pressionar no primeiro)
+  active = active - 1 < firstPos ? lastPos : active - 1;
+  setSlider();
+};
+```
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Variável CSS para direção** | `--calculation: 1 \| -1` + `calc(100vw * var(--calculation))` resolve direção sem duplicar CSS |
+| **Estado inicial = fora da tela** | Todos os itens com `translateX(100vw)` + `opacity:0`; só o `.active` fica em posição |
+| **Animação em cascata** | `transition-delay` crescente por elemento (0.3 → 0.5 → 0.7 → 0.9s) cria entrada sequencial elegante |
+| **Uma imagem, dois sentidos** | `scale(-1)` em CSS espelha a seta sem precisar de arquivo extra |
+| **Sombra com blur** | `::before` com `border-radius:50%` + `filter:blur()` = sombra orgânica sem `box-shadow` |
+| **JS só gerencia classes** | Toda a animação é CSS; o JS apenas adiciona/remove `.active` — separação de responsabilidades |
+| **lastPos automático** | `items.length - 1` — ao adicionar/remover itens no HTML, o JS se adapta sozinho |
