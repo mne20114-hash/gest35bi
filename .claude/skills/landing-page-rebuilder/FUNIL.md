@@ -189,3 +189,69 @@ Ordem recomendada: **direto → + remarketing → + pré-checkout → + conteúd
 ---
 
 **Fonte**: *"O FUNIL DE VENDAS mais SIMPLES do mundo para VENDER INFOPRODUTOS" — LGUGYL6wehc (PT)* — 1 transcrição (auto-gerada), ~14KB. Treinado só pela transcrição (sem imagens). Números de faturamento, cliques e conversão são **declarações do autor**; percentuais do iceberg são da teoria citada. Trechos de divulgação de curso foram omitidos.
+
+---
+
+### 8.2 Funil de Vendas como Processo Comercial: Prospecção → Apresentação → Acompanhamento → Fechamento → Negociação → Pós-venda
+*Fonte: "Como criar um FUNIL DE VENDAS para VENDER MUITO MAIS | VENDE-C" — n-uRU6hmlhg (VENDE-C, PT, legenda automática, 12m38s)*
+
+> Complementa o 8.1: lá o foco é **funil de tráfego** de infoproduto; aqui é o **funil de processo comercial** (venda consultiva, equipe, WhatsApp/telefone, B2B ou serviço). Serve a LPs que **geram lead para um vendedor** (formulário, agenda, orçamento) e para entender **o que acontece depois do clique**.
+
+#### Definição
+- Funil de vendas = **representação visual da jornada de compra** do cliente, da hora em que ele mostra interesse até o fechamento e o pós-venda. É simples de entender e de **replicar para o time**
+- Afunila: muita gente no topo, pouca no fim. Os fundamentos se repetem, mas **as etapas variam por negócio**
+- **A venda concretizada não encerra o funil: abre o funil de pós-venda**
+
+#### As etapas (como o autor ordena)
+| # | Etapa | O que fazer | Erro comum |
+|---|-------|-------------|------------|
+| 1 | **Prospecção** | Atrair pessoas do **público-alvo** (qualificadas). **Passiva:** conteúdo, parcerias, vídeo → site. **Ativa:** abordar, eventos | Prospectar "qualquer um": "quem quer vender para todo mundo não vende para ninguém" |
+| 2 | **Apresentação** | Mostrar a solução, os **diferenciais** e **como resolve a dor** | Falar das **características** do produto em vez da dor resolvida ("ele não quer o prego, quer o quadro na parede") |
+| 3 | **Acompanhamento** | Contatos **cadenciados**, cada um trazendo **informação nova**, construindo "degraus" de confiança até a decisão | Sumir depois da apresentação; só gerar lead, apresentar e tentar fechar |
+| 4 | **Fechamento** | **Pedir a venda** de forma direta ("pix ou cartão?", "vamos fazer o contrato agora para garantir as condições deste mês") | Terminar com "qualquer coisa me liga" |
+| 5 | **Objeções** | Ver técnica abaixo | Responder cada objeção com desconto ou solução |
+| 6 | **Negociação** | Chegar a um acordo bom para os dois | Entrar em embate "eu contra o cliente" |
+| 7 | **Pós-venda** | Upsell, cross-sell, recompra/recorrência, **indicação** | Considerar a venda como fim |
+
+- **80% das vendas ocorrem após o 5º contato** (estatística citada pelo autor como global, **não verificada**): por isso o **acompanhamento** é uma das etapas mais importantes. Sem ele, o funil "tem furos"
+- **O pós-venda é a pré-venda da próxima venda.** O cliente satisfeito compra de novo e **indica**; indicações entram no topo do funil e o funil **se retroalimenta**. Trate indicação como etapa, de forma profissional
+
+#### Técnica de contorno de objeção (a "maior dica" do autor)
+Não saia "esbaforido" resolvendo a primeira objeção; toda objeção resolvida costuma trazer outra, o que mostra que ainda falta algo.
+1. **Pedir a venda** para a objeção aparecer (é bom que apareça: só então dá para trabalhá-la)
+2. **Isolar e confirmar** que é a objeção real:
+   > "Entendi que o preço talvez não esteja adequado. Se resolvermos isso, **há alguma outra coisa** que te impeça de fechar comigo agora?"
+3. Se não houver outra → resolver aquela objeção e fechar. Se houver → tratar a outra antes, sem desperdiçar tempo com a errada
+
+#### Números e a "lei dos números"
+- **Falta de vendas costuma ser falta de prospecção**: funil vazio, pouca gente entra, pouca fecha, e qualquer objeção parece que "tudo deu errado"
+- **Meça a conversão de cada etapa** e compare **você com você do passado**. Exemplo do autor: de 10 prospectados → 7 apresentações → 4 acompanhamentos → 3 negociações → 1 fechamento
+- Com essa taxa dá para **prever**: "para fechar 3, preciso prospectar 30; para 5, 50", e aceitar os "nãos"
+- **Melhoria por etapa:** 10 → 8 apresentações; 8 → 5 acompanhamentos; fechar **2 em 10 em vez de 1** com os mesmos leads = **dobra o resultado**. O ganho está em melhorar **cada número** do funil
+- **Exercício:** desenhar o funil **no papel**, etapa por etapa, e passar a melhorar cada uma. Quem tem as etapas e as taxas discriminadas já está "à frente de 90%" (afirmação do autor)
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Funil = jornada visualizada** | Desenhe as etapas; todo o time precisa entender e replicar |
+| **Qualifique antes de prospectar** | Público-alvo definido; LP e formulário filtram os desqualificados |
+| **Venda a dor resolvida, não a característica** | Copy e apresentação começam pela dor e pelo resultado |
+| **Acompanhamento cadenciado** | Cada contato traz algo novo; construa confiança em degraus |
+| **Peça a venda** | CTA direto e claro; sem "qualquer coisa me avise" |
+| **Objeção: isole e confirme antes de resolver** | "Se não fosse isso, fecharíamos?" |
+| **Negociar é parceria** | Cliente e vendedor contra o problema, não um contra o outro |
+| **Pós-venda abre o próximo funil** | Upsell, cross-sell, recorrência e indicação |
+| **Meça a taxa de cada etapa** | Compare com o seu passado; melhore um número por vez |
+| **Mais topo antes de "ajustar objeção"** | Com pouco lead, o problema é prospecção, não script |
+
+#### Aplicação na reconstrução de LP
+- **LP de geração de lead para venda consultiva** (formulário/WhatsApp/agenda): a página é a **prospecção passiva**. Deve **qualificar** (pergunta de qualificação, faixa de investimento, segmento) para não encher o funil de curiosos
+- **Apresentação na página = dor + resultado + diferencial**, não lista de recursos (reforça SALES.md)
+- **CTA de fechamento claro:** "agendar conversa/receber proposta", com o próximo passo explícito e o prazo de resposta
+- **Prove que existe acompanhamento:** confirmação imediata (e-mail/WhatsApp), o que acontece em seguida e quando; prepare a **cadência de contatos** (D0, D1, D3, D5...; ver LEAD.md)
+- **Antecipe objeções na própria LP** (FAQ, garantia, comparação de preço/valor) e **registre as taxas por etapa** (visita → lead → qualificado → reunião → fechamento) para saber onde o funil vaza (seção 6)
+- **Pós-venda:** inclua na entrega a página/fluxo de **indicação, upsell e recompra**
+
+---
+
+**Fonte**: *"Como criar um FUNIL DE VENDAS para VENDER MUITO MAIS | VENDE-C" — n-uRU6hmlhg (PT)* — 1 transcrição (auto-gerada), ~11KB. Treinado só pela transcrição (sem imagens). Estatísticas (80% após o 5º contato; "à frente de 90%") são **declarações do autor**. A cadência D0/D1/D3/D5 e os itens de "aplicação na LP" são sugestões da skill, não do vídeo.
