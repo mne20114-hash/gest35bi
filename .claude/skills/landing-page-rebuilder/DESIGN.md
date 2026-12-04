@@ -1133,3 +1133,314 @@ gsap.to('.circle', {
 | **Proxy obrigatório** | Locomotive + ScrollTrigger só funcionam juntos via `scrollerProxy` e `scroller: '#main'` em cada animação |
 | **Split em `<span>` + `stagger`** | Qualquer texto vira animação palavra-a-palavra; `scrub` faz o efeito reverter ao rolar para cima |
 | **Vídeo de fundo** | Sempre `autoplay loop muted playsinline` + `object-fit: cover` |
+
+---
+
+## 2.7 Clone de Site de Agência (Sundown Studio): Microanimações em CSS + JS Puro
+
+> Site de agência com visual minimalista e profissional, sem GSAP. O impacto vem de **microanimações sutis**: blobs com blur se movendo, faixa de texto rolando, pílulas com preenchimento, imagem que segue o hover e rodapé revelado por baixo.
+
+**Fonte**: *"Animated Websites with HTML, CSS, and JS | Responsive | Front-End Minor Project 2024" — 6VbETTS67rM (Sheryians, cerca de 4h, legendas automáticas em hindi, lidas na íntegra)*
+
+### Método: desconstruir antes de codar
+
+1. **Desenhar as caixas** de cada seção e anotar o eixo flex de cada uma.
+2. **Wappalyzer** mostra as bibliotecas do site original. No original eram Swiper, Lenis e jQuery; o clone troca Lenis por Locomotive e jQuery por JS puro.
+3. **ColorZilla** para as cores e **Font Finder** para a fonte (Neue Haas Display).
+4. **Vídeos**: Inspecionar → `<video src>` ou **DevTools → Network → Media** após recarregar. **Baixe o .mp4 e sirva localmente**, porque links do Vimeo expiram.
+5. Favicon gerado no favicon.io.
+
+### Arquitetura
+
+```
+#loader        fixo, z-index 999: 3 palavras se revezam e depois o loader sobe
+#full-scr      menu mobile em tela cheia (fixo, top:-100%)
+#fixed-image   imagem fixa que aparece no hover da lista
+#main          wrapper do Locomotive: SEM height/width; position:relative; z-index:10
+  #page1       nav (logo + pílulas) · #center (h3 à esquerda + h1 à direita) · <video> · #hero-shape (blobs)
+  #page2       #moving-text (faixa rolando) · #page2-bottom (h1 + img/p) · #gooey
+  #page3       #elem-container > .elem ×7 (faixa no hover + troca da imagem fixa)
+  #page4       Swiper "centered auto"
+  #page5       transparente, 100vh: "janela" para o footer
+#footer        FORA do #main: fixed; bottom:0; z-index:9 (efeito cortina)
+```
+
+```js
+const scroll = new LocomotiveScroll({ el: document.querySelector('#main'), smooth: true });
+```
+
+> **Gotcha**: o `#main` do Locomotive **não recebe** `height` nem `width`, porque o Locomotive controla o tamanho. As páginas usam `min-height: 100vh`, o que também resolve o vídeo que estoura a altura da página.
+
+```css
+/* Fonte local: um @font-face por peso, todos com o mesmo nome */
+@font-face { font-family: new; src: url(./NeueHaasDisplay-Medium.ttf); }
+@font-face { font-family: new; src: url(./NeueHaasDisplay-Light.ttf); font-weight: 100; }
+@font-face { font-family: new; src: url(./NeueHaasDisplay-Roman.ttf); font-weight: 200; }
+* { font-family: new; }
+```
+
+### 1. Pílula da navbar com preenchimento que sobe
+
+```css
+#nav-part2 { display: flex; gap: 1vw; }
+#nav-part2 h4 {
+  position: relative; overflow: hidden;
+  padding: 10px 20px; border: 1px solid #0000003c; border-radius: 50px;
+  font-weight: 500; font-size: 18px;
+}
+#nav-part2 h4::after {
+  content: ""; position: absolute; left: 0; bottom: -100%;
+  width: 100%; height: 100%; background: #000;
+  border-radius: 50%;                 /* sobe arredondado... */
+  transition: all .3s ease;
+}
+#nav-part2 h4:hover::after { bottom: 0; border-radius: 0; }  /* ...e fica reto ao chegar no topo */
+#nav-part2 h4 a { position: relative; z-index: 9; color: #000; text-decoration: none; transition: all .3s ease; }
+#nav-part2 h4:hover a { color: #fff; }
+```
+
+> O texto fica num `<a>` com `z-index` para **não ser coberto** pelo preenchimento.
+
+### 2. Hero: texto + vídeo + blobs com blur
+
+```css
+#page1  { min-height: 100vh; position: relative; padding: 0 2vw; }
+#center { height: 65vh; display: flex; align-items: flex-end; justify-content: space-between;
+          border-bottom: 1px solid; padding-bottom: 2.5vw; }
+#left h3   { width: 25vw; font-size: 1.8vw; line-height: 2vw; }
+#center h1 { font-size: 10vw; line-height: 8vw; text-align: right; }
+#page1 video { position: relative; width: 100%; border-radius: 30px; margin-top: 4vw; } /* relative = fica NA FRENTE dos blobs */
+
+#hero-shape { position: absolute; width: 46vw; height: 36vw; right: 0; top: 65vh; }
+#hero1 { width: 100%; height: 100%;
+         border-top-left-radius: 50%; border-bottom-left-radius: 50%;
+         background: linear-gradient(#fe320a, #fe3f0a); filter: blur(10px); }
+#hero2, #hero3 { position: absolute; width: 30vw; height: 30vw; border-radius: 50%;
+                 background: linear-gradient(#fe320a, #fe3f0a); filter: blur(25px); }
+#hero2 { animation: anime2 3s linear infinite alternate; }
+#hero3 { animation: anime1 4s linear infinite alternate; }
+@keyframes anime2 { from { transform: translate(10%, -10%); } to { transform: translate(-10%, 10%); } }
+@keyframes anime1 { from { transform: translate(55%, -3%); }  to { transform: translate(0%, 10%); } }
+```
+
+```html
+<video autoplay loop muted src="video.mp4"></video>
+```
+
+### 3. Faixa de texto rolando (marquee) só com CSS
+
+```css
+#moving-text { overflow-x: auto; white-space: nowrap; }
+#moving-text::-webkit-scrollbar { display: none; }
+.con { display: inline-block; white-space: nowrap; animation: move 10s linear infinite; }
+#moving-text h1 { display: inline-block; font-size: 9vw; }
+#gola { display: inline-block; width: 70px; height: 70px; margin: 1vw 2vw;
+        border-radius: 50%; background: #fe320a; }   /* bolinha separadora */
+@keyframes move { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+```
+
+```html
+<div id="moving-text">
+  <div class="con"><h1>EXPERIENCES</h1><div id="gola"></div><h1>CONTENT</h1><div id="gola"></div><h1>ENVIRONMENTS</h1><div id="gola"></div></div>
+  <div class="con">…cópia idêntica…</div>
+  <div class="con">…cópia idêntica…</div>
+</div>
+```
+
+> **3 cópias idênticas** do bloco `.con`: quando a primeira sai da tela, a segunda já ocupa o lugar e o loop parece contínuo.
+
+### 4. Blob que se deforma (translate + skew)
+
+```css
+#gooey {
+  position: absolute; width: 32vw; height: 32vw; border-radius: 50%;
+  top: 58%; left: 25%;
+  background: linear-gradient(to top right, #fe320a, #fe9f0a);
+  filter: blur(20px);
+  animation: gooey 6s ease-in-out infinite alternate;
+}
+@keyframes gooey {
+  from { transform: translate(10%, -10%) skew(0); }
+  to   { transform: translate(-10%, 10%) skew(-12deg); }
+}
+```
+
+> O `skew` deforma o círculo em oval enquanto ele anda. Ele **muda de forma** em vez de só se mover, e parece orgânico.
+
+### 5. Lista de projetos: faixa que desce no hover + imagem fixa
+
+```css
+.elem { position: relative; overflow: hidden; height: 150px;
+        display: flex; align-items: center; padding: 0 2vw;
+        border-bottom: 1px solid #38383850; }
+.elem h2 { position: relative; z-index: 9; font-size: 3vw; }
+.overlay { position: absolute; left: 0; top: -100%; width: 100%; height: 100%;
+           background: #fe320a; transition: all .2s; }
+.elem:hover .overlay { top: 0; }
+
+#fixed-image { position: fixed; left: 50%; top: 25%; width: 24vw; height: 30vw;
+               border-radius: 10px; z-index: 99; display: none;
+               background-size: cover; background-position: center; }
+```
+
+```html
+<div id="elem-container">
+  <div class="elem" data-image="img/projeto1.jpg">
+    <div class="overlay"></div>
+    <h2>Makers Studio HQ</h2>
+  </div>
+  <!-- … 7 itens, cada um com sua data-image … -->
+</div>
+```
+
+```js
+const elemC = document.querySelector('#elem-container');
+const fixed = document.querySelector('#fixed-image');
+
+elemC.addEventListener('mouseenter', () => { fixed.style.display = 'block'; });
+elemC.addEventListener('mouseleave', () => { fixed.style.display = 'none'; });
+
+document.querySelectorAll('.elem').forEach(e => {
+  e.addEventListener('mouseenter', () => {
+    fixed.style.backgroundImage = `url(${e.getAttribute('data-image')})`;
+  });
+});
+```
+
+> **`data-*` como fonte de verdade**: cada item guarda a própria imagem. Um único `forEach` atende quantos itens houver, sem `if` por item.
+
+### 6. Carrossel Swiper "centered auto"
+
+```js
+function swiperAnimation() {
+  new Swiper('.mySwiper', { slidesPerView: 'auto', centeredSlides: true, spaceBetween: 100 });
+}
+```
+
+```css
+#page4 { height: 60vh; }
+.swiper { padding: 10vw 2vw; }
+.swiper-slide { width: 30%; border-left: 1px solid #ccc; padding: 0 2vw; }  /* logo + texto */
+```
+
+Demo de origem: swiperjs.com/demos → "Centered auto" (aba Core). A paginação foi removida.
+
+### 7. Footer revelado por baixo (efeito cortina)
+
+```css
+#main   { position: relative; z-index: 10; }        /* conteúdo rola POR CIMA... */
+#page5  { height: 100vh; background: transparent; }  /* ...e a última página é uma "janela" */
+#footer { position: fixed; bottom: 0; z-index: 9;     /* ...para o footer parado atrás */
+          width: 100%; height: 105vh; background: #000; color: #fff;
+          display: flex; flex-direction: column; justify-content: flex-end; padding: 1vw 3vw; }
+#footer h1 { font-size: 23vw; }
+#footer-bottom { height: 10vh; border-top: 1px solid #dadada; }
+```
+
+> **Gotcha**: o `#footer` fica **fora** do `#main`. Dentro do container do Locomotive, `position: fixed` não funciona.
+
+### 8. Loader sem biblioteca
+
+```html
+<div id="loader">
+  <h1>ENVIRONMENTS</h1><h1>EXPERIENCES</h1><h1>CONTENT</h1>
+</div>
+```
+
+```css
+#loader { position: fixed; top: 0; width: 100%; height: 100%; background: #000; z-index: 999;
+          display: flex; align-items: center; justify-content: center; transition: all .7s ease; }
+#loader h1 { position: absolute; opacity: 0; font-size: 4vw;
+             color: transparent; background: linear-gradient(to right, orange, orangered);
+             -webkit-background-clip: text;           /* texto com gradiente */
+             animation: load 1s linear 1s; }
+#loader h1:nth-child(2) { animation-delay: 2s; }
+#loader h1:nth-child(3) { animation-delay: 3s; }
+@keyframes load { 0% { opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { opacity: 0; } }
+```
+
+```js
+function loaderAnimation() {
+  const loader = document.querySelector('#loader');
+  setTimeout(() => { loader.style.top = '-100%'; }, 4200);  /* depois das 3 palavras, o loader sobe */
+}
+```
+
+> **Gotcha**: é preciso declarar `top: 0` no CSS. Sem estado inicial, a transição não tem de onde partir e o loader **salta** em vez de subir.
+
+### 9. Menu mobile com flag
+
+```css
+nav { position: relative; z-index: 100; }
+nav h3 { display: none; }                    /* botão "Menu" só existe no mobile */
+#full-scr { position: fixed; top: -100%; width: 100%; height: 100vh; z-index: 99;
+            background: #000000b0; transition: all .5s; }
+#full-div1 { height: 50%; background: #efeae3;
+             border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+```
+
+```js
+function menuAnimation() {
+  const menu = document.querySelector('nav h3');
+  const full = document.querySelector('#full-scr');
+  const navimg = document.querySelector('nav img');
+  let flag = 0;
+  menu.addEventListener('click', () => {
+    if (flag === 0) { full.style.top = 0;       navimg.style.opacity = 0; flag = 1; }
+    else            { full.style.top = '-100%'; navimg.style.opacity = 1; flag = 0; }
+  });
+}
+```
+
+### 10. Responsivo: uma lista curta
+
+Como tudo foi feito em `vw`/`vh` desde o início, o mobile só ajusta tamanhos e eixos:
+
+```css
+@media (max-width: 600px) {
+  nav { padding: 0 5vw; }   nav img { height: 9vh; }   #page1 { padding: 0; }
+  #nav-part2 { display: none; }
+  nav h3 { display: block; padding: 3vw 5vw; border: 1px solid #dadada; border-radius: 50px;
+           font-size: 4vw; font-weight: 200; }
+
+  #center { height: 62vh; flex-direction: column-reverse; padding: 7vw 5vw 10vw; }
+  #center h1 { font-size: 17vw; }
+  #left h3   { font-size: 5.8vw; width: 80%; }
+  #page1 video { width: 92%; margin-left: 4%; height: 70vh; object-fit: cover; object-position: center; }
+
+  #hero-shape { width: 76vw; }   #gooey { width: 62vw; height: 62vw; }
+  #gola { width: 25px; height: 25px; }   #moving-text h1 { font-size: 15vw; padding: 2vw; }
+
+  #page2-bottom { flex-direction: column; height: 90vh; align-items: flex-start; padding: 10vw 4vw; }
+  #page2-bottom h1 { font-size: 8.5vw; width: 100%; }
+  #bottom-part2 { width: 70%; }   #bottom-part2 p { font-size: 3vw; }
+
+  #loader h1 { font-size: 10vw; }
+}
+```
+
+### Organização do JS
+
+Cada efeito fica numa função nomeada, chamada no fim do arquivo:
+
+```js
+loaderAnimation();
+menuAnimation();
+swiperAnimation();
+```
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Desconstruir antes de codar** | Caixas e eixos por seção. Wappalyzer, ColorZilla, Font Finder e Network → Media revelam libs, cores, fonte e vídeos |
+| **Unidades fluidas desde o início** | Tudo em `vw`/`vh`, então o responsivo vira uma lista curta num único `@media` |
+| **Microanimação acima de animação chamativa** | Blob com blur, marquee de 10s e `skew` de 12° passam um ar premium sem pesar |
+| **Blob orgânico** | `translate` diagonal + `skew` + `blur(20px)` + gradiente, com `infinite alternate` |
+| **Marquee sem JS** | 3 cópias `inline-block` + `nowrap` + `translateX(0 → -100%)` linear infinito |
+| **Hover com pseudo-elemento** | `::after` parte de `bottom:-100%` arredondado e fica reto ao subir. Pai com `overflow:hidden`, texto com `z-index` |
+| **`data-*` guarda o conteúdo** | Cada item carrega a própria imagem. Um `forEach` serve N itens |
+| **Footer cortina** | Footer `fixed` atrás do `#main` (z-index menor), última página transparente, footer fora do wrapper de scroll |
+| **Loader sem biblioteca** | Keyframes 0/10/90/100%, delays escalonados com `nth-child`, `setTimeout` e estado inicial declarado |
+| **Toggle com flag** | Variável 0/1 alterna o `top` do menu; a animação fica no CSS (`transition`) |
+| **Assets locais** | Baixe vídeo e fonte para o projeto: links de terceiros (Vimeo) expiram |
