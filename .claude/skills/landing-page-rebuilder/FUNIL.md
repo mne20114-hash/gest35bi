@@ -464,3 +464,53 @@ Criativo (anúncio) → Página de vendas → Compra
 ---
 
 **Fonte**: *"O Funil LOW TICKET Mais Fácil (Vende Há 7 Anos) | Leandro Ladeira" — b2rMw4GblwA (PT)* — 1 transcrição (auto-gerada), ~20KB. Treinado só pela transcrição (sem imagens dos slides e dos criativos). A parte de **high ticket** foi cortada no vídeo e **não foi treinada**. Números de faturamento e casos de alunos são **declarações do palestrante**. Trechos de prova social, humor e divulgação de evento foram resumidos ou omitidos; linguagem de palco foi neutralizada.
+
+---
+
+### 8.6 Conteúdo para Cada Etapa do Funil (Topo, Meio, Fundo), com o Exemplo da Compra de um Carro
+*Fonte: "Funil de Vendas: Como Criar Conteúdo para Topo, Meio e Fundo do Funil" — ky1p6VlzQWs (Reportei, PT, legenda automática, 6m30s)*
+
+> Complementa o 8.3: lá o foco é **a pergunta e a ação de cada camada**; aqui é **que tipo de conteúdo produzir em cada etapa** e como saber que o lead avançou. É um conceito de marketing geral (não só infoproduto).
+
+#### O objetivo do funil
+- Gerar mais vendas e **atrair quem você não estava conseguindo atingir**. Para vender é preciso **abrir o funil**: falar com mais gente e captar mais pessoas, para ter no final quem se quer como cliente
+- O funil é uma **jornada**: todo consumidor passa pelas etapas ao longo da vida. O papel do marketing é **acelerar** a descida (trazer mais gente ao topo, ajudar a entender o produto e levar até virar cliente)
+- **Ritmo varia:** alguns passam em dias, outros em anos, outros **saem para outra jornada** (desistem da compra). A função é **aumentar as possibilidades** para não terminar falando com poucas pessoas
+- **Diagnóstico simples:** empresas **sem lead de topo** e sem trabalho de meio e fundo costumam ter **problema de crescimento**. Pergunta de checagem: "Minha empresa faz algo de **topo**? De **meio**? De **fundo**?"
+
+#### As etapas e o conteúdo de cada uma (exemplo: Maria quer comprar um carro)
+| Etapa | Nome alternativo | Objetivo | Tipo de conteúdo | Exemplos do vídeo |
+|-------|------------------|----------|------------------|-------------------|
+| **Topo** | Conscientização | **Despertar** a pessoa para a solução/possibilidades. **Sem promoção, sem comparar marcas** | **Aberto, informativo e educativo**: vídeos, podcasts, posts de rede social | "Diferença de consumo entre carro elétrico e a combustão", "Como escolher o carro ideal para o meu cenário" |
+| **(passagem)** | | **Capturar o contato** (e-mail e/ou telefone): vira **lead** | Isca/CTA de captura | A pessoa passa a ser um lead identificável (ou segue nas redes) |
+| **Meio** | Consideração | **Comparar e ajudar na decisão**; convidar para avançar | Comparativos, guias, checklists, convite para experimentar | "Tudo o que você precisa saber para comprar seu primeiro carro", checklist de custos do carro X vs. Y, **convite para test-drive** |
+| **Fundo** | Decisão | A pessoa já sabe o que quer e o preço; falta **oferta** e **ação** | Oferta, proposta, conversa comercial | Oferta, agendamento de conversa, avaliação do seminovo; no caso de consultoria, **análise/consultoria gratuita de 1h** |
+
+- **Atenção:** "comparar veículos" é conteúdo de **meio**; **promoção e oferta** são de **fundo**. Um tema como "elétrico × combustão" pode ficar na fronteira topo/meio, mas **despertar curiosidade** já é topo
+- **O test-drive abre outra jornada:** levar a pessoa à loja inicia a **jornada presencial do vendedor**, que é o fundo do funil
+- **Fim do funil:** quando o cliente já pede **orçamento** ou conversa com o comercial → entra a **negociação**
+
+#### Vale além do digital
+A mesma lógica serve para **eventos** (eventos de topo, abertos, e eventos de fundo, mais **intimistas**) e para vários canais de marketing e de vendas.
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Cada etapa tem um tipo de conteúdo** | Topo educa e desperta; meio compara e ajuda a decidir; fundo oferece |
+| **Topo sem oferta** | Informação aberta; promoção no topo afasta quem ainda não está pronto |
+| **Capture contato na passagem** | E-mail/telefone transformam visitante em lead rastreável |
+| **Convite para a próxima etapa** | O meio termina com convite concreto (test-drive, conversa, demo) |
+| **Aceite tempos diferentes** | Alguns decidem em dias, outros em anos; mantenha a presença |
+| **Abra o funil** | Mais pessoas no topo = mais clientes no fim |
+| **Diagnostique por etapa** | "Tenho algo para topo? meio? fundo?" |
+
+#### Aplicação na reconstrução de LP
+- **Classifique a LP e o conteúdo ao redor** pela tabela: página de captura com conteúdo educativo = **topo**; comparativo/guia/depoimentos = **meio**; página de oferta = **fundo**
+- **LP de topo:** conteúdo ou isca que desperta, com **formulário curto** (e-mail/telefone) e **sem oferta pesada**
+- **LP de meio:** checklist/comparativo e **convite claro para o próximo passo** (agendar demo, teste, conversa)
+- **LP de fundo:** oferta, prazo e ação direta; para serviços, **diagnóstico/consultoria gratuita** como porta de entrada
+- Na entrega, liste **o que falta em cada etapa** (ex.: "há fundo, falta topo") usando a pergunta de diagnóstico do autor
+
+---
+
+**Fonte**: *"Funil de Vendas: Como Criar Conteúdo para Topo, Meio e Fundo do Funil" — ky1p6VlzQWs (PT)* — 1 transcrição (auto-gerada), ~6KB. Treinado só pela transcrição (sem imagens). Os exemplos (carro, consultoria) são os do autor; a coluna "Objetivo/Tipo de conteúdo" e a aplicação na LP organizam o que foi dito.
