@@ -46,6 +46,7 @@ Aplica as 4 skills em camadas:
 - [ ] Animação de entrada no hero (fade-in + slide-up)
 - [ ] Pelo menos 1 efeito 3D/glassmorphism visível
 - [ ] Mobile-first: testado a 375px
+- [ ] Sem scroll horizontal a 375px (`document.documentElement.scrollWidth === innerWidth`); decorações que passam da tela precisam estar dentro de um pai com `overflow: hidden`
 - [ ] Nenhum `alert()`, `console.log` ou TODO no código
 
 ## Referências detalhadas

@@ -8,6 +8,7 @@
 - **60fps first**: use `transform` e `opacity` — nunca animar `width`, `height`, `top`, `left`
 - **Respeite `prefers-reduced-motion`**: envolva animações em media query
 - **Easing natural**: `cubic-bezier(0.16, 1, 0.3, 1)` (ease-out spring) para entradas
+- **Blobs e formas decorativas nunca vazam**: elementos absolutos com `right`/`left` negativos ou maiores que a tela criam scroll horizontal no mobile, mesmo com `overflow-x: hidden` no body. Coloque o hero (ou a seção que os contém) com `overflow: hidden`
 
 ### Kit de animações prontas (CSS puro)
 
@@ -201,9 +202,9 @@ document.querySelectorAll('.card-3d').forEach(card => {
 
 ---
 
-## 2. Treinamento — Vídeos de Referência
+## 3. Treinamento — Vídeos de Referência
 
-### 2.1 Workflow: Sites Animados com Claude AI
+### 3.1 Workflow: Sites Animados com Claude AI
 *Fonte: "COMO CRIAR SITES ANIMADOS COM CLAUDE" — hCD7HhpszfA*
 
 #### O problema padrão
@@ -261,7 +262,7 @@ Ao aplicar o hero, combine a identidade visual ao componente, mantendo coerênci
 
 ---
 
-### 2.2 Integração 3D com Spline + HTML/CSS
+### 3.2 Integração 3D com Spline + HTML/CSS
 *Fonte: "Build a Stunning 3D Website with HTML, CSS & Spline" — oskiEydAaok*
 
 #### O que é Spline
@@ -421,7 +422,7 @@ nav a, .btn-signin { z-index: 999; position: relative; }
 
 ---
 
-### 2.3 Site de Produto 3D com Scroll Animation + IA
+### 3.3 Site de Produto 3D com Scroll Animation + IA
 *Fonte: "I Built an Animated Product Website in 10 Minutes using AI" — krBzfkpFPP8*
 
 #### O resultado esperado
@@ -507,7 +508,7 @@ npm run build
 
 ---
 
-### 2.4 Parallax 3D com Mouse (Multi-camadas)
+### 3.4 Parallax 3D com Mouse (Multi-camadas)
 *Fonte: "This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c*
 
 #### O que é e por que usar
@@ -698,7 +699,7 @@ window.addEventListener('resize', setMainHeight);
 
 ---
 
-## 2.5 Carrossel com CSS Transitions + JavaScript Puro
+## 3.5 Carrossel com CSS Transitions + JavaScript Puro
 
 > Técnica para criar sliders/carrosséis com animações direcionais usando CSS custom properties e JavaScript vanilla — sem bibliotecas externas.
 
@@ -884,7 +885,7 @@ prevBtn.onclick = () => {
 
 ---
 
-## 2.6 Site 3D com Scroll: Locomotive Scroll + GSAP ScrollTrigger + Sequência de Imagens em Canvas
+## 3.6 Site 3D com Scroll: Locomotive Scroll + GSAP ScrollTrigger + Sequência de Imagens em Canvas
 
 > Técnica dos sites "premium" (estilo Apple / Rejouice): o produto parece girar em 3D conforme o usuário rola a página — na verdade é uma **sequência de frames desenhada num `<canvas>`**, sincronizada ao scroll com GSAP.
 
@@ -1001,7 +1002,7 @@ gsap.to('#page2 h1 span', {
 
 ### 4. Sequência de imagens em canvas (#page3) — o efeito "3D" (reconstruído)
 
-**Preparação dos frames**: exportar o vídeo do produto girando em imagens (ex.: EZgif, 25 fps → `frame_001.jpg … frame_067.jpg`; ver Seção 2.3).
+**Preparação dos frames**: exportar o vídeo do produto girando em imagens (ex.: EZgif, 25 fps → `frame_001.jpg … frame_067.jpg`; ver Seção 3.3).
 
 ```html
 <div id="page3"><canvas></canvas></div>
@@ -1136,7 +1137,7 @@ gsap.to('.circle', {
 
 ---
 
-## 2.7 Clone de Site de Agência (Sundown Studio): Microanimações em CSS + JS Puro
+## 3.7 Clone de Site de Agência (Sundown Studio): Microanimações em CSS + JS Puro
 
 > Site de agência com visual minimalista e profissional, sem GSAP. O impacto vem de **microanimações sutis**: blobs com blur se movendo, faixa de texto rolando, pílulas com preenchimento, imagem que segue o hover e rodapé revelado por baixo.
 
@@ -1204,7 +1205,7 @@ const scroll = new LocomotiveScroll({ el: document.querySelector('#main'), smoot
 ### 2. Hero: texto + vídeo + blobs com blur
 
 ```css
-#page1  { min-height: 100vh; position: relative; padding: 0 2vw; }
+#page1  { min-height: 100vh; position: relative; padding: 0 2vw; overflow: hidden; }
 #center { height: 65vh; display: flex; align-items: flex-end; justify-content: space-between;
           border-bottom: 1px solid; padding-bottom: 2.5vw; }
 #left h3   { width: 25vw; font-size: 1.8vw; line-height: 2vw; }
