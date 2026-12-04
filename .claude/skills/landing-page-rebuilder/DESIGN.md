@@ -418,3 +418,89 @@ nav a, .btn-signin { z-index: 999; position: relative; }
 ---
 
 **Fontes**: *"COMO CRIAR SITES ANIMADOS COM CLAUDE" (hCD7HhpszfA, PT)* + *"Build a Stunning 3D Website with HTML, CSS & Spline" (oskiEydAaok, EN)* — 2 transcrições, ~36KB processados.
+
+---
+
+### 2.3 Site de Produto 3D com Scroll Animation + IA
+*Fonte: "I Built an Animated Product Website in 10 Minutes using AI" — krBzfkpFPP8*
+
+#### O resultado esperado
+Site de produto com scroll-driven animation: o produto "surge" conforme o usuário desce a página — técnica usada por Apple, app builders e produtos tech premium. Funciona para qualquer produto físico (suco, garrafa, embalagem, device).
+
+#### Stack completo
+
+| Ferramenta | Função |
+|------------|--------|
+| **Google Whisk** ou Freepik Spaces | Gerar imagem do produto com prompt detalhado |
+| **Freepik Kling 2.5** ou Flow | Animar o produto (start frame → end frame, 10s, 1080p) |
+| **EZgif** | Converter o vídeo em sequência de JPGs (25 FPS) |
+| **Google Anti-Gravity** | Montar o site com scroll animation usando os frames |
+| **Netlify** | Deploy do site estático (pasta `out`) |
+
+#### Pipeline passo a passo
+
+**1. Gerar imagem do produto (Google Whisk / Freepik Spaces)**
+```
+Prompt de produto (exemplo mango drink):
+"Cinematic product shot. [PRODUTO] centered in the image.
+ Vibrant [COR] gradient background. High quality, glossy, 
+ professional photography style. No text, no watermark."
+```
+- Gerar também uma versão **sem o produto** (só o fundo) → usada como start frame
+
+**2. Animar o produto (Freepik Kling 2.5 ou Flow)**
+```
+Start frame: fundo sem produto
+End frame: produto centralizado em destaque
+Duração: 10 segundos | Resolução: 1080p
+Prompt: cinematic assembly, dynamic vortex, [produto] popping up 
+        from a glossy [material] swirl, smooth camera direction
+```
+
+**3. Converter vídeo → frames (EZgif)**
+- Upload do vídeo → "Video to JPG"
+- FPS: **25** → Download frames as ZIP
+- Resultado: sequência numerada de JPGs
+
+**4. Montar o site (Google Anti-Gravity)**
+- Abrir Anti-Gravity → Open Folder → selecionar pasta do projeto
+- Mover o ZIP com os frames para a pasta
+- Usar prompt oneshot (ver abaixo) + referenciar o hash/pasta dos frames
+
+**Prompt oneshot para Anti-Gravity:**
+```
+Build a scroll-based product website for [PRODUTO].
+Use the frame sequence in /[pasta-dos-frames] for a scroll animation
+where the product animates as the user scrolls down.
+Style: dark background, premium, minimal text, 
+       large product visual, smooth scroll experience.
+Include: hero section with animation, features section, 
+         flavor/variant switcher, CTA.
+```
+
+**5. Deploy no Netlify**
+```bash
+# No terminal do Anti-Gravity:
+npm run build
+# Gera a pasta /out
+
+# No Netlify:
+# Add new project → Deploy manually → Upload pasta /out
+# → URL temporária gerada na hora
+```
+
+#### Técnica de scroll animation com frames
+- Os frames do vídeo funcionam como um "flipbook" controlado pelo scroll
+- Quanto mais o usuário desce, mais frames avançam → efeito de produto surgindo
+- Muito mais profissional que um vídeo em loop
+- Performance: frames JPG são leves e carregam progressivamente
+
+#### Por que isso converte
+- Mesmo efeito que Apple usa no iPhone — inspira confiança premium
+- O produto "se apresenta" para o usuário de forma interativa
+- Funciona para qualquer produto físico com boa foto
+- Pode ser feito em < 10 minutos com IA
+
+---
+
+**Fonte**: *"I Built an Animated Product Website in 10 Minutes using AI (Google Anti-Gravity)" — krBzfkpFPP8 (EN)* — 1 transcrição, ~9KB processados.
