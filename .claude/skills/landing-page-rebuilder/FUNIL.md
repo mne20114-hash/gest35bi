@@ -2,7 +2,7 @@
 
 > Uma landing page nunca vende sozinha: ela é **um passo** de um funil. Antes de reconstruir qualquer página, descubra **onde ela está no funil**, de onde o visitante vem e para onde ele vai depois do clique.
 >
-> Status: base inicial. Pronta para receber material de treinamento (vídeos, livros, cases) nas seções marcadas com "Treinamento".
+> Status: base inicial + treinamento em andamento (seção 8).
 
 ## 1. Primeira pergunta: em que ponto do funil está essa página?
 
@@ -96,6 +96,96 @@ Meça cada degrau separadamente, e **corrija o degrau com maior queda primeiro**
 2. **Fase de reconstrução**: deixe um único CTA primário (repetido ≥ 3×) e esconda tudo que desvia do objetivo.
 3. **Entrega**: junto com o `index.html`, liste as páginas do funil que faltam (seção 4) e o que cada uma deve conter.
 
-## 8. Treinamento (a preencher)
+## 8. Treinamento — Vídeos de Referência
 
-> Espaço reservado para frameworks de vídeos/livros que o usuário fornecer: arquitetura de funis, scripts de upsell, sequências de e-mail, benchmarks por nicho.
+> Frameworks extraídos de vídeos fornecidos pelo usuário (arquitetura de funis, upsell, e-mail, benchmarks). Cada vídeo vira uma subseção 8.x.
+
+### 8.1 O Funil Mais Simples para Infoprodutos: Direto + Remarketing e o "Empilhamento de Funis"
+*Fonte: "O FUNIL DE VENDAS mais SIMPLES do mundo para VENDER INFOPRODUTOS" — LGUGYL6wehc (Método VTSD, PT, legenda automática, 16m22s)*
+
+> O autor afirma ter operado funis perpétuos de infoprodutos por mais de 10 anos, com faturamento de seis dígitos mensais, e cita um caso de mais de R$ 150 milhões em um mesmo funil. **Esses números são declarações dele, não verificadas.** O que vale para a skill é a **lógica de priorização**: começar pelo funil mais simples e só depois empilhar complexidade.
+
+#### 1. O "iceberg" da intenção de compra (teoria de Chet Holmes, como o autor apresenta)
+Para cada 100 pessoas que poderiam comprar o seu tipo de produto:
+
+| Fatia | Estado | O que fazer |
+|-------|--------|-------------|
+| **3%** | **Prontos para comprar agora** | Atacar **primeiro**: alta conversão, mas disputada |
+| **7%** | Abertos à ideia de comprar em breve | Remarketing, conteúdo, isca |
+| **30%** | Cientes do problema, sem buscar solução | Conteúdo/relacionamento |
+| **30%** | Sem consciência do problema | Só com educação longa e cara |
+| **30%** | Não vão comprar nunca | **Não gastar tempo nem dinheiro** |
+
+- Percentuais são da teoria citada; use como **ordem de prioridade**, não como medição do seu nicho
+- A maioria das empresas e dos infoprodutores monta **funis de conteúdo** (topo → meio → fundo) e disputa mal os 97% restantes
+- **Tese do autor:** comece pelos 3%. A competição por eles é grande, mas são poucas as pessoas que se oferecem direto a eles com a oferta certa, e **o resultado vem daí**
+
+#### 2. O erro: funil elaborado demais cedo
+Exemplo do que **não** fazer de início: *Instagram → página de conversão → captura de e-mail → order bump → compra → upsell → produto barato → WhatsApp → 3 e-mails*.
+- Difícil de **entender** (até para o time), de **configurar** e com muitos pontos de erro (público, pixel, upsell, e-mails, saída do lead)
+- **Caso contado:** produto de ~R$ 500 (nicho de saúde íntima feminina). O autor montou um funil elaborado com **e-book de entrada** (~15 a 30 vendas/dia, margem apertada, ~10% convertiam para o produto principal = ~1 venda/dia) e restringia o anúncio a ~15 pessoas possíveis/dia. Ao **anunciar direto o produto principal**, passou a falar com **~70 mil pessoas/dia** (3.000 a 10.000 cliques/dia) e, mesmo com taxa de conversão menor, vendeu muito mais
+- **Lição:** cada etapa extra **reduz o alcance** da oferta principal. O funil complexo limitou o tamanho do público endereçável
+
+#### 3. O funil mais simples: Direto + Remarketing
+```
+Anúncio de conversão (Meta, Google, TikTok...) → Página de vendas → Compra
+                                         └─ não comprou → anúncio de remarketing → página de vendas
+```
+- Todos podem fazer **hoje**. É, segundo o autor, o funil que ele operou por anos
+- **Onde buscar os 3%:** termos de busca de quem já quer comprar → **vídeos no YouTube e anúncios no Google** para esses termos, **com oferta direta**. O autor cita clique a ~R$ 0,14 em produtos de R$ 97 a R$ 500 (valor dele, varia)
+- **Por que o direto vence:** o algoritmo de anúncios (Meta/Google) acha os "3%" melhor do que qualquer funil de conteúdo/relacionamento montado à mão; esse público tem o orçamento do ticket e já compra no nicho
+- **Conversão baixa é suficiente:** 0,3% a 0,6% em produto de ~R$ 500 já é muito lucrativo (declaração do autor)
+
+#### 4. Melhorias incrementais sobre o direto
+| Melhoria | O que faz |
+|----------|-----------|
+| **Pré-checkout** | Antes de pagar, abre popup que **pega o WhatsApp**; quem não comprou vai para um funil de WhatsApp (tirar dúvidas) |
+| **Funil de WhatsApp** | Perguntar se há dúvidas, recuperar a venda |
+
+#### 5. Empilhamento de funis (em paralelo, nunca no lugar do direto)
+| Funil | Como funciona |
+|-------|---------------|
+| **Direto + remarketing** | Base. **Traz ~80% do resultado**, segundo o autor |
+| **Conteúdo (descoberta + relacionamento)** | Anúncios de descoberta geram público que viu vídeo; depois relacionamento (lives, YouTube, conteúdo denso) → página de vendas |
+| **Isca digital** | Ex.: pesquisa/diagnóstico do mercado → captura → e-mails → página de vendas |
+| **Produto barato** (ex.: R$ 37) | Entrada em paralelo; depois outros produtos para encadear |
+| **Pré-checkout / quiz / webinário** | Variações para captar telefone, segmentar ou educar |
+| **Lançamento** | Pega a audiência que não comprou, com consciência maior e **oferta melhor** (mais bônus, mais produtos, mentoria) |
+
+Ordem recomendada: **direto → + remarketing → + pré-checkout → + conteúdo/isca/produto barato → lançamento**, **um de cada vez**. Se já tem um funil complexo, pergunte: "eu tenho o simples também?"
+
+#### 6. Os 4 pilares do funil direto (todos precisam funcionar)
+| Pilar | O que é | Detalhe |
+|-------|---------|---------|
+| **Produto** | Interessante e que **gere desejo** | Precisa de **método/mecanismo único com nome próprio** (memorável) e promessa de **eficácia** (faz o que promete) ou **eficiência** (faz em menos tempo/esforço). **Escolha uma coisa para ser melhor**; não dá para ser melhor em tudo |
+| **Copy** | Anúncio, **página de vendas** e **vídeo de vendas** | Se a copy é fraca, um produto bom não vende. Domine as 3 |
+| **Oferta** | Preço, entregáveis, garantia | Precisa ser fácil de produzir e entregar |
+| **Tráfego** | Subir anúncios, público certo, otimizar | Alguém tem que dominar o botão |
+
+- **Exemplo do mecanismo com nome:** a história de um shampoo cuja embalagem trouxe "tecnologia exclusiva" com nome inventado; as vendas subiram, e quando saiu, **caíram e houve reclamações**. Pessoas compram o que acreditam ter **um porquê**. (Relato do autor, não verificado.) O próprio produto dele tem "mecânica do crescimento exponencial estruturado"
+- **Automatizar rápido não basta:** "automatizar o fracasso". Pense sempre em **velocidade com a maior taxa de conversão possível**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Comece pelos 3% que já querem comprar** | O primeiro funil é direto, com oferta explícita para quem está no momento de compra |
+| **Menos etapas = mais alcance** | Cada passo antes da oferta principal encolhe o público; não adie a oferta |
+| **O mais simples primeiro** | Direto + remarketing antes de bump, upsell, quiz, webinar |
+| **Empilhar, não substituir** | Novos funis em paralelo ao direto, um de cada vez |
+| **Deixe o algoritmo achar o público** | Anúncio de conversão direto costuma superar funil de relacionamento montado à mão (segundo o autor) |
+| **Termos de intenção de compra** | Vídeos e anúncios no Google/YouTube para o que o comprador pesquisa |
+| **Baixa conversão pode ser rentável** | Em ticket alto, 0,3 a 0,6% sustenta o negócio |
+| **Recupere quem quase comprou** | Remarketing + pré-checkout com WhatsApp |
+| **Mecanismo único com nome** | Produto memorável e com razão de ser |
+| **Copy e oferta são tão importantes quanto o funil** | Funil bom com produto, copy ou oferta fracos não salva |
+
+#### Aplicação na reconstrução de LP
+- **Classifique a página:** se o produto é de ticket baixo/médio e o tráfego é pago, a LP deve ser **página de vendas direta** (funil direto), não captura de lead
+- **Corte etapas** entre o anúncio e a oferta; a página principal carrega a oferta completa
+- **Entregue junto** a lista das páginas de apoio: **remarketing** (mesma página com urgência/prova), **pré-checkout** (popup de WhatsApp) e **funil de WhatsApp**
+- **Cheque os 4 pilares** na análise: mecanismo único com nome (e está **na copy**), copy de página/vídeo, oferta clara, e se a LP responde ao termo de busca de quem já quer comprar
+- Priorize prova e clareza de oferta sobre elaboração de funil
+
+---
+
+**Fonte**: *"O FUNIL DE VENDAS mais SIMPLES do mundo para VENDER INFOPRODUTOS" — LGUGYL6wehc (PT)* — 1 transcrição (auto-gerada), ~14KB. Treinado só pela transcrição (sem imagens). Números de faturamento, cliques e conversão são **declarações do autor**; percentuais do iceberg são da teoria citada. Trechos de divulgação de curso foram omitidos.
