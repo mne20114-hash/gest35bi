@@ -504,3 +504,194 @@ npm run build
 ---
 
 **Fonte**: *"I Built an Animated Product Website in 10 Minutes using AI (Google Anti-Gravity)" — krBzfkpFPP8 (EN)* — 1 transcrição, ~9KB processados.
+
+---
+
+### 2.4 Parallax 3D com Mouse (Multi-camadas)
+*Fonte: "This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c*
+
+#### O que é e por que usar
+Efeito de profundidade 3D controlado pelo movimento do mouse: cada camada de imagem se move em velocidades diferentes, criando a ilusão de profundidade real. O resultado parece um ambiente 3D interativo feito só com HTML/CSS/JS.
+
+#### Preparação das imagens (Photoshop)
+1. Separar cada elemento da cena em uma camada PNG com fundo transparente (Background Eraser Tool)
+2. Aplicar `Gaussian Blur` leve em camadas mais ao fundo (simula profundidade de campo)
+3. Ajustar cores/fog em cada camada para coerência (Camera Raw, Color Balance)
+4. Exportar cada camada como PNG individual numerada
+
+#### Estrutura HTML
+```html
+<main>
+  <!-- Camadas do fundo para frente — cada uma com class="parallax" -->
+  <img class="parallax" data-speed-x="30" data-speed-y="15" data-speed-z="0"  data-rotation="0"  data-distance="-200" src="layer-bg.png">
+  <img class="parallax" data-speed-x="27" data-speed-y="13" data-speed-z="0"  data-rotation="0"  data-distance="850"  src="layer-fog1.png">
+  <img class="parallax" data-speed-x="22" data-speed-y="10" data-speed-z="5"  data-rotation="5"  data-distance="1200" src="layer-mtn-back.png">
+  <img class="parallax" data-speed-x="15" data-speed-y="7"  data-speed-z="13" data-rotation="10" data-distance="1500" src="layer-mtn-mid.png">
+  <img class="parallax" data-speed-x="8"  data-speed-y="4"  data-speed-z="32" data-rotation="15" data-distance="2000" src="layer-mtn-front.png">
+
+  <!-- Camadas estáticas (sem class parallax) -->
+  <img class="sun-rays"     src="layer-sun.png">
+  <img class="black-shadow" src="layer-shadow.png">
+
+  <!-- Texto -->
+  <div class="parallax text-layer">
+    <h2>Subtitle here</h2>
+    <h1>Main Title</h1>
+  </div>
+
+  <!-- Vignette -->
+  <div class="vignette"></div>
+</main>
+```
+
+**Atributos `data-*` por camada** (fundo → frente, velocidades diminuem):
+
+| Atributo | O que controla | Fundo | ... | Frente |
+|----------|---------------|-------|-----|--------|
+| `data-speed-x` | velocidade horizontal | 30 | ... | 8 |
+| `data-speed-y` | velocidade vertical | 15 | ... | 4 |
+| `data-speed-z` | profundidade (z-axis) | 0 | ... | 53 |
+| `data-rotation` | rotação Y no mouse | 0 | ... | 20 |
+| `data-distance` | posição inicial na animação reveal | -200 | ... | 2000 |
+
+#### CSS base
+```css
+main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.parallax {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  /* NUNCA remover este translate — é a base do cálculo JS */
+  transform: translateX(-50%) translateY(-50%);
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  pointer-events: none;
+}
+
+/* Vignette */
+.vignette {
+  position: absolute;
+  z-index: 100;
+  width: 100%; height: 100%;
+  top: 0; left: 0;
+  background: radial-gradient(ellipse at center,
+    rgba(0,0,0,0) 65%,
+    rgba(0,0,0,0.7) 100%);
+  pointer-events: none;
+}
+```
+
+#### JavaScript — Parallax core
+```js
+const parallaxEls = Array.from(document.querySelectorAll('.parallax'));
+
+function update(cursorX = 0, cursorY = 0) {
+  parallaxEls.forEach(el => {
+    const speedX   = +el.dataset.speedX   || 0;
+    const speedY   = +el.dataset.speedY   || 0;
+    const speedZ   = +el.dataset.speedZ   || 0;
+    const rotation = +el.dataset.rotation || 0;
+
+    // Z-axis: direção depende de qual lado da tela a camada está
+    const isInLeft  = el.getBoundingClientRect().left < window.innerWidth / 2 ? 1 : -1;
+    const leftPx    = parseFloat(getComputedStyle(el).left);
+    const zValue    = (cursorX - leftPx) * isInLeft * 0.1;
+
+    // Rotação suave no eixo Y
+    const rotateDeg = (cursorX / (window.innerWidth / 2)) * 20;
+
+    el.style.transform = `
+      translateX(calc(-50% + ${-cursorX * speedX / 100}px))
+      translateY(calc(-50% + ${ cursorY * speedY / 100}px))
+      perspective(2300px)
+      translateZ(${zValue * speedZ / 100}px)
+      rotateY(${rotateDeg * rotation / 100}deg)
+    `;
+  });
+}
+
+// Render inicial (sem mouse)
+update(0, 0);
+
+window.addEventListener('mousemove', (e) => {
+  // Bloqueia movimento durante reveal animation (ver GSAP abaixo)
+  if (typeof tl !== 'undefined' && tl.isActive()) return;
+
+  const x = e.clientX - window.innerWidth  / 2;
+  const y = e.clientY - window.innerHeight / 2;
+  update(x, y);
+});
+```
+
+#### GSAP — Reveal animation (camadas surgindo ao carregar)
+```html
+<!-- CDN antes de </body> -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+```
+
+```js
+const tl = gsap.timeline();
+
+// Anima cada camada parallax (exceto o texto) subindo do fundo
+const bgLayers = parallaxEls.filter(el => !el.classList.contains('text-layer'));
+
+bgLayers.forEach(el => {
+  const dist = +el.dataset.distance || -200;
+  tl.from(el, {
+    top: `calc(50% + ${dist}px)`,
+    duration: 3.5,
+    ease: 'power3.out'
+  }, '1'); // todas começam em t=1s simultaneamente
+});
+
+// Texto: H1 sobe do rodapé
+const h1 = document.querySelector('.text-layer h1');
+tl.from(h1, {
+  y: window.innerHeight - h1.getBoundingClientRect().top + 200,
+  duration: 2,
+  ease: 'power3.out'
+}, '2.5');
+
+// H2 desce do topo com fade
+tl.from(document.querySelector('.text-layer h2'), {
+  y: -150,
+  opacity: 0,
+  duration: 1.5
+}, '3');
+
+// Navbar e elementos estáticos fazem fade in
+tl.from('.hide', { opacity: 0, duration: 1.5 }, '3');
+```
+
+#### Responsividade
+```js
+const main = document.querySelector('main');
+
+function setMainHeight() {
+  main.style.height = window.innerWidth > 725
+    ? `${window.innerWidth * 0.6}px`
+    : `${window.innerWidth * 1.6}px`;
+}
+setMainHeight();
+window.addEventListener('resize', setMainHeight);
+```
+
+```css
+/* Em telas < 725px: usar height em vez de width nas camadas */
+@media (max-width: 725px) {
+  .layer-bg    { width: initial; height: 310vh; }
+  .layer-fog1  { width: initial; height: 280vh; }
+  /* ... ajustar cada camada proporcionalmente */
+}
+```
+
+**Regra de ouro para converter px → %**: divida o valor em px pela largura da tela de design (ex.: 1440px). `2800px / 1440 = 194.44%`. Para posições top: divida pela altura da janela de design.
+
+---
+
+**Fonte**: *"This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c (EN)* — 1 transcrição, ~60KB processados.
