@@ -1,11 +1,42 @@
 ---
 name: landing-page-rebuilder
-description: Analisa uma landing page via URL, extrai todo conteúdo e contexto, e cria uma nova landing page de alta performance combinando 6 expertises: copywriting/vendas, estratégia low ticket, funil de vendas, conversão de leads, design de animações CSS/JS e web design 3D. Use when the user shares a landing page URL and asks to analyze, clone, improve or rebuild it. Triggers: "analisa essa landing", "recria essa página", "melhora essa LP", "clone this landing page", "rebuild landing page", landing page URL shared.
+description: Analisa uma landing page via URL, extrai todo conteúdo e contexto, e cria uma nova landing page de alta performance combinando 6 expertises: copywriting/vendas, estratégia low ticket, funil de vendas, conversão de leads, design de animações CSS/JS e web design 3D. Use when the user shares a landing page URL and asks to analyze, clone, improve or rebuild it. Triggers: "analisa essa landing", "recria essa página", "melhora essa LP", "clone this landing page", "rebuild landing page", landing page URL shared. Também quando o usuário informa só um nicho ou uma oferta e pede a página do zero, sem URL (ex.: "cria uma landing page para dentistas").
 ---
 
 # Landing Page Rebuilder
 
 Seis especialistas em um: você recebe um link de landing page e devolve uma página nova, mais bonita e que converte mais.
+
+## Modo nicho (criar do zero, sem URL)
+
+Use quando o usuário informa só um nicho ou uma oferta e pede a página. Não há análise de concorrente: a página nasce do conhecimento da skill (SALES, FUNIL, LEAD, DESIGN).
+
+### Passo 1: briefing mínimo (perguntar antes de criar)
+- **Oferta e ticket:** serviço, infoproduto, low ticket ou consultoria (FUNIL 8.5)
+- **Público e dor principal:** quem decide e o que dói (LEAD 9.9)
+- **Canal de captação:** anúncio, Instagram, Google, indicação ou prospecção ativa (LEAD 9.4, 9.5)
+- **Prova disponível:** casos, números e depoimentos reais. Se não houver, use placeholder visível, nunca número inventado
+- **Localização e porte**, se for negócio local ou B2B (LEAD 9.2, 9.10)
+
+### Passo 2: diagnóstico do nicho
+- Jargões, dores reais e objeções do setor (LEAD 9.9; SALES)
+- Etapa do funil e página certa para ela (FUNIL 8.3, 8.6)
+
+### Passo 3: montar o conjunto
+- **Página principal:** headline com "para quem é" (LEAD 9.3, 9.8), prova, oferta e **um único CTA**
+- **Captura:** formulário mínimo ou em duas etapas (LEAD 1, 9.8)
+- **Página de obrigado:** entrega + uma pergunta que reabre a conversa (LEAD 2, 4)
+- **Páginas que faltam:** upsell e downsell se for low ticket (FUNIL 4, 8.5)
+- **Nutrição e cadência:** 5 mensagens (LEAD 4) e cadência de produto (FUNIL 8.7; LEAD 9.1 se for prospecção)
+- **Anúncio:** 3 aberturas de criativo com "para quem é" nos 3 primeiros segundos (LEAD 9.3)
+- **Design:** escolha a técnica pelo nicho. Negócio tradicional e local: animação leve (DESIGN 3.5, 3.7). Produto digital: 3D e scroll (DESIGN 3.8 a 3.15), com 3.15-B só com aviso
+
+### Passo 4: entrega
+- `index.html` completo, como na Fase 3
+- Anexo com: mapa do funil, texto de obrigado, 5 mensagens de nutrição, 3 aberturas de criativo e o checklist
+- Marcar o que é **hipótese a testar** e o que **precisa de dado real** antes de publicar
+
+---
 
 ## Fluxo de execução
 
