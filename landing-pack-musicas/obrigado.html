@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido confirmado | Pack de Músicas</title>
+<style>
+:root{--bg:#0b0b14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#7c5cff;--acc2:#00d2ff;--txt:#f4f4f8;--mut:#a8a8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;min-height:100vh;display:grid;place-items:center;padding:24px}
+.box{max-width:560px;text-align:center}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px}
+p{color:var(--mut);margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:24px 0;text-align:left}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:12px}
+.ph{color:#ffd27a;border:1px dashed #ffd27a;padding:2px 6px;border-radius:6px;font-size:14px}
+.fade{opacity:0;transform:translateY(24px);animation:up .8s ease forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Página de obrigado: confirma a entrega, dá o próximo passo e uma pergunta que reabre a conversa (LEAD 2 e 4). Placeholders em amarelo. -->
+
+<main class="box fade">
+  <h1>Pedido confirmado!</h1>
+  <p>Seu pack está a caminho do e-mail informado na compra.</p>
+
+  <div class="card">
+    <p><strong>Onde procurar:</strong> na caixa de entrada, com o assunto <span class="ph">[ASSUNTO DO E-MAIL]</span>.</p>
+    <p>Não encontrou? Confira a caixa de spam e a pasta de promoções.</p>
+  </div>
+
+  <p>Uma coisa só antes de você sair: responda o e-mail de entrega e conte qual estilo você mais gostou. Assim a gente sabe o que vai para o próximo pack.</p>
+  <a class="btn" href="mailto:CONTATO_EMAIL">Responder e contar qual estilo gostei</a>
+</main>
+
+</body>
+</html>

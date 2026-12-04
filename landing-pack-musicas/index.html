@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack de Músicas Autorais | Download Imediato</title>
+<style>
+:root{--bg:#0b0b14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#7c5cff;--acc2:#00d2ff;--txt:#f4f4f8;--mut:#a8a8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;padding:80px 0;overflow:hidden}
+.blob{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(90px);opacity:.45;z-index:0}
+.blob.a{background:var(--acc);top:-120px;left:-100px}
+.blob.b{background:var(--acc2);bottom:-140px;right:-120px}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:14px;color:var(--mut);background:var(--card)}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:20px 0 16px}
+.sub{color:var(--mut);font-size:1.1rem;max-width:620px;margin:0 auto 28px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:12px;box-shadow:0 10px 30px rgba(124,92,255,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;backdrop-filter:blur(10px)}
+section{padding:70px 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-bottom:12px}
+.lead{color:var(--mut);margin-bottom:28px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card audio{width:100%;margin-top:14px}
+.tilt{transform-style:preserve-3d;transition:transform .3s}
+.tilt:hover{transform:perspective(900px) rotateX(3deg) rotateY(-3deg) translateY(-4px)}
+.fade{opacity:0;transform:translateY(24px);animation:up .8s ease forwards}
+.fade.d1{animation-delay:.15s}
+@keyframes up{to{opacity:1;transform:none}}
+.price{font-size:3rem;font-weight:800;margin:8px 0}
+.price small{font-size:1rem;color:var(--mut);font-weight:400}
+.checks{list-style:none;text-align:left;margin:20px 0;color:var(--mut)}
+.checks li{padding:4px 0}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mut);margin-top:8px}
+.ph{color:#ffd27a;border:1px dashed #ffd27a;padding:2px 6px;border-radius:6px;font-size:14px}
+footer{padding:40px 0;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Modo nicho: pack de músicas autorais para download. Placeholders em amarelo (classe .ph) devem ser substituídos antes de publicar. -->
+
+<header class="hero">
+  <div class="blob a"></div>
+  <div class="blob b"></div>
+  <div class="wrap fade">
+    <span class="tag">Pack digital · Download imediato</span>
+    <h1>Trilhas autorais de vários gêneros para o seu próximo projeto</h1>
+    <p class="sub">Músicas originais, de estilos variados, entregues no seu e-mail logo após a compra. Pagamento único de R$ 19,90.</p>
+    <a class="btn" href="#LINK_CHECKOUT">Quero o pack por R$ 19,90</a>
+    <p class="micro">Pagamento único · Entrega por e-mail</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Ouça antes de comprar</h2>
+    <p class="lead">Amostras de alguns estilos do pack.</p>
+    <div class="grid c3">
+      <div class="card tilt">
+        <strong>Estilo 1</strong><br><span class="ph">[NOME DA FAIXA]</span>
+        <audio controls preload="none" src="amostras/faixa-1.mp3"></audio>
+      </div>
+      <div class="card tilt">
+        <strong>Estilo 2</strong><br><span class="ph">[NOME DA FAIXA]</span>
+        <audio controls preload="none" src="amostras/faixa-2.mp3"></audio>
+      </div>
+      <div class="card tilt">
+        <strong>Estilo 3</strong><br><span class="ph">[NOME DA FAIXA]</span>
+        <audio controls preload="none" src="amostras/faixa-3.mp3"></audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Feito para quem cria projetos com som</h2>
+    <p class="lead">Se você produz vídeos, podcasts ou conteúdos digitais e precisa de trilha sem perder tempo procurando, este pack é para você.</p>
+    <div class="grid c3">
+      <div class="card"><strong>Economize tempo</strong><p class="lead" style="margin:8px 0 0">Tenha músicas prontas para usar, sem garimpar em bibliotecas.</p></div>
+      <div class="card"><strong>Variedade de estilos</strong><p class="lead" style="margin:8px 0 0">Gêneros diferentes para cenas e tons variados.</p></div>
+      <div class="card"><strong>Preço simples</strong><p class="lead" style="margin:8px 0 0">Um pagamento, sem mensalidade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="card tilt" style="text-align:center;max-width:520px;margin:0 auto">
+      <h2>Pack completo</h2>
+      <div class="price">R$ 19,90 <small>pagamento único</small></div>
+      <ul class="checks">
+        <li>✓ Músicas autorais de vários gêneros</li>
+        <li>✓ Entrega por e-mail logo após a compra</li>
+        <li>✓ Sem mensalidade</li>
+      </ul>
+      <a class="btn" href="#LINK_CHECKOUT">Quero baixar agora</a>
+      <p class="micro">Compra segura · <span class="ph">[FORMA DE PAGAMENTO]</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que dizem quem já usou</h2>
+    <p class="lead">Espaço reservado para depoimentos reais.</p>
+    <div class="grid c3">
+      <div class="card"><span class="ph">[DEPOIMENTO 1 · nome e uso]</span></div>
+      <div class="card"><span class="ph">[DEPOIMENTO 2 · nome e uso]</span></div>
+      <div class="card"><span class="ph">[DEPOIMENTO 3 · nome e uso]</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Como recebo o pack?</summary>
+      <p>Você recebe o pack no e-mail informado na compra, logo após a confirmação do pagamento.</p>
+    </details>
+    <details>
+      <summary>Posso usar em projetos comerciais?</summary>
+      <p><span class="ph">[RESPONDER conforme a licença de uso definida]</span></p>
+    </details>
+    <details>
+      <summary>E se eu não gostar?</summary>
+      <p><span class="ph">[POLÍTICA DE REEMBOLSO]</span></p>
+    </details>
+    <details>
+      <summary>Não recebi o e-mail. O que faço?</summary>
+      <p>Confira a caixa de spam e a pasta de promoções. Se não encontrar, fale com a gente em <span class="ph">[CONTATO]</span>.</p>
+    </details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="text-align:center">
+    <h2>Pronto para começar?</h2>
+    <p class="lead">Pagamento único de R$ 19,90 e o pack no seu e-mail.</p>
+    <a class="btn" href="#LINK_CHECKOUT">Quero o pack por R$ 19,90</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span class="ph">[ANO]</span> · <span class="ph">[NOME DA MARCA]</span></div>
+</footer>
+
+</body>
+</html>
