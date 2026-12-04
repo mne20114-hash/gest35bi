@@ -2104,3 +2104,86 @@ Feedback concreto e por seção, que serve de modelo para a nossa etapa de revis
 ---
 
 **Fonte**: *"I Built The Ultimate Claude Website Design Skill (steal this)" — QUI6Ug4cHnE (EN)* — 1 transcrição (auto-gerada), ~14KB. Treinado só pela transcrição (sem frames). A skill "ScrollCraft" em si é distribuída pelo autor numa comunidade e **não foi mostrada por dentro**; as perguntas da entrevista e o comportamento descritos vêm das telas narradas. O nome do hub de assets não é legível na legenda e por isso não foi registrado.
+
+---
+
+## 3.13 Explainer 3D de Interface em Vidro (After Effects): Cards que Reagem ao Ponteiro + Texto Animado no Hover
+*Fonte: "Stunning 3D Glass UI Explainer with Interactive Text - After Effects Tutorial" — qobkYjVL8Og (Stephan Zammit, EN, legenda automática, 35m37s)*
+
+> **Atenção ao escopo:** é um tutorial de **vídeo/motion graphics** (After Effects), não de código web. Serve à skill de duas formas: (1) como **receita para produzir o vídeo-asset** de hero/explainer que entra na LP; (2) como **fonte de princípios** que traduzimos para CSS/JS (vidro, proximidade do ponteiro, escalonamento, easing). A tradução para web (seção final) é nossa; o autor não mostra código web.
+
+### Visão geral do que é construído
+Uma cena de **interface em vidro 3D**: um painel de vidro com 5 cards que sobem em escalonado, câmera que passa da vista frontal para uma vista lateral que revela o 3D, e **cards que se aproximam e acendem conforme o ponteiro passa por cima, com o texto interno animando junto**. O autor mostra só 1 das 4 cenas do vídeo final (a cena 3).
+
+### Fase 0: Planejamento (storyboard + paleta)
+Ferramenta de quadros de projeto (a legenda cita "Milanote", patrocinadora do vídeo): 4 cartões-base: **informações gerais**, **linha narrativa**, **inspirações**, **assets** (ex.: o documento com a expressão usada depois) e **escopo e custo** (útil com cliente, para controlar tempo).
+1. **Storyboard rascunho** (qualquer pessoa pode fazer, mesmo sem saber desenhar): texto → botão → close do botão → clique → cards surgem com mudança de direção da câmera (de lado para revelar o layout 3D) → clique em um card leva ao site
+2. **Referência de estilo:** quadro de imagens de **vidro** (o visual desejado)
+3. **Storyboard de alta fidelidade** (Illustrator/Figma), compartilhado com o cliente para aprovação antes de animar. Mostra **mudança de cor** (do tom frio de inverno para um pôr do sol vibrante ao clicar em "start")
+4. **Paleta a partir de fotos reais:** use **fotos da mesma cena em horários/climas diferentes**, clique numa cor para duplicar o cartão (Alt) e pegue o tom com conta-gotas. Como saem de fotos de natureza, as cores combinam entre si. Resultado: pares de cores "frio → quente" que casam
+
+### Fase 1: Cena base (composição 1920×1080 "scene three")
+- **Fundo:** sólido com efeito *Gradient Ramp* usando 2 cores da paleta
+- **Ondulações:** retângulos com **cantos 100% arredondados**, só contorno (branco, largura ~4), opacidades 10% → 60% em **6 camadas concêntricas** (duplicar, diminuir o tamanho, subir a opacidade)
+- **Grid sutil:** efeito *Grid*, borda 1, opacidade ~20%
+
+### Fase 2: Vidro 3D realista
+1. **Painel de vidro:** retângulo ~840×920, arredondamento ~60, cor da paleta → camada 3D com o **renderizador 3D avançado**. Dica de fluidez: nas opções de render, baixar *quality* e *smoothness* para 1 durante a edição e **voltar ao alto na exportação**
+2. **Material:** brilho especular **90%**, metal **80%**. **Geometria:** bevel *convex*, bevel depth 1, extrusão 5
+3. **Câmeras:** frontal + **câmera lateral filha de um null "side camera animator"** (rotaciona o null para animar a mudança de ângulo). Lente 20 mm
+4. **Luzes:** várias *point lights* (raio ~500, falloff ~2000) **posicionadas só para pegar as bordas** (cima, baixo, laterais, ajustando para evitar reflexo indesejado) → parece vidro
+5. **Transparência:** preenchimento do painel em **30%**
+6. **Desfoque do fundo (backdrop blur):** duplicar o painel ("background glass blur"), opacidade 100%, efeito *Fast Box Blur* (~6) com a **chave de ajuste (adjustment layer) ligada**, posicionado logo **abaixo** do vidro
+7. **Borda diferente do miolo:** *stroke* de 0,5, opacidade 50%, cor da paleta, o que dá o aspecto realista de aresta de vidro
+
+### Fase 3: Cards e animação de entrada
+- Duplicar painel + blur → "card one" / "card blur one" (≈765×140, arredondamento 20). **Parentear** o blur ao card e a camada de texto ao card; os cards ao painel
+- **5 cards** empilhados; **escalonar a entrada** (card 2 = +2 frames, 3 = +4, 4 = +6, 5 = +8)
+- Cada card sai de perto da câmera (posição Z ≈ 1400) até o repouso. **Easing: começa rápido e termina lento** (editor de gráfico, puxar a alça final)
+- **Luz ambiente (~50%)** para clarear os cards no início; trocar a cor dos cards por um tom diferente do fundo (senão somem)
+- **Painel sobe** (~2 s) depois que os cards se assentam; a câmera muda da frente para a lateral nesse momento
+
+### Fase 4: Interação por ponteiro (o "wow" da cena)
+- Um **null 3D "Effector"** representa o ponteiro. Cada card é um *affected layer*: **quanto mais perto do effector, mais ele é puxado** (posição) e **muda de cor** (de azul para branco, ajustando o "color from/to")
+- Usado um **preset pago** de mograph (versão "world" porque os cards têm pais); o autor indica tutorial para fazer sem o preset
+- **Texto reage ao mesmo effector:** composição de texto com 2 animações com marcadores:
+  - 0 → 1 s: **revelação** do texto com *track matte* (gradiente linear branco→rosa com opacidade 0→100%, a luz "varre" o texto e a camada começa a 20% para ficar apagada)
+  - ~4 s → 6 s: **"selection animation"** (texto acende) + círculo que **cresce de 0 a 100%** e se preenche
+  - Na cena principal, cada camada de texto usa **Time Remap** controlado pela proximidade do effector (propriedade especial de 4 → 6 s). Se o layer for composição, **copiar o anchor point (960, 180, 0)** para o expression, ou não responde
+- **Ponteiro 3D** renderizado à parte e colocado por cima: é pai do effector, mas **uma expressão converte a posição 3D em 2D** (para não ser distorcido pelo ambiente 3D); recebe *Tint* branco (~65%) + cópia em modo *Screen* para brilhar
+- **Acabamento:** camada de ajuste com **Curves** (mais contraste) e exportar com a qualidade alta
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Planejar antes de animar** | Storyboard simples → de alta fidelidade → aprovação do cliente → animação |
+| **Paleta de fotos reais** | Mesma cena em dois climas dá pares de cores coesos (ex.: gelo → pôr do sol) |
+| **Vidro realista = luz só nas bordas + miolo translúcido + desfoque do fundo + borda de cor diferente** | Receita do material |
+| **Easing: sai rápido, chega devagar** | Todas as entradas |
+| **Escalonar a entrada** | 2 frames entre cards (≈ 2 a 8 frames) em vez de tudo de uma vez |
+| **Proximidade do ponteiro dirige 3 propriedades** | Posição (puxa), cor (acende) e texto (anima) respondem ao mesmo "effector" |
+| **Preparar a interação por marcadores** | Intro (0 a 1 s) e hover (4 a 6 s) na mesma composição de texto |
+| **Um ponteiro falso convence** | O cursor 3D brilhante em cima da cena vende a sensação de interface real |
+| **Camada de ajuste final** | Curves/contraste unificam a cena |
+
+### Tradução para a landing page (nossa interpretação, não do vídeo)
+| Efeito do vídeo | Equivalente web |
+|-----------------|-----------------|
+| Painel de vidro com desfoque do fundo | `backdrop-filter: blur(6–20px)`; fundo `rgba(255,255,255,.08–.3)`; `border: 1px solid rgba(255,255,255,.25)`; gradiente fino nas bordas; sombra interna sutil (ver "Glassmorphism card", seção 2) |
+| Luz só nas bordas | `box-shadow: inset 0 1px 0 rgba(255,255,255,.4)` e borda com gradiente (pseudo-elemento com `mask`) |
+| Entrada em cascata dos cards | `animation-delay: calc(var(--i) * 80ms)`; easing `cubic-bezier(.16,1,.3,1)` (rápido → lento) |
+| Cards puxados pelo ponteiro | JS: `pointermove` calcula a distância ao centro de cada card; `transform: translateZ()/translateY()` e `--glow` proporcionais; `will-change: transform` |
+| Cor que acende no hover | variável CSS `--glow` (0→1) em `background`/`color` com `transition` curta |
+| Texto que "acende" varrendo | `background-clip:text` com `linear-gradient` animando `background-position` |
+| Vista frontal → lateral 3D | `perspective` no pai + `rotateX/rotateY` do container ao entrar na seção (3.4) |
+| Vídeo-asset do hero | Exportar do AE em MP4/WebM (poster em imagem, `muted loop playsinline`), com fallback estático e `prefers-reduced-motion` |
+
+### Quando usar na landing page rebuilder
+- Seção de **"como funciona"/explainer de produto digital (SaaS, app, infoproduto com plataforma)**: o vídeo de UI em vidro substitui o screenshot estático
+- Quando houver **designer/motion** na equipe e orçamento para um asset em vídeo; caso contrário, use a tradução CSS/JS acima
+- Planejamento (storyboard + paleta por foto) vale para **qualquer** reconstrução, inclusive sem vídeo
+
+---
+
+**Fonte**: *"Stunning 3D Glass UI Explainer with Interactive Text — After Effects Tutorial" — qobkYjVL8Og (EN)* — 1 transcrição (auto-gerada), ~30KB. Treinado só pela transcrição (sem frames). Valores numéricos (tamanhos, opacidades, frames) vêm da fala do autor. Dependem de preset pago de mograph e de um documento de expressão que o autor compartilha na descrição; não reconstruí o conteúdo dessas expressões. A tabela de tradução para web é interpretação da skill.
