@@ -1445,3 +1445,133 @@ swiperAnimation();
 | **Loader sem biblioteca** | Keyframes 0/10/90/100%, delays escalonados com `nth-child`, `setTimeout` e estado inicial declarado |
 | **Toggle com flag** | Variável 0/1 alterna o `top` do menu; a animação fica no CSS (`transition`) |
 | **Assets locais** | Baixe vídeo e fonte para o projeto: links de terceiros (Vimeo) expiram |
+
+---
+
+## 3.8 Site 3D "Explodido" (Exploded View) com Scroll: Imagem → Vídeo → Frames → Anti-Gravity
+*Fonte: "Build $10,000 AI 3D Websites in 10 Minutes (Google Anti-Gravity Full Tutorial)" — DJMsXSr1jec (EN, legenda automática, 10m17s)*
+
+> Variação da 3.3: em vez do produto "surgindo", o produto **se desmonta** (exploded view) conforme o scroll. É o efeito de página de produto da Apple. O autor usa um fone de ouvido (Sony WH-1000XM6) como exemplo; serve para qualquer produto físico com partes (device, tênis, relógio, embalagem).
+
+### O resultado esperado
+- Hero com o produto montado, em formato **horizontal** (o hero é horizontal)
+- Ao descer, o produto se abre em câmera lenta e as peças aparecem separadas
+- Seções seguintes (tecnologia, specs, features) entram sobre o produto, com textos curtos e números grandes ("30 mm driver", "plastic-free packaging")
+- Tudo controlado pelo scroll: o usuário pode parar em qualquer ponto da desmontagem
+
+### Stack
+
+| Ferramenta | Função |
+|------------|--------|
+| **Google Whisk** (a legenda grafa "Viscom/Visque"; pelo contexto, gerador de imagem do Google com "Subject" e galeria) | Gerar a imagem inicial (produto montado) e a final (exploded view) |
+| **Google Flow** (modo *Frames to Video*) | Gerar o vídeo de transição entre a imagem inicial e a final |
+| **EZgif** (*Video to JPG*) | Converter o vídeo em frames numerados |
+| **Google Anti-Gravity** + **Node.js** | IDE que monta o site a partir de um prompt único e dos frames |
+| **Gemini 3 Pro (high)** | Modelo recomendado no Anti-Gravity para o melhor resultado |
+
+### Pipeline passo a passo
+
+**0. Pacote de prompts (3 prompts)**
+O autor prepara um documento com 3 prompts e cola o que precisar em cada etapa: (1) prompt universal de imagem de produto, (2) prompt de exploded view, (3) prompt de animação do Flow. Os textos originais estão num doc externo do autor; os modelos abaixo são reconstruídos pela descrição do vídeo, então ajuste ao seu produto.
+
+**1. Imagem inicial: produto montado (Whisk)**
+1. Salve uma foto boa do produto (busca no Google)
+2. No Whisk, adicione a foto no campo **Subject**
+3. Cole o prompt universal **com a descrição do produto**
+4. No topo do prompt, peça a orientação: *"horizontal orientation, premium high-end product shot"*, porque ela serve ao hero
+5. Gere e salve a melhor
+
+```
+[Orientação] Horizontal orientation. Premium, high-end product shot.
+[Produto] <descrição: marca, modelo, cor, materiais>
+Studio lighting, dark gradient background, glossy reflections,
+photorealistic, centered, no text, no watermark.
+```
+
+**2. Imagem final: exploded view (Whisk)**
+- Troque o prompt universal pelo prompt de **explosão** e gere
+- Descarte as versões em que a explosão é grande demais ou as peças ficam sem sentido. O autor escolheu a mais controlada ("the explosion is too massive" foi motivo de descarte)
+- Alternativa: gerar uma vista lateral e criar a animação com Veo
+
+```
+Exploded view of [PRODUTO]: all internal components floating
+separated in mid-air, evenly spaced, same camera angle, same lighting
+and background as the assembled shot. Technical showcase, photorealistic.
+```
+
+**3. Animar (Flow → Frames to Video)**
+1. Novo projeto → **Frames to Video**
+2. Primeiro frame = imagem montada; último frame = imagem explodida
+3. Cole o prompt de animação e gere **2 versões de uma vez**
+4. Escolha a melhor e baixe a versão **upscale**
+
+```
+Smooth the transition from the assembled product to exploded view.
+Slow motion, professional internal tech showcase, Apple style animation,
+high quality professional 3D explosion. Show slow, professional
+disassembly of the parts before showing the exploded view.
+```
+
+> **Truque do prompt:** a IA não entende bem a palavra "explosion", então o prompt fala em *desmontagem lenta e profissional das peças antes de mostrar a vista explodida*. Se o resultado ficar ruim, refine o prompt e gere de novo. A primeira e a última imagem precisam estar **exatamente** como você quer, porque o vídeo é só a interpolação entre elas.
+
+**4. Vídeo → frames (EZgif)**
+- *Video to JPG* → suba o vídeo → **FPS = 30** → *Convert to JPG* → *Download frames as ZIP*
+- Conta do autor: 30 fps × 8 s ≈ **240 frames**. Cada frame vira um ponto do scroll
+- Nomeie o ZIP de forma clara (ex.: `exploded-view-<produto>`)
+
+**5. Preparar o ambiente (uma vez só)**
+```bash
+# Instalar Google Anti-Gravity (DMG no macOS) e entrar com conta Google
+# que tenha plano Pro (limites maiores)
+# Instalar Node.js (nodejs.org) se ainda não tiver
+```
+- Crie uma pasta de projeto no desktop e **abra exatamente essa pasta** no Anti-Gravity
+- Descompacte o ZIP de frames e copie a pasta de frames para dentro do projeto
+
+**6. Gerar o site (um prompt só)**
+- Cole o prompt do autor no painel direito, com o modelo **Gemini 3 Pro (high)**
+- O texto original está no doc dele. Modelo reconstruído, com a mesma ideia do prompt oneshot da 3.3:
+
+```
+Build a scroll-driven 3D product website for [PRODUTO] using Next.js/Node.
+Use the image sequence in /[pasta-dos-frames] as a scroll animation:
+the product starts assembled in the hero and disassembles into an
+exploded view as the user scrolls. Sections over the animation:
+technology, key specs, sustainability, final CTA.
+Style: dark, premium, Apple-like, large typography, minimal text.
+```
+
+**7. Rodar local**
+```bash
+cd <pasta-do-projeto>
+npm install
+npm run dev
+# abrir o localhost que aparecer
+```
+- Deploy: mesmo fluxo do Netlify descrito na 3.3
+
+### Resultado visto no vídeo
+Seções "Technology redefined", "30 mm precision driver", "V1 integrated processor unlocks the full potential of noise cancelling" e "plastic-free packaging": cada uma é texto curto sobre o produto em movimento.
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Dois frames bem escolhidos valem o vídeo** | Primeiro e último frame ditam o resultado. Gere várias versões e descarte as exageradas antes de animar |
+| **Imagem do hero em horizontal** | Peça a orientação no prompt da imagem, para o hero não precisar de corte nem de fundo extra |
+| **Mesma câmera, luz e fundo nas duas imagens** | Evita "pulo" visual na interpolação e deixa a desmontagem fluida |
+| **Descreva o movimento, não o efeito** | "Desmontagem lenta e profissional das peças" funciona melhor que "explosão" |
+| **Scroll como timeline** | 30 fps × ~8 s ≈ 240 frames; o scroll avança os frames, e o usuário controla o ritmo |
+| **Texto mínimo, número grande** | Specs curtas (30 mm, V1, QN1) sobre o produto, no estilo Apple |
+| **Um prompt único no Anti-Gravity** | O prompt oneshot + pasta de frames gera o site; depois é só rodar com `npm run dev` |
+| **Modelo forte no passo do código** | Gemini 3 Pro (high) para a montagem; os limites do plano Pro da Google ajudam na geração de vídeo |
+| **Preço percebido** | Pelo mesmo motivo da 3.1 e da 3.3: o efeito 3D do produto sustenta posicionamento premium |
+
+### Quando usar na landing page rebuilder
+- Produto físico com partes visíveis ou com apelo tecnológico (fone, relógio, tênis, device, cosmético com camadas)
+- Página que precisa de "uau" no hero e prova de qualidade (alto ticket)
+- Evitar em oferta digital/infoproduto sem objeto físico; use os efeitos das seções 3.4 a 3.7
+
+---
+
+**Fonte**: *"Build $10,000 AI 3D Websites in 10 Minutes (Google Anti-Gravity Full Tutorial)" — DJMsXSr1jec (EN)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem frames). Os prompts originais ficam num doc externo do autor, por isso os blocos de prompt acima são modelos reconstruídos.
