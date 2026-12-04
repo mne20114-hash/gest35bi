@@ -206,13 +206,13 @@ document.querySelectorAll('.card-3d').forEach(card => {
 
 ## 3. Treinamento — Vídeos de Referência
 
-### 3.1 Workflow: Sites Animados com Claude AI
+#### 3.1 Workflow: Sites Animados com Claude AI
 *Fonte: "COMO CRIAR SITES ANIMADOS COM CLAUDE" — hCD7HhpszfA*
 
-#### O problema padrão
+### O problema padrão
 Quando você pede um site ao Claude sem referências, ele entrega algo com "cara de ar" — layout genérico, sem personalidade, animações ausentes ou inconsistentes.
 
-#### Os 3 recursos que transformam o resultado
+### Os 3 recursos que transformam o resultado
 
 **1. motionsites.ai** — biblioteca de heroes prontos com prompt copiável
 - Acesse → filtre por "Hero" + "Popular" + "Gratuito"
@@ -227,7 +227,7 @@ Quando você pede um site ao Claude sem referências, ele entrega algo com "cara
 - 60+ animações prontas em CSS e JS
 - O Claude usa como cardápio para escolher o que combina com cada seção
 
-#### Prompt estruturado para Claude
+### Prompt estruturado para Claude
 
 ```
 Utilize essa animação de Hero como referência para a primeira dobra da minha página [colar código do hero].
@@ -253,10 +253,10 @@ Ao aplicar o hero, combine a identidade visual ao componente, mantendo coerênci
 - Pricing toggle animado
 - Interatividade em elementos funcionais (checkboxes, aprovações)
 
-#### Princípio do autor
+### Princípio do autor
 > "A maior habilidade que você precisa ter é conseguir entender quais são as ideias que vão combinar dentro do seu site, que vai trazer a ideia para o cliente de que você teve cuidado e pensou muito bem em como casar as ideias para gerar fluidez."
 
-#### Impacto no preço percebido
+### Impacto no preço percebido
 | Versão | Aparência | Preço que o cliente aceita |
 |--------|-----------|---------------------------|
 | Sem referência | Página branca genérica | ~R$ 500 |
@@ -264,13 +264,13 @@ Ao aplicar o hero, combine a identidade visual ao componente, mantendo coerênci
 
 ---
 
-### 3.2 Integração 3D com Spline + HTML/CSS
+#### 3.2 Integração 3D com Spline + HTML/CSS
 *Fonte: "Build a Stunning 3D Website with HTML, CSS & Spline" — oskiEydAaok*
 
-#### O que é Spline
+### O que é Spline
 Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3D avançada. Permite criar, animar e exportar objetos 3D com interatividade (cursor tracking, rotação, etc.) direto para a web.
 
-#### Fluxo de integração
+### Fluxo de integração
 
 ```
 1. spline.design → criar conta grátis
@@ -290,7 +290,7 @@ Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3
 <spline-viewer url="https://prod.spline.design/SEU-ID/scene.splinecode"></spline-viewer>
 ```
 
-#### Posicionamento do objeto 3D
+### Posicionamento do objeto 3D
 
 ```css
 .robot-3d {
@@ -301,7 +301,7 @@ Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3
 }
 ```
 
-#### Responsividade do 3D
+### Responsividade do 3D
 
 ```css
 /* Tablet */
@@ -324,7 +324,7 @@ Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3
 }
 ```
 
-#### Efeito de fundo: gradient + glow
+### Efeito de fundo: gradient + glow
 
 ```html
 <img class="image-gradient" src="gradient.png" alt="">
@@ -353,7 +353,7 @@ Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3
 }
 ```
 
-#### Badge/tag com gradiente animado
+### Badge/tag com gradiente animado
 
 ```css
 .tag-box {
@@ -386,7 +386,7 @@ Ferramenta browser-based de design 3D — sem software complexo, sem modelagem 3
 }
 ```
 
-#### AOS (Animate On Scroll) — setup rápido
+### AOS (Animate On Scroll) — setup rápido
 
 ```html
 <!-- No <head> -->
@@ -424,13 +424,13 @@ nav a, .btn-signin { z-index: 999; position: relative; }
 
 ---
 
-### 3.3 Site de Produto 3D com Scroll Animation + IA
+#### 3.3 Site de Produto 3D com Scroll Animation + IA
 *Fonte: "I Built an Animated Product Website in 10 Minutes using AI" — krBzfkpFPP8*
 
-#### O resultado esperado
+### O resultado esperado
 Site de produto com scroll-driven animation: o produto "surge" conforme o usuário desce a página — técnica usada por Apple, app builders e produtos tech premium. Funciona para qualquer produto físico (suco, garrafa, embalagem, device).
 
-#### Stack completo
+### Stack completo
 
 | Ferramenta | Função |
 |------------|--------|
@@ -440,7 +440,7 @@ Site de produto com scroll-driven animation: o produto "surge" conforme o usuár
 | **Google Anti-Gravity** | Montar o site com scroll animation usando os frames |
 | **Netlify** | Deploy do site estático (pasta `out`) |
 
-#### Pipeline passo a passo
+### Pipeline passo a passo
 
 **1. Gerar imagem do produto (Google Whisk / Freepik Spaces)**
 ```
@@ -492,13 +492,13 @@ npm run build
 # → URL temporária gerada na hora
 ```
 
-#### Técnica de scroll animation com frames
+### Técnica de scroll animation com frames
 - Os frames do vídeo funcionam como um "flipbook" controlado pelo scroll
 - Quanto mais o usuário desce, mais frames avançam → efeito de produto surgindo
 - Muito mais profissional que um vídeo em loop
 - Performance: frames JPG são leves e carregam progressivamente
 
-#### Por que isso converte
+### Por que isso converte
 - Mesmo efeito que Apple usa no iPhone — inspira confiança premium
 - O produto "se apresenta" para o usuário de forma interativa
 - Funciona para qualquer produto físico com boa foto
@@ -510,19 +510,19 @@ npm run build
 
 ---
 
-### 3.4 Parallax 3D com Mouse (Multi-camadas)
+#### 3.4 Parallax 3D com Mouse (Multi-camadas)
 *Fonte: "This Cool JavaScript Effect Will Make Your Website 3D!" — Yo3j_Dx4u7c*
 
-#### O que é e por que usar
+### O que é e por que usar
 Efeito de profundidade 3D controlado pelo movimento do mouse: cada camada de imagem se move em velocidades diferentes, criando a ilusão de profundidade real. O resultado parece um ambiente 3D interativo feito só com HTML/CSS/JS.
 
-#### Preparação das imagens (Photoshop)
+### Preparação das imagens (Photoshop)
 1. Separar cada elemento da cena em uma camada PNG com fundo transparente (Background Eraser Tool)
 2. Aplicar `Gaussian Blur` leve em camadas mais ao fundo (simula profundidade de campo)
 3. Ajustar cores/fog em cada camada para coerência (Camera Raw, Color Balance)
 4. Exportar cada camada como PNG individual numerada
 
-#### Estrutura HTML
+### Estrutura HTML
 ```html
 <main>
   <!-- Camadas do fundo para frente — cada uma com class="parallax" -->
@@ -557,7 +557,7 @@ Efeito de profundidade 3D controlado pelo movimento do mouse: cada camada de ima
 | `data-rotation` | rotação Y no mouse | 0 | ... | 20 |
 | `data-distance` | posição inicial na animação reveal | -200 | ... | 2000 |
 
-#### CSS base
+### CSS base
 ```css
 main {
   position: relative;
@@ -589,7 +589,7 @@ main {
 }
 ```
 
-#### JavaScript — Parallax core
+### JavaScript — Parallax core
 ```js
 const parallaxEls = Array.from(document.querySelectorAll('.parallax'));
 
@@ -631,7 +631,7 @@ window.addEventListener('mousemove', (e) => {
 });
 ```
 
-#### GSAP — Reveal animation (camadas surgindo ao carregar)
+### GSAP — Reveal animation (camadas surgindo ao carregar)
 ```html
 <!-- CDN antes de </body> -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -671,7 +671,7 @@ tl.from(document.querySelector('.text-layer h2'), {
 tl.from('.hide', { opacity: 0, duration: 1.5 }, '3');
 ```
 
-#### Responsividade
+### Responsividade
 ```js
 const main = document.querySelector('main');
 

@@ -134,7 +134,7 @@ Checklist rápido:
 
 > Frameworks extraídos de vídeos fornecidos pelo usuário (captação, velocidade de resposta, qualificação, cadências, recuperação). Cada vídeo vira uma subseção 9.x. Para **cadência de recuperação por e-mail e WhatsApp**, veja também FUNIL.md, seção 8.7.
 >
-> **Agrupamento:** 9.1 e 9.9 são os guias de prospecção B2B (9.9 aprofunda 9.1). 9.2, 9.6 e 9.10 tratam de montar listas com ferramentas (9.2 manual; 9.6 e 9.10 com IA e Apify; 9.10 complementa 9.6). 9.3, 9.4 e 9.8 tratam de qualificar na origem (anúncio, objetivo de campanha, formulário). 9.5 é captação orgânica. 9.7 tem baixa relevância e não deve entrar nas entregas. Para o funil e os critérios de passagem, ver FUNIL.md 8.2 e 8.4.
+> **Agrupamento:** 9.1 e 9.9 são os guias de prospecção B2B (9.9 aprofunda 9.1). 9.2, 9.6 e 9.10 tratam de montar listas com ferramentas (9.2 manual; 9.6 e 9.10 com IA e Apify; 9.10 complementa 9.6). 9.3, 9.4 e 9.8 tratam de qualificar na origem (anúncio, objetivo de campanha, formulário). 9.5 é captação orgânica. 9.7 tem baixa relevância; se for usada, as ressalvas da própria seção devem acompanhar. Para o funil e os critérios de passagem, ver FUNIL.md 8.2 e 8.4.
 
 ### 9.1 Prospecção: Volume de Atividade, Lead Time, Indicação, Base Inativa e o Passo a Passo B2B
 *Fonte: "Tá faltando cliente? Essa é a melhor forma de prospectar | Thiago Concer" — w-zDbEIuuQk (PT, legenda automática, 10m01s)*
@@ -446,7 +446,7 @@ O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os cl
 ### 9.7 Lista de Perfis por Seguidores/Comentários e Grupos (baixa relevância; usar com cautela)
 *Fonte: "COMO GERAR 1000 LEADS GRÁTIS EM 5 MINUTOS" — m2eAkyV3vdk (Athos IA, PT, legenda automática, 5m42s)*
 
-> **Pouco aproveitável pela skill.** Parte da ideia é boa (público de **influenciador do nicho** como filtro de interesse), mas o método é **coleta em massa de perfis de terceiros** seguida de mensagem fria. Registrado para completude; **não incorporar às entregas** sem as ressalvas abaixo. Divulgação de consultoria e de solução de envio automático cortada.
+> **Pouco aproveitável pela skill.** Parte da ideia é boa (público de **influenciador do nicho** como filtro de interesse), mas o método é **coleta em massa de perfis de terceiros** seguida de mensagem fria. Registrado para completude; use com as ressalvas abaixo. Divulgação de consultoria e de solução de envio automático cortada.
 
 #### O que o vídeo mostra
 | # | Passo | Detalhe |
@@ -641,7 +641,7 @@ Taxas são do **caso dele**; cada negócio deve medir as suas. Conselho: seja re
 
 #### Ressalvas
 - **Custos e limites** do serviço de extração e dos planos do assistente: o autor **não testou** o plano gratuito do assistente; confira antes de depender
-- **LGPD, termos das plataformas, contato frio:** ver 9.2, 9.6 e 9.9. Criar e enviar **prévia sobre o negócio de um terceiro** sem pedir é possível, mas **não use marca ou conteúdo dele de forma que sugira vínculo ou autorização** (alerta da skill)
+- **LGPD, termos das plataformas, contato frio:** ver 9.2, 9.6 e 9.9. Criar e enviar **prévia sobre o negócio de um terceiro** sem pedir é possível, com cuidado para não sugerir vínculo ou autorização que não existe (alerta da skill)
 - A interface de conectores muda; o autor relata erro na 1ª instalação resolvido **reiniciando o app**
 
 ---

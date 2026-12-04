@@ -58,7 +58,7 @@ Aplica as 6 skills em camadas:
 - [ ] Formulário com ≤ 3 campos, botão com benefício (não "Enviar") e `type`/`inputmode` corretos no mobile
 - [ ] Nenhum `alert()`, `console.log` ou TODO no código
 - [ ] Captura com contato ativo: informar a origem, oferecer descadastro e coletar só o necessário (LEAD 9.2, 9.5)
-- [ ] Nenhuma entrega que recomende raspagem ou envio em massa de perfis de terceiros (LEAD 9.7)
+- [ ] Ao citar raspagem ou envio em massa de perfis de terceiros, incluir os riscos (termos de uso, LGPD) (LEAD 9.2, 9.6, 9.7, 9.10)
 - [ ] Números de vídeos (faturamento, conversão, CPL) citados como declaração do autor, nunca como fato da skill
 
 ## Referências detalhadas

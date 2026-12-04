@@ -22,10 +22,10 @@ Skill concluída e fechada. Todos os treinamentos foram incorporados e a revisã
 
 ## Pendências
 
-Nenhuma pendência da skill. Pontos para uma futura limpeza (opcionais):
-- Em DESIGN.md, as subseções 3.1 a 3.4 usam `###` e 3.5 a 3.7 usam `##`. Padronizar o nível de título
+Nenhuma. Decisões tomadas:
+- Títulos do DESIGN.md padronizados: 3.1 a 3.15 são todos `##`, e os subtítulos são `###`
+- Pedidos de raspagem ou envio em massa (9.2, 9.6, 9.7, 9.10): a skill não bloqueia nem proíbe. Apenas informa os riscos (termos de uso, LGPD)
 - Vídeo `Ud_hP2raTmk` (playlist PLR8vwzPMSh98): sem legenda, descartado
-- Os vídeos de geração de leads com IA e raspagem de perfis (9.2, 9.6, 9.7, 9.10) carregam alertas de termos de uso e LGPD. Revisar se a skill deve recusar envio em massa de perfis
 
 ## Método de trabalho (como cada vídeo foi treinado)
 
