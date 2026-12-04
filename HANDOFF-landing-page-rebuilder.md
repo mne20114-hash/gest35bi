@@ -27,6 +27,14 @@ Nenhuma. Decisões tomadas:
 - Pedidos de raspagem ou envio em massa (9.2, 9.6, 9.7, 9.10): a skill não bloqueia nem proíbe. Apenas informa os riscos (termos de uso, LGPD)
 - Vídeo `Ud_hP2raTmk` (playlist PLR8vwzPMSh98): sem legenda, descartado
 
+## Como testar a skill (próxima sessão)
+
+1. Abrir uma nova seção e pedir: "analisa essa landing: <URL>" (use uma LP real de baixa complexidade)
+2. Conferir a Fase 1: a análise cita copy, estrutura, funil, captura, oferta e identidade visual?
+3. Conferir a Fase 2: a reconstrução usa as 6 camadas da SKILL.md e aponta as seções certas (FUNIL 8.x, LEAD 9.x, DESIGN 3.x)?
+4. Conferir a Fase 3 e o checklist da SKILL.md item por item
+5. Anotar o que faltou ou ficou genérico e, se for o caso, registrar aqui como nova pendência
+
 ## Método de trabalho (como cada vídeo foi treinado)
 
 1. Pegar a legenda pelo **Apify**, ator `johnvc/YoutubeTranscripts`, com a ferramenta `mcp__General_agent__call-actor` (precisa carregar o schema com ToolSearch: `select:mcp__General_agent__fetch-actor-details,mcp__General_agent__call-actor,mcp__General_agent__get-dataset-items`). Entrada: `{"youtube_url": "<URL>", "languages": ["pt","en"], "include_metadata": true}`, `waitSecs: 45`. Depois `get-dataset-items` com `fields=title,language_code,is_generated,duration_human,channel_name,non_timestamped`
