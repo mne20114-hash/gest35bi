@@ -2,7 +2,7 @@
 
 > Lead é pessoa com interesse, não cliente. Converter lead é **reduzir o tempo e o atrito entre o interesse e a decisão**. Esta skill cobre três momentos: capturar bem, responder rápido e nutrir até a compra.
 >
-> Status: base inicial. Pronta para receber material de treinamento (vídeos, livros, cases) nas seções marcadas com "Treinamento".
+> Status: base inicial + treinamento em andamento (seção 9).
 
 ## 1. Capturar: o formulário é a primeira venda
 
@@ -130,6 +130,70 @@ Checklist rápido:
 - [ ] Página de obrigado com entrega + um próximo passo
 - [ ] Sequência de nutrição (5 mensagens) e plano de recuperação listados
 
-## 9. Treinamento (a preencher)
+## 9. Treinamento — Vídeos de Referência
 
-> Espaço reservado para frameworks de vídeos/livros que o usuário fornecer: scripts de WhatsApp, cadências de follow-up, qualificação, recuperação de carrinho, benchmarks por nicho.
+> Frameworks extraídos de vídeos fornecidos pelo usuário (captação, velocidade de resposta, qualificação, cadências, recuperação). Cada vídeo vira uma subseção 9.x. Para **cadência de recuperação por e-mail e WhatsApp**, veja também FUNIL.md, seção 8.7.
+
+### 9.1 Prospecção: Volume de Atividade, Lead Time, Indicação, Base Inativa e o Passo a Passo B2B
+*Fonte: "Tá faltando cliente? Essa é a melhor forma de prospectar | Thiago Concer" — w-zDbEIuuQk (PT, legenda automática, 10m01s)*
+
+> Palestra de vendas sobre **gerar oportunidades** (prospecção). Cobre os dois lados: **inbound** (quem levanta a mão) e **outbound** (prospecção ativa). Números citados são **declarações do palestrante**, não verificados.
+
+#### Ideias-base
+| Ideia | O que o autor diz |
+|-------|-------------------|
+| **Prospecção é o oxigênio da venda** | Vender é trabalhar com **oportunidades**; só "pinga venda" se há gente entrando. Prospectar mais = vender mais |
+| **Oferta é a 1ª lei de vendas** | Quem **faz oferta** vende muito mais que quem não faz (ele cita ~35% a mais). **Falta de oferta** é o problema da maioria das empresas |
+| **Volume de atividade não se negocia** | Primeiro garanta o **volume** necessário para o número acontecer; **depois** melhore script e gatilhos. Em uma mesma empresa, um vendedor fazendo 50 atividades e outro fazendo 8 é **anomalia**; o de menor volume vende menos, por mais habilidoso que seja |
+| **Atividade tem teto** | O dia tem 24 horas; volume resolve muito, mas não resolve tudo. Combine com técnica |
+| **Prospecção também é marketing** | Cada contato (mensagem, visita, ligação) **torna você e sua marca conhecidos**; a 2ª vez é mais fácil que a 1ª, e assim por diante. "Quantas pessoas ouvem seu nome e sua história por dia?" |
+| **Venda é um jogo por etapas** | E se vence atuando em cada etapa (ver FUNIL.md, 8.2 e 8.4) |
+
+#### Inbound: o lead time (tempo de resposta)
+- Empresas gastam em tráfego e **demoram a atender** quem levanta a mão (o lead clica e vai ao WhatsApp, e responde-se "em 1 ou 2 dias")
+- **Dado citado:** responder em até **4 minutos** daria **~4× (400%) mais chance** de conectar do que responder após **1 hora**. (Estatística do palestrante, **não verificada**; a direção é coerente com a seção 2 desta skill)
+- **"Lead time longo"**: o lead **esfria**, abre o concorrente em outra aba. Produto, preço e equipe bons **não salvam** a venda se a resposta é lenta
+- Com **CRM cheio** (nome, telefone, data da última compra) e loja/atendimento vazio: **ligue e mande oferta**. "Olhe o celular como um caixa eletrônico lotado de dinheiro". **Se você não mandar, não vende**
+
+#### Outbound: prospecção ativa (ligar, visitar, mandar mensagem)
+**Passo a passo (B2B, e a 1ª etapa vale para B2C):**
+| # | Etapa | Como |
+|---|-------|------|
+| 1 | **Perfil de cliente ideal (ICP)** | Segmentação: **tamanho da empresa, segmento, região, faturamento, nº de funcionários**. Se já há base, use os **clientes da curva A** (os que mais compram, pagam melhor e dão mais margem) e observe segmento, forma de pagamento, crédito. Sem ICP o marketing sai caro e a mensagem "não casa" |
+| 2 | **Geração de lista** | **A 2ª coisa mais importante.** Prospecção é a atividade mais desagradável (rejeição **dói**), e o cérebro foge da dor: sem lista pronta o vendedor trava, vai tomar café. Com lista, faz-se 40 a 50 contatos por dia em vez de 4 a 6 |
+| 3 | **Ferramentas de lista** | Por exemplo: ferramentas de dados de contato e de prospecção e o LinkedIn; **extrator do Google Maps** (plugin gratuito que baixa nome e telefone de negócios por região). Os nomes na legenda estão distorcidos |
+| 4 | **Canal** | Quem define é o **ICP**: onde o cliente responde (LinkedIn, Instagram, ligação, presencial). Ex.: no agro, "se eu não bater na porta, o cara não abre" |
+| 5 | **Mensagem / script** | Uma por canal (e-mail ≠ telefone); também definida pelo ICP |
+| 6 | **Meta de prospecção** | Defina meta de **atividades e oportunidades**, não só de venda |
+
+- **Livro citado para canais:** *Traction* (**19 canais** para conseguir leads); a lista serve de exercício com a equipe
+- **Indicação:** cita que ~**91%** dos clientes indicariam, mas só ~**11%** dos vendedores pedem indicação (números do palestrante, não verificados). Quem chega por indicação ("quem mandou foi o Fernando") tem **muito mais peso** do que a abordagem fria
+- **Base ativa, inativa e ex-clientes:** vender mais aos **mesmos clientes** (e aos inativos) é a maior mina. Exemplo: corretora com 32 produtos em que ~95% dos clientes têm só um e o menos lucrativo; ao ligar para os **melhores clientes** oferecendo os outros produtos, eles dizem "nem imaginava"
+
+#### Gestão por atividade, não por cobrança de resultado
+- **Venda é consequência**; atue na **causa** (atividades). Reunião para **cobrar venda** é a mais ineficiente, "como lembrar alguém que ele precisa emagrecer"
+- Olhe o **faturamento por último**; olhe **atividades** e **oportunidades** do período, cruze com o **tempo de ciclo** e obtenha um **forecast**
+- Reunião de vendas deve ter **indicador, atividade e compromisso**, e não "motivação" em grito
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Volume primeiro, refinamento depois** | Garanta a quantidade de contatos; só então otimize script e gatilhos |
+| **Responda o lead em minutos** | Lead time curto; automatize a 1ª resposta |
+| **Lista pronta tira o atrito do outbound** | Gere a lista antes de ligar |
+| **ICP define tudo** | Canal, mensagem e onde investir em marketing |
+| **Use a base que você já tem** | CRM, inativos e ex-clientes recebem oferta |
+| **Peça indicação** | Poucos pedem; indicação converte mais que frio |
+| **Meta de atividade, não só de resultado** | Controle a causa; venda é consequência |
+| **Faça oferta** | Sem oferta explícita não há venda |
+
+#### Aplicação na reconstrução de LP
+- **Página de captura = inbound.** Garanta a **resposta imediata**: confirmação automática + 1ª mensagem personalizada em ≤ 5 min (seção 2)
+- **Formulário que coleta o que o ICP exige** (segmento, porte, cargo, região) para qualificar (seção 3) e **definir o canal**
+- Na página de **obrigado**, **peça indicação** ("conhece alguém que precise?") e ofereça a próxima ação
+- **Plano de reativação da base:** inclua na entrega uma mensagem de oferta para **clientes inativos/ex-clientes** (CRM) apontando para a nova LP
+- Registre as **metas de atividade** (contatos/dia, respostas, reuniões) ao lado das métricas da seção 7
+
+---
+
+**Fonte**: *"Tá faltando cliente? Essa é a melhor forma de prospectar | Thiago Concer" — w-zDbEIuuQk (PT)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem slides). Números (35% a mais com oferta, 4 min → 400%, 91% × 11% de indicação) são **declarações do palestrante**, não verificados. Nomes de ferramentas aparecem distorcidos na legenda. Linguagem de palco foi neutralizada.
