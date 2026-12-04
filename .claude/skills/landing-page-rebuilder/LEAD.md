@@ -300,3 +300,49 @@ Conclusão: o público mais caro por lead (B) vence **por venda**. Observação 
 ---
 
 **Fonte**: *"Como Captar Leads Qualificados em 2026 (Guia Completo e Atualizado)" — 3tloEGD3tEg (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição. Números (CPL R$ 2→6, CPM R$ 5→20, imposto 12,15%, 20/80, verba da carteira, resultado do Advantage+) são **declarações do autor, não verificadas**. A tabela A × B é exemplo hipotético dele. A divisão entre 2,5% e 3% é da fala. Divulgação de curso e de agência cortada.
+
+---
+
+### 9.4 Leads de Campanha de Mensagem: Por que Chegam Desqualificados e a Página Intermediária
+*Fonte: "A MELHOR ESTRATÉGIA PARA GERAR LEADS QUALIFICADOS" — 3a2aTUxRVIw (Filipe Detrey, PT, legenda automática, 10m54s)*
+
+> Mesmo tema da 9.3 (qualificar na origem), agora para **campanhas de clique para WhatsApp/Direct**. Conteúdo para quem já anuncia; interessa à skill pela **página intermediária**, que é exatamente o que ela reconstrói. Afirmações são **experiência do autor** (testes em clientes, sem dados mostrados) e dependem da interface do Meta no momento da gravação.
+
+#### Diagnóstico (do autor)
+- O algoritmo de IA da plataforma é **literal**: entrega o que o objetivo pede. Com objetivo de **engajamento + "maximizar o número de conversas"**, chegam muitas conversas **baratas** e muitos "leads fantasmas" (clicam, não respondem ou não compram)
+- Observação sobre a plataforma: orçamento no nível da campanha estaria entregando melhor que no conjunto (**afirmação dele**)
+
+#### Três saídas, da mais simples à mais forte
+| # | Saída | Como funciona | Observação |
+|---|-------|---------------|------------|
+| 1 | **IA/automação no atendimento inicial** | Agente de IA (do próprio WhatsApp ou ferramenta de automação) atende e **qualifica** antes de o comercial entrar | Útil quando há **alto volume** de conversas baratas; economiza tempo com "fantasmas" |
+| 2 | **Trocar o objetivo da campanha** | Campanha de **vendas** ou **leads** com destino em mensagem: o algoritmo busca gente **mais pronta para comprar**. Melhor ainda: otimizar por **conversão** (exige pixel e um evento no fim da conversa, ex.: link de cadastro ou avaliação que dispara a conversão) | Só trocar para vendas com "maximizar conversas" já melhora um pouco, mas o algoritmo continua literal |
+| 3 | **Página no meio do caminho** | Anúncio → **página** (captura de dados **ou** botão para WhatsApp) → conversa. A página recebe mais informação e **vídeo** do produto | **A mais eficiente segundo ele**, mas pede mais estrutura |
+
+#### Exemplo numérico (hipotético, do autor)
+| | Clique direto no WhatsApp | Via página intermediária |
+|---|---------------------------|---------------------------|
+| Conversas/dia | 100 | 20 |
+| Potenciais clientes | ~10 (10%) | ~18 (90%) |
+
+O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os clientes testados. **Números ilustrativos, não medição.**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **A plataforma otimiza o que você pede** | Objetivo "conversas" traz quem conversa, não quem compra |
+| **Uma etapa de informação filtra curioso** | Página com explicação/vídeo antes do contato |
+| **Menos conversas, mais qualificadas** | Julgue pelo custo por venda e pela taxa de aproveitamento (9.3), não pelo nº de conversas |
+| **Evento no fim da conversa devolve sinal** | Um link ao final (cadastro, avaliação, checkout) alimenta a otimização |
+| **Qualifique antes do humano** | Triagem automática ou formulário antes da conversa |
+
+#### Aplicação na reconstrução de LP
+- **Se a LP original leva a um botão de WhatsApp direto:** a reconstrução deve **explicar a oferta antes do botão** (promessa, prova, FAQ, vídeo curto) e só então liberar o contato. Combine com 2–3 perguntas de qualificação (seção 3)
+- **Botão com mensagem pré-preenchida** (`wa.me/...?text=`) contendo a **origem/oferta**, para o atendimento já saber qual página e público originou o lead
+- **Disparar evento de conversão** (pixel) ao clicar no WhatsApp ou ao enviar o formulário, e um evento mais forte em etapa posterior (ex.: cadastro/avaliação enviada). **Sugestão da skill** que aplica a ideia do autor
+- Conversão da LP (visita → clique) pode **cair** de propósito; avalie pela taxa **conversa → venda** (seção 7)
+- Entrega: texto da 1ª resposta automática de qualificação (3 perguntas curtas) para a IA/atendimento
+
+---
+
+**Fonte**: *"A MELHOR ESTRATÉGIA PARA GERAR LEADS QUALIFICADOS" — 3a2aTUxRVIw (PT)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem ver a tela). O exemplo 100→20 conversas é **ilustrativo do autor**. Comportamento da plataforma e do orçamento por campanha são **afirmações dele**, não verificadas, e podem ter mudado. Divulgação de curso e pedidos de inscrição cortados. Linha sobre mensagem pré-preenchida e eventos de pixel são da skill.
