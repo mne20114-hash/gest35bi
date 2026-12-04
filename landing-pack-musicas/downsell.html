@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uma opção mais simples | Pack de Músicas</title>
+<style>
+:root{--bg:#0b0b14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#7c5cff;--acc2:#00d2ff;--txt:#f4f4f8;--mut:#a8a8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;min-height:100vh;display:grid;place-items:center;padding:24px}
+.box{max-width:620px;width:100%;text-align:center}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:14px;color:var(--mut);background:var(--card)}
+h1{font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.2;margin:18px 0 14px}
+p{color:var(--mut);margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0;text-align:left;backdrop-filter:blur(10px)}
+.price{font-size:2.8rem;font-weight:800;text-align:center;margin:6px 0}
+.price small{font-size:1rem;color:var(--mut);font-weight:400}
+.checks{list-style:none;margin:16px 0;color:var(--mut)}
+.checks li{padding:4px 0}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:12px;box-shadow:0 10px 30px rgba(124,92,255,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.skip{display:block;margin-top:18px;color:var(--mut);font-size:14px}
+.ph{color:#ffd27a;border:1px dashed #ffd27a;padding:2px 6px;border-radius:6px;font-size:14px}
+.fade{opacity:0;transform:translateY(24px);animation:up .8s ease forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Downsell (FUNIL 8.5 e dossiê, seção 2). Mostrado só a quem recusou o upsell.
+     Versão mais barata do upsell, sem as faixas extras. Preço é HIPÓTESE. Recusar leva para obrigado.html. -->
+
+<main class="box fade">
+  <span class="tag">Uma opção mais simples</span>
+  <h1>Prefere só a licença ampliada?</h1>
+  <p>Sem as faixas extras, mas com o uso comercial ampliado. Mesmo pacote de entrega, valor menor.</p>
+
+  <div class="card">
+    <div class="price">R$ 24,90 <small>pagamento único, além do pack</small></div>
+    <ul class="checks">
+      <li>✓ Licença ampliada para uso comercial <span class="ph">[PRECISA DE DADO: termos]</span></li>
+      <li>✓ Entrega por e-mail, junto com o pedido</li>
+    </ul>
+    <a class="btn" href="#LINK_CHECKOUT_DOWNSELL">Quero a licença ampliada</a>
+  </div>
+
+  <a class="skip" href="obrigado.html">Não, obrigado. Quero só o pack</a>
+</main>
+
+</body>
+</html>

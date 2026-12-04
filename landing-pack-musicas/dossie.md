@@ -31,10 +31,12 @@ Gerado pela skill landing-page-rebuilder, modo nicho. Itens marcados como **[HIP
 | Meio | `index.html` com amostras | Provar qualidade e explicar o uso |
 | Fundo | Checkout | Converter |
 | Pós-compra | `obrigado.html` | Entregar e pedir uma ação |
-| Upsell | **[HIPÓTESE]** pacote maior ou licença estendida, a um preço maior | Aumentar o ticket de quem comprou |
-| Downsell | **[HIPÓTESE]** versão com menos faixas, para quem recusou o upsell | Não perder quem achou caro |
+| Upsell | `upsell.html`: licença ampliada + faixas extras, **R$ 39,90 [HIPÓTESE]** | Aumentar o ticket de quem comprou |
+| Downsell | `downsell.html`: só a licença ampliada, sem faixas extras, **R$ 24,90 [HIPÓTESE]**, para quem recusou o upsell | Não perder quem achou caro |
 
-**Upsell e downsell ainda não estão na página.** Quando definir o preço, eu crio essas duas páginas.
+**Fluxo pós-compra:** checkout (R$ 19,90) → `obrigado.html` → `upsell.html` → (aceita) checkout do upsell, ou (recusa) `downsell.html` → (aceita) checkout do downsell, ou (recusa) entrega do pack.
+
+Os preços de upsell e downsell são hipóteses. A oferta precisa aparecer automaticamente depois do pagamento, pela ferramenta de checkout que você usar (a maioria tem essa função). Os termos da licença ampliada precisam estar definidos antes de publicar.
 
 ## 3. Criativos de topo (LEAD 9.3: "para quem é" nos 3 primeiros segundos)
 
