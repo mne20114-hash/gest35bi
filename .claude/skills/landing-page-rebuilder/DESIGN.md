@@ -2270,3 +2270,81 @@ Pinterest/Dribbble → imagem de referência
 ---
 
 **Fonte**: *"I Built This Interactive 3D Website With AI (Gemini 3.8 Flash)" — y1pM7bS6IY8 (EN)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem frames). Os prompts completos ficam na descrição do vídeo; os blocos acima são reconstruídos. Nomes de ferramentas aparecem distorcidos na legenda e foram identificados pelo contexto.
+
+---
+
+## 3.15 Animação de UI "Smooth" (After Effects): Entrada em Cascata + Camadas Abertas em Z + Câmera Giratória
+*Fonte: "Smooth UI Animation | After Effects Tutorial | Motion Graphics" — w80bcb_mtiU (Motion Mirror, EN, legenda automática, 18m05s)*
+
+> Mais um tutorial de **After Effects** (vídeo-asset de UI), não de código web. Como na 3.13, serve de receita para produzir o vídeo de "mockup do produto" que entra na LP e de fonte de princípios que traduzimos para CSS 3D. A tradução para web é nossa. As **expressões** (que controlam a profundidade das camadas, a sombra e a opacidade) ficam no arquivo de projeto do autor e **não aparecem na fala**, então não foram reconstruídas.
+
+### Ponto de partida
+- Design da UI feito em **PSD** (um dashboard com seções: dashboard, performance e outras)
+- Importar como **Composition – Retain Layer Sizes** + **Editable Layer Styles** → cada elemento da UI vira uma camada separada, que é o que permite animar peça por peça
+- Composição principal 16:9 ("main comp") com a UI em escala 25%
+
+### Fase 1: Entrada em cascata dos elementos da UI
+1. Dentro de cada seção, aplicar o efeito **Transform** em uma camada: keyframe de **posição + opacidade** em ~1 s; no começo, **deslocar levemente** e opacidade **0**
+2. **Easy Ease** + ajustar o gráfico (sai rápido, chega devagar)
+3. **Copiar o efeito Transform e colar nas outras camadas**; **deslocar cada camada 2 a 3 frames** para sobrepor. Resultado: cascata suave
+4. Repetir em cada seção da UI, e **depois nas camadas restantes** da composição, sempre com a mesma animação e deslocamento leve
+
+### Fase 2: Gráfico circular que se desenha
+- Círculo com **preenchimento nenhum** e **contorno ~90–100**, centrado sobre o gráfico (Ctrl+Shift para círculo perfeito)
+- Efeito **Trim Paths**: *End* de 0 → 100% em 1 s
+- **Rotação** do gráfico de −200° → 0° no mesmo intervalo, com Easy Ease
+- **Alpha Matte** usando o gráfico original como máscara (pelo *pick whip*)
+- O **ícone** do gráfico escala (scale) com um pequeno atraso em relação ao gráfico
+
+### Fase 3: Camadas "abertas" em profundidade (o efeito principal)
+1. Copiar todas as camadas da seção principal para a composição da UI e colorir os rótulos para identificá-las
+2. Criar um **null "controller"** com 2 *Slider Controls*: **`length`** e **`range`** (nomes exatos, porque as expressões os leem)
+3. Converter **todas as camadas em 3D**
+4. **Expressão na posição Z de cada camada:** a profundidade reage à **posição do controller** (um "pulso" que passa por cima das camadas, afastando-as em Z conforme length/range)
+5. **Sombra projetada (Drop Shadow):** a *distance* e a *opacity* também ligadas por expressão ao controller. Se a sombra ficar forte, reduzir a distância (~150) na expressão e propagar às demais
+6. **Animar o controller:** posição saindo da composição → centro em ~15 frames → fora de novo em ~1 s, **em loop**; Easy Ease e *continuous bezier* nos pontos para suavidade
+7. **Deslocar o tempo das camadas** conforme a posição, para o pulso parecer natural
+
+### Fase 4: Câmera giratória
+- Na "main comp": UI em **3D com Collapse Transformations ligado**; **null 3D pai** com keyframes de **escala + rotação X + rotação Y** (ex.: início escala 30, X −30°, Y −90° → X −10° e Y 0 em ~25 frames; Easy Ease)
+- **Segundo null** (filho) com rotação X/Y mais forte (ex.: −20°, 180°) para **virar a UI** de frente para as costas; **duplicar a UI**, girar 180° em Y e afastar um pouco em Z para a face de trás também aparecer (rotação "sem emenda")
+- **Terceiro null** (câmera): keyframes de **posição + orientação** (aproxima, desce, volta com 10° de X) com Easy Ease
+- **Fundo:** sólido azul escuro; reduzir o Z no controller se estiver muito forte
+
+### Fase 5: Acabamento
+- **Brilho varrendo a UI:** duplicar a composição e aplicar **CC Light Sweep** (largura, intensidade de borda, *light reception = cutout*, intensidade de varredura 0) com keyframes de direção/largura/espessura (0 → 200/8 → 0; direção final −360°) + **4-Color Gradient** + **Deep Glow**. Se rápido demais, desacelerar
+- **Motion blur:** camada de ajuste com **CC Force Motion Blur** (samples 10, shutter 90)
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **UI em camadas separadas** | Cada elemento do design é um layer próprio: dá para animar peça por peça |
+| **Mesmo preset em todas as peças, com atraso de 2 a 3 frames** | Cascata uniforme que parece "natural" |
+| **Entrada = deslocamento leve + opacidade 0 → 1, com ease** | Padrão universal de reveal de UI |
+| **Gráfico que se desenha** | Trim Paths (0 → 100%) + rotação + ícone com atraso |
+| **Um controlador único para toda a profundidade** | Um null com 2 sliders dirige o Z, a sombra e a opacidade de todas as camadas |
+| **Sombra proporcional à altura** | Quanto mais a camada sobe em Z, maior e mais suave a sombra |
+| **Câmera como sequência de nulls pai/filho** | Escala + rotação + posição separadas em níveis |
+| **Girar para mostrar o "verso"** | Duplicar a UI a 180° dá rotação sem emenda |
+| **Brilho que varre + glow + motion blur** | Os 3 acabamentos que unificam a cena |
+
+### Tradução para a landing page (nossa interpretação)
+| Efeito no vídeo | Equivalente web |
+|-----------------|-----------------|
+| Entrada em cascata dos elementos da UI | `animation-delay: calc(var(--i) * 60–100ms)`, `translateY(12px)` + `opacity` com `cubic-bezier(.16,1,.3,1)` (3.x e seção 1) |
+| Camadas "abertas" em profundidade | Container com `perspective: 1200px` + `transform-style: preserve-3d`; cada camada com `translateZ(var(--z))` e sombra maior com o Z |
+| Controller que dirige o Z | Uma variável CSS (`--p` 0→1) atualizada pelo scroll/ponteiro; cada camada calcula `--z` e `--shadow` com `calc()` |
+| Câmera que gira a UI | `rotateX/rotateY` no container ligados ao scroll (GSAP ScrollTrigger scrub, 3.6/3.10) |
+| Brilho que varre | Pseudo-elemento com `linear-gradient` e `mix-blend-mode: screen` animando `transform` |
+| Desenho do gráfico | SVG `circle` com `stroke-dasharray`/`stroke-dashoffset` animado |
+| Vídeo-asset | MP4/WebM exportado do AE, com poster, `muted loop playsinline` e `prefers-reduced-motion` |
+
+### Quando usar na landing page rebuilder
+- Seção de **mockup/dashboard de SaaS ou app** que precisa "ganhar vida" ao entrar na tela
+- Preferir a **versão CSS/JS** para o que o usuário controla com scroll; usar **vídeo AE** só quando houver designer de motion e orçamento
+- Combinar com a **3.13** (vidro) quando a identidade visual pedir interface translúcida
+
+---
+
+**Fonte**: *"Smooth UI Animation | After Effects Tutorial | Motion Graphics" — w80bcb_mtiU (EN)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem frames). Valores numéricos (graus, frames, tamanhos) vêm da fala do autor. As expressões e o PSD estão no arquivo de projeto dele (link na descrição) e não foram reconstruídos. A tabela de tradução para web é interpretação da skill.
