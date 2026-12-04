@@ -736,3 +736,154 @@ PÓS-LANÇAMENTO
 ---
 
 **Fonte**: *Treinamento Low Ticket* (transcrição YouTube, ~330KB processados)
+
+---
+
+### Complemento — Vídeos da Playlist Low Ticket
+
+> Frameworks extraídos de 3 episódios adicionais: Ricardo Máximo (Hotmart Cast), Alex (canal próprio), Pedro Arede (Hotmart Cast).
+
+---
+
+#### Ruminação Mental — A Alça da Venda
+
+Produto low ticket não resolve uma dor genérica. Ele resolve uma **dor de ruminação**: algo que a pessoa repete mentalmente várias vezes ao dia, sem precisar de CPL, conteúdo ou aquecimento para reconhecer.
+
+**Como identificar uma dor de ruminação:**
+- A mulher que acorda, se veste, vai trabalhar, tira foto, entra no carro, chega em casa → em cada momento, a barriga inchada aparece
+- O vendedor que abre o WhatsApp e vê cliente sem resposta → pensa nisso em loop
+- A pessoa que coloca roupa apertada → rumina todo dia
+
+**Por que isso importa para o ROI:**
+- Dor genérica não tem alça. Lançamentos criam a alça via CPL e conteúdo
+- Ruminação já tem alça pronta. O low ticket apenas aperta
+- Com ruminação: ROI ≥ 2 sem branding, sem seguidores, sem autoridade de marca
+
+**Teste da ruminação:** O cliente encontra o criativo em qualquer momento do dia e ainda compra? Se sim, a dor é de ruminação. Se precisa de contexto ou aquecimento, não é.
+
+---
+
+#### Tangibilidade — Técnicas Práticas
+
+**Regra central:** Dedo no produto no criativo = ROI escala. Sem dedo, sem toque, sem toque visual → low ticket morre.
+
+**Formatos físicos:**
+| Produto digital | Nome tangível |
+|---|---|
+| E-book / PDF | Cartilha, Manual, Almanaque, Guia |
+| Aulas gravadas | Rotina, Protocolo, Trilha, Acompanhamento |
+| Template / arquivo | Kit, Painel, Dashboard |
+| Prompts de IA | Receituário, Arsenal de comandos |
+| Planilha | Kit, Painel |
+
+**Tangibilidade digital (quando não dá para imprimir):**
+- Abrir notebook e apontar o dedo na tela
+- Mostrar cursor percorrendo planilha/cartilha ao vivo no criativo
+- Avatar IA segurando ou exibindo o produto impresso (gerar com IA de imagem)
+- Pessoa imprimindo e colando na geladeira/parede (como no exemplo da Rotina de 21 dias)
+
+**Regra do nome no criativo:** A pessoa que assiste 3 segundos tem que "comer com o olho" — sentir vontade de pegar o produto antes de ouvir a promessa.
+
+---
+
+#### Nome do Produto — Estrutura e Nomenclatura
+
+**Estrutura de nome de alto ROI:**
+```
+[Gancho forte] + [Palavra-chave/promessa] + [Recorte de tempo ou especificidade]
+```
+
+Exemplos validados:
+- "Emagrecendo 1kg por semana" → gancho: ação contínua; promessa: 1kg; recorte: semana
+- "Desafio 1.000 seguidores por semana" → mesmo padrão
+- "Meu primeiro viral" → desejo já embutido no nome
+- "Protocolo Tchau Barriga" → ação + ruminação resolvida
+
+**Proibido no nome de low ticket:**
+- Método + sigla (ex: "Método XYZ 3.0")
+- Nome de curso high ticket transplantado para preço baixo
+- Palavras afrescalhadas / restaurante chique ("a quatro") — a pessoa não entende, não compra
+- e-book, PDF, minicurso, curso como substantivo principal
+
+**Teste do nome:** Lê em voz alta para alguém que não conhece o nicho. Entendeu em 3 segundos? Sentiu vontade de pagar? Se não → troca o nome.
+
+---
+
+#### Low Ticket como Ponta do Iceberg (Esteira Obrigatória)
+
+> "Low ticket não pode ser o produto final." — Pedro Arede
+
+**Por que o iceberg:**
+- Low ticket tem margem pequena mesmo com ROI 2+
+- Função: **conhecer o especialista e entrar na esteira**, não transformar a vida
+- O volume de compradores do low ticket é a audiência aquecida para o próximo produto
+
+**Estruturas de continuidade validadas:**
+- Low ticket (R$27–67) → Mentoria / Consultoria individual
+- Low ticket → Assinatura de software (ex: N8N mastigado)
+- Low ticket → Imersão presencial
+- Low ticket (ficha de treino) → Acompanhamento personalizado
+
+**Produto fast = produto consumível em uma sentada:**
+- Máx 10 aulas de até 10 min (1–2h total)
+- Pessoa assiste tudo, já sai executando
+- Formato desafio (3 dias), template (365 roteiros), ficha, checklist, cartilha
+
+**Regra de ouro:** Após a venda do low ticket, **não sair da frente do comprador**. Continuar com tráfego pago para base de compradores (barato) + conteúdo → preparar terreno para a oferta do próximo produto.
+
+---
+
+#### Tráfego — 3 Fases Avançadas
+
+**Fase 1 — Descoberta de Criativo (3 dias)**
+
+Estrutura: ABO 1x1x1
+- 1 campanha / 1 conjunto de anúncio / 1 criativo por conjunto
+- 10 criativos = 10 conjuntos separados
+- Orçamento: R$10–20/dia por conjunto em ABO
+- Critério de saída: 4 criativos com ROI ≥ 2.5
+- Se não atingir: fazer mais rodada de 10 criativos até ter 4+ vencedores
+- **Sem order bump até esse ponto** — order bump quebra o estado de no brain e ativa raciocínio
+
+**Fase 2 — Descoberta de Estrutura de Escala**
+
+5 estruturas de campanha nomeadas (exemplos do Ricardo Máximo):
+- **ABO Gramado**: 1 campanha, 1 conjunto, 4 criativos top dentro, R$67 de orçamento. Duplicar 5x iguais
+- **CBO Natalina**: CBO tradicional com agrupamento específico testado no natal
+- Testar 1 estrutura por vez até achar qual a conta de anúncios responde melhor
+
+**Cluster Pocket:**
+- Cada campanha igual cobre uma "rua" diferente do mesmo bairro (fatia de público)
+- Cluster pocket = rua onde o ROI vai a 3.0+ e sustenta por meses
+- Encontrar cluster pocket + criativo certo = escala sem teto
+
+**Fase 3 — Escala + Manutenção de Criativos**
+
+- Usar apenas a estrutura vencedora da fase 2
+- Testar novos criativos com **máx 20% do orçamento diário**
+  - Ex: R$500/dia → R$100 pra testar criativo novo, R$400 na escala
+- Criativo é pneu de carro: quanto mais escala, mais desgasta. Trocar frequentemente
+- O produto (carro) não muda. Apenas os criativos (pneus) giram
+
+**Histórico de campanhas:**
+- Campanha desativada que performou bem → **nunca excluir** (serve de base pra Meta)
+- Campanha desativada que foi ruim → **excluir** (Meta usa como referência negativa)
+- O botão "Excluir" existe exatamente para limpar histórico ruim
+
+---
+
+#### Erros Comuns a Evitar
+
+| Erro | Consequência | Correção |
+|---|---|---|
+| Headline promete transformar a vida inteira por R$67 | Perde credibilidade, não converte | Headline tangibiliza o produto: "Ficha de treino para hérnia de disco" |
+| Product-market fit errado desde o início | Zero vendas independente do tráfego | Testar 7 dias; sem ROI → troca de produto (não de tráfego) |
+| Order bump antes de validar ROI | Quebra estado no brain, aumenta taxa de abandono no checkout | Adicionar order bump só após ROI ≥ 2.0 estabilizado |
+| Nome complexo / método / sigla | Pessoa não entende, não compra | Nome simples que a pessoa entende em 3 segundos |
+| Excluir campanhas boas do histórico | Meta perde referência positiva, nova campanha começa do zero | Manter campanhas boas desativadas; excluir apenas as ruins |
+| Parar de aparecer para compradores após venda | Esteira não avança, próxima oferta cai no vazio | Tráfego pago para comprador (barato) + conteúdo contínuo |
+| CBO no lugar de ABO sem histórico de ABO | Campanha performa mal, ROI cai | Respeitar histórico da conta — se histórico é ABO, escalar com ABO |
+
+---
+
+**Fontes adicionais**: *Hotmart Cast — Ricardo Máximo (Low Ticket Raiz)*, *Canal Alex (Low Ticket do Jeito Certo)*, *Hotmart Cast — Pedro Arede (Low Ticket 2025)* — 3 transcrições, ~115KB processados.
