@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sua faixa está aqui</title>
+<style>
+:root{--bg:#0b0b14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#7c5cff;--acc2:#00d2ff;--txt:#f4f4f8;--mut:#a8a8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;min-height:100vh;display:grid;place-items:center;padding:24px}
+.box{max-width:560px;width:100%;text-align:center}
+h1{font-size:clamp(1.8rem,4.5vw,2.4rem);margin-bottom:14px}
+p{color:var(--mut);margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:22px 0;text-align:left}
+.card audio{width:100%;margin-top:12px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:12px;box-shadow:0 10px 30px rgba(124,92,255,.35)}
+.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.ask{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.ask a{flex:1 1 140px;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--txt);text-decoration:none;background:var(--card)}
+.ask a:focus-visible{outline:2px solid var(--acc2)}
+.ph{color:#ffd27a;border:1px dashed #ffd27a;padding:2px 6px;border-radius:6px;font-size:14px}
+.fade{opacity:0;transform:translateY(24px);animation:up .8s ease forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Obrigado da isca (LEAD 2.1). Uma ação: ouvir e baixar a faixa. Sem botão de compra aqui; a venda entra nos e-mails.
+     Pergunta de uso: os links ?uso=... devem ser gravados no lead (configurar na ferramenta de e-mail). -->
+
+<main class="box fade">
+  <h1>Sua faixa está aqui</h1>
+  <p>Ouça agora. Se quiser levar para o seu projeto, baixe pelo botão.</p>
+
+  <div class="card">
+    <strong>Faixa grátis</strong>
+    <audio controls preload="metadata" src="amostras/faixa-gratis.mp3"></audio>
+    <p style="margin-top:14px"><a class="btn" href="#LINK_DOWNLOAD_FAIXA" download>Baixar a faixa</a></p>
+  </div>
+
+  <p>Mandei uma cópia para o seu e-mail. Se não chegar em 5 minutos, olhe o spam e a aba Promoções.</p>
+
+  <div class="card" style="text-align:center">
+    <strong>Em que tipo de projeto você vai usar?</strong>
+    <div class="ask">
+      <a href="?uso=video">Vídeo</a>
+      <a href="?uso=podcast">Podcast</a>
+      <a href="?uso=outro">Outro</a>
+    </div>
+    <p class="micro" style="margin-top:12px">Ou responda o e-mail com o que você está criando.</p>
+  </div>
+</main>
+
+</body>
+</html>
