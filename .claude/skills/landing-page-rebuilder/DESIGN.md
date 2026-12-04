@@ -2186,7 +2186,7 @@ Ferramenta de quadros de projeto (a legenda cita "Milanote", patrocinadora do v�
 
 ---
 
-**Fonte**: *"Stunning 3D Glass UI Explainer with Interactive Text — After Effects Tutorial" — qobkYjVL8Og (EN)* — 1 transcrição (auto-gerada), ~30KB. Treinado só pela transcrição (sem frames). Valores numéricos (tamanhos, opacidades, frames) vêm da fala do autor. Dependem de preset pago de mograph e de um documento de expressão que o autor compartilha na descrição; não reconstruí o conteúdo dessas expressões. A tabela de tradução para web é interpretação da skill.
+**Fonte**: *"Stunning 3D Glass UI Explainer with Interactive Text — After Effects Tutorial" — qobkYjVL8Og (EN)* — 1 transcrição (auto-gerada), ~30KB. Treinado só pela transcrição (sem frames). Valores numéricos (tamanhos, opacidades, frames) vêm da fala do autor. Dependem de preset pago de mograph e de um documento de expressão que o autor compartilha na descrição; as expressões foram reconstruídas pela skill na seção 3.15-B (não são as do autor, e não foram testadas no AE). A tabela de tradução para web é interpretação da skill.
 
 ---
 
@@ -2347,4 +2347,84 @@ Pinterest/Dribbble → imagem de referência
 
 ---
 
-**Fonte**: *"Smooth UI Animation | After Effects Tutorial | Motion Graphics" — w80bcb_mtiU (EN)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem frames). Valores numéricos (graus, frames, tamanhos) vêm da fala do autor. As expressões e o PSD estão no arquivo de projeto dele (link na descrição) e não foram reconstruídos. A tabela de tradução para web é interpretação da skill.
+**Fonte**: *"Smooth UI Animation | After Effects Tutorial | Motion Graphics" — w80bcb_mtiU (EN)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem frames). Valores numéricos (graus, frames, tamanhos) vêm da fala do autor. As expressões e o PSD estão no arquivo de projeto dele (link na descrição); as expressões foram reconstruídas pela skill na seção 3.15-B (não são as do autor, e não foram testadas no AE). A tabela de tradução para web é interpretação da skill.
+
+### 3.15-B Expressões reconstruídas (para a 3.13 e a 3.15)
+
+> **Não são as expressões do autor.** Ele as mantém no arquivo de projeto (link na descrição) e não as lê em voz alta. Estas foram escritas pela skill para **reproduzir o comportamento descrito**. A matemática foi conferida numa emulação em JavaScript (o pulso passa, a profundidade é máxima sob o controller, a sombra chega a ~150 como o autor recomenda). **Não foram executadas no After Effects**: teste e ajuste os números. Se o projeto original estiver à mão, ele prevalece.
+
+#### A) Camadas abertas em Z reagindo ao controller (3.15)
+Pré-requisitos: null chamado **`controller`** com dois *Slider Control* chamados exatamente **`length`** e **`range`**; todas as camadas em **3D**.
+
+**Posição (Alt + clique no cronômetro de *Position* de cada camada):** mantém X/Y e calcula só o Z. Camadas perto do controller sobem em direção à câmera (Z negativo = mais perto).
+```javascript
+var c   = thisComp.layer("controller");
+var len = c.effect("length")("Slider");   // altura máxima do "pulso" (px em Z)
+var rng = c.effect("range")("Slider");    // raio de influência (px)
+
+var cx = c.transform.position[0], cy = c.transform.position[1];
+var d  = length([value[0], value[1]], [cx, cy]);   // distância XY até o controller
+var k  = ease(1 - d / rng, 0, 1, 0, 1);            // 0 longe → 1 sob o controller, suavizado
+
+[value[0], value[1], -len * k];
+```
+- Suba `length` para um pulso mais alto; suba `range` para um pulso mais largo
+- Se as camadas tiverem pai, troque `value[0], value[1]` por `toWorld(anchorPoint)[0]` e `[1]` (e o mesmo no controller com `c.toWorld(c.anchorPoint)`), para comparar no mesmo espaço
+- Depois: *Edit → Copy Expression Only* e colar nas demais camadas
+
+**Drop Shadow → Distance:** quanto mais alta a camada, maior a sombra, com teto de ~150 (valor que o autor sugere reduzir).
+```javascript
+var len = thisComp.layer("controller").effect("length")("Slider");
+var h   = Math.abs(transform.position[2]);       // altura atual da camada
+linear(h, 0, len, 0, 150);
+```
+
+**Drop Shadow → Opacity:** a sombra só aparece quando a camada está elevada.
+```javascript
+var len = thisComp.layer("controller").effect("length")("Slider");
+var h   = Math.abs(transform.position[2]);
+linear(h, 0, len, 0, 60);
+```
+(*Softness* manual, ~mais alto para dar profundidade, como o autor faz.)
+
+#### B) Ponteiro 3D que segue o "Effector" sem ser distorcido (3.13)
+O autor usa uma expressão que converte a posição 3D em 2D. O equivalente padrão do AE, em **Position** do vídeo do ponteiro (camada 2D, sem pai):
+```javascript
+thisComp.layer("Effector").toComp([0, 0, 0]);
+```
+- `toComp` devolve a posição do null 3D **já projetada na tela pela câmera ativa**, então o ponteiro 2D acompanha o movimento 3D sem sofrer perspectiva
+- Se o ponteiro tiver a ponta fora do centro, some o deslocamento: `thisComp.layer("Effector").toComp([0,0,0]) + [dx, dy]`
+
+#### C) "Effector" de proximidade (aproxima, acende e anima o texto) (3.13)
+O autor usa um preset pago ("mograph effector") que **não pôde ser reconstruído exatamente**. A ideia por trás dele, com expressões simples, em cada card (todos com o null 3D **`Effector`**):
+
+**Influência (0 a 1) pela distância ao Effector** (use esta linha como base nas três expressões abaixo):
+```javascript
+var e   = thisComp.layer("Effector");
+var raio = 500;                                    // raio de influência (ajuste)
+var p   = toWorld(anchorPoint);                    // posição do card no mundo
+var d   = length(p, e.toWorld(e.anchorPoint));
+var inf = ease(1 - d / raio, 0, 1, 0, 1);          // 0 longe → 1 em cima
+```
+**Position do card** (puxa em direção à câmera):
+```javascript
+// [mesma base acima]
+value + [0, 0, -120 * inf];
+```
+**Cor do preenchimento** (azul → branco com a proximidade):
+```javascript
+// [mesma base acima]
+var de = hexToRgb("2F6BFF"), para = [1, 1, 1, 1];   // troque pelo hex da sua paleta
+linear(inf, 0, 1, de, para);
+```
+**Time Remap da composição de texto** (anima a "selection animation" entre 4 s e 6 s conforme a proximidade):
+```javascript
+// [mesma base acima, com anchorPoint da comp de texto copiado se for precomp]
+linear(inf, 0, 1, 4, 6);     // tempo interno: 4 s (apagado) → 6 s (aceso)
+```
+- Como o autor avisou, se a camada for uma **composição**, o *anchor point* precisa estar certo (no exemplo, `960, 180, 0`); com `toWorld(anchorPoint)` isso já é coberto
+- Para um efeito "de ponteiro" suave, anime a **posição do Effector** com Easy Ease, como no vídeo
+
+#### Como usar na skill
+- Para **vídeo-asset**: use A) e C) dentro do After Effects
+- Para **web**: a mesma lógica vira `distância = hypot(pointer - cardCenter)`, `inf = clamp(1 - d/raio, 0, 1)` → `--glow`, `translateZ` e `color-mix()` (ver as tabelas de tradução das seções 3.13 e 3.15)
