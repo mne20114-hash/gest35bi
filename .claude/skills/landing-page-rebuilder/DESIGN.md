@@ -1575,3 +1575,105 @@ Seções "Technology redefined", "30 mm precision driver", "V1 integrated proces
 ---
 
 **Fonte**: *"Build $10,000 AI 3D Websites in 10 Minutes (Google Anti-Gravity Full Tutorial)" — DJMsXSr1jec (EN)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem frames). Os prompts originais ficam num doc externo do autor, por isso os blocos de prompt acima são modelos reconstruídos.
+
+---
+
+## 3.9 Site 3D Real (Modelo GLB + Three.js) Guiado por Scroll, Feito no Claude
+*Fonte: "The NEW Era of 3D Websites is Finally Here.. (It's Insane)" — -0zReivPgBM (EN, legenda automática, 13m48s)*
+
+> Diferença para a 3.3 e a 3.8: aqui **não é vídeo nem sequência de frames**. É um **modelo 3D de verdade** (`.glb`) renderizado no navegador com Three.js, que gira, escala e reage ao scroll. O exemplo do autor é um cookie ("Taste the sky" → "The difference"), mas vale para qualquer objeto.
+
+### Pipeline: de 1 imagem a um site 3D
+
+**1. Achar a ideia (1 imagem de referência)**
+- Qualquer objeto: doce, produto, embalagem. Uma foto do Pinterest basta
+
+**2. Gerar 4 vistas do objeto (frente, trás, esquerda, direita)**
+- Ferramenta de imagem à escolha: GPT Image, Nano Banana, Gemini, ou o gerador do Figma
+- Prompt: `Create me an image like this, but from front, back, left, and right view.`
+- Se vier numa imagem só, recorte em 4 arquivos (no Figma: duplicar 4×, centralizar cada vista e exportar). Basta ter as 4 vistas, qualquer método serve
+- Exporte em PNG ou JPEG numa pasta própria (ex.: `cookie-3d`)
+
+**3. Imagem para modelo 3D (multi-view)**
+- Use um gerador de 3D por imagem com modo **Smart Topology** + **Multi-view** (o autor não nomeia a ferramenta e diz que não é afiliado; a legenda só traz "smart topology")
+- Suba frente, esquerda, direita e trás nos slots certos e clique em **Generate model**
+- Confira o modelo girando: ele deve bater com as imagens
+- **Exporte em GLB, resolução 1K ou 2K.** Para site basta; 4K é para outros usos e pesa
+- Dica de velocidade: o GLB é pesado, então use a menor resolução que ainda passe qualidade
+
+**4. Criar a base do site no Claude Code**
+1. Claude → aba **Code** → **New** → escolha uma **pasta nova só para o projeto** (ex.: `cookie-site-3d`)
+2. Anexe a imagem de referência e dê o primeiro prompt, **sem conteúdo ainda**, só estrutura de cenas:
+
+```
+Create me a website. It's going to be empty for now, I'll add content later,
+but make sure the page doesn't actually scroll. Everything is pinned on the
+screen and scrolling only drives the animation from scene 1 to scene 2.
+Scene 1: a giant bold headline "TASTE THE SKY".
+Scene 2: a headline "THE DIFFERENCE".
+Transition: as you scroll, the headline letters scatter and fly off upwards.
+```
+- O autor usa um modelo mais simples (Opus) nessa etapa, porque o pedido é simples
+- O primeiro rascunho vem bom, mas genérico
+
+**5. Refinar com vídeo de referência + GLB**
+- A IA entende **vídeo**, não só imagem. Grave ou baixe um vídeo da animação desejada e envie o `.mp4` junto com o `.glb`
+- Alternativa sem upload: conectar o **MCP/conector do Motion Sites** no Claude (botão `+` → Connectors); o prompt do site de referência é importado direto. O Motion Sites tem prompts de sites completos (aba *Recent*)
+
+```
+Use this GLB file to animate in the website as given in the reference video.
+Replace the font with "Passion One" (Google Fonts). For the secondary font use
+Inter. Add the same navbar items as in the video.
+```
+- **Fontes:** se estiver no Google Fonts, basta dizer o nome. Não precisa de link
+- Aqui use o modelo mais forte (high) porque a IA precisa "assistir" ao vídeo e montar a cena 3D
+
+**6. Corrigir o escurecimento do 3D (problema comum)**
+- O modelo 3D costuma renderizar **escuro e "sujo"** no Three.js. Peça: `apply tone mapping, required, without it the cookie renders dark and muddy`
+- Se ainda escurecer: **tire um screenshot e envie à IA**. Ela devolve ajustes de cor, luz e exposição
+- Use um modelo mais econômico nessas iterações de correção
+
+**7. Iterar**
+- Corrija em rodadas curtas: fonte, navbar, cor do modelo, textos. O autor diz que o que antes levava meses numa agência sai de um prompt, pelo custo de tokens
+
+### Estrutura de cena (padrão "pinned")
+```
+- Página fixa (sem scroll nativo): scroll só dirige a timeline
+- Cena 1: headline gigante + modelo 3D
+- Transição: letras "explodem" e sobem; modelo gira/escala
+- Cena 2: nova headline; modelo em outra posição/ângulo
+- Mais cenas = mais pontos de scroll
+```
+
+### Divulgação (parte final do vídeo)
+O autor usa o site como peça de aquisição de clientes no Twitter/X:
+- **Gravar a tela** (ex.: CleanShot) rolando e interagindo com o mouse, para mostrar que é um site real
+- **Texto do post, curto:** `build this with Claude and 3D`. Mais texto reduz o alcance
+- **Marque no máximo 1 pessoa**
+- Se alguém usar o prompt dele e marcá-lo, ele pode adicionar o prompt ao Motion Sites (acesso vitalício a quem for aceito)
+- Para o contexto da skill: **o site que você reconstrói vira também criativo de prova social** para anunciar o serviço
+
+### Princípios Extraídos
+
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Modelo 3D real vs. frames** | GLB + Three.js rotaciona livre e responde ao mouse. Frames (3.3/3.8) ficam presos a um caminho de câmera |
+| **4 vistas = 1 modelo** | Frente, trás, esquerda e direita bastam para gerar o 3D via multi-view |
+| **GLB leve para web** | 1K/2K. Resolução maior só pesa o carregamento |
+| **Página fixa e scroll como timeline** | `Everything pinned`: o scroll avança cenas, não rola conteúdo |
+| **Estrutura primeiro, conteúdo depois** | Primeiro prompt só com cenas e transição; textos entram depois |
+| **Mostre em vídeo o que quer** | Um MP4 da animação de referência vale mais que a descrição; o conector Motion Sites evita o upload |
+| **Nome da fonte, não link** | Google Fonts: Passion One (títulos) + Inter (secundária) |
+| **Tone mapping no Three.js** | Sem ele o modelo fica escuro; se persistir, screenshot para a IA ajustar |
+| **Modelo certo por etapa** | Modelo simples para o rascunho e para correções; modelo forte quando a IA precisa assistir ao vídeo |
+| **Pasta por projeto** | No Claude Code cada site tem sua própria pasta |
+
+### Quando usar na landing page rebuilder
+- Oferta com **objeto/produto físico** ou mascote que possa virar modelo 3D
+- LP de lançamento ou institucional com hero "uau" e poucas seções fixas
+- Prefira 3.8 (frames) quando o produto "desmonta"; use 3.9 quando o usuário deve **girar/explorar** o objeto ou o modelo acompanhar a página inteira
+- Atenção ao peso: GLB 1K/2K, lazy-load do canvas e fallback em imagem no mobile (ver checklist visual da seção 2)
+
+---
+
+**Fonte**: *"The NEW Era of 3D Websites is Finally Here.. (It's Insane)" — -0zReivPgBM (EN)* — 1 transcrição (auto-gerada), ~12KB. Treinado só pela transcrição (sem frames). A ferramenta de geração 3D não é nomeada na legenda, e os prompts são reconstruídos pela fala do autor.
