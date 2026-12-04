@@ -394,3 +394,47 @@ O volume cai, a **qualidade sobe**. Ele diz ter reduzido o volume em todos os cl
 ---
 
 **Fonte**: *"COMO GERAR LEADS NO INSTAGRAM: 5 MELHORES ESTRATÉGIAS PARA AUMENTAR AS CONVERSÕES DO SEU NEGÓCIO!" — cLgkIf_1AR4 (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição. Números (60% clicam no perfil, 100–150 em live, < R$ 1 por seguidor, 900 vídeo-aulas) são **declarações do autor, não verificadas**. "Vídeo" na legenda foi lido como "lead". Divulgação de plataforma de cursos cortada. Alerta de LGPD e sugestões de lead magnet, UTM e CTAs são da skill.
+
+---
+
+### 9.6 Geração de Lista com Claude + Apify (evolução da 9.2)
+*Fonte: "Como Gerar Leads Ilimitados Para Prospecção Utilizando Claude" — nhR_8D4xP7A (Victor Peixoto, PT, legenda automática, 8m22s)*
+
+> Mesmo autor e mesmo objetivo da **9.2**; troca o "copiar e colar no ChatGPT" por um **assistente de IA conectado a um serviço de extração de dados**. Pouco conteúdo novo: registrado só o que acrescenta. Na legenda, "Cloud" = Claude e "Appify" = Apify. Plataforma própria do autor e links de afiliado foram cortados.
+
+#### O que muda em relação à 9.2
+| 9.2 (manual) | 9.6 (automatizado) |
+|--------------|--------------------|
+| Buscar no Maps/Instagram, copiar a página, colar no chat | O assistente **executa a extração** por um "ator" (extrator pronto) e já devolve os dados |
+| Uma fonte por vez | **Cruza fontes** (Google Maps, Instagram, LinkedIn, base por tecnologia, ex.: lojas de uma plataforma de e-commerce) e **enriquece** o contato |
+| Lista pronta | **Lista + contexto** para personalizar e-mail e WhatsApp (ex.: histórico do LinkedIn) |
+
+#### Passo a passo (descrito pelo autor)
+1. Instalar o **aplicativo desktop** do assistente (ele não tem certeza de que o plano gratuito basta; sugere considerar um plano pago)
+2. Criar conta no serviço de extração (ele cita **US$ 5 de crédito grátis**, **declaração dele**) e copiar o **token de API** nas configurações
+3. No aplicativo, em **conectores**, adicionar o serviço, colar o token, salvar e **ativar** (erro comum: deixar desativado)
+4. Testar perguntando se a API está conectada
+5. Na loja de extratores, escolher o ator (ex.: Google Maps, LinkedIn, Instagram), copiar o nome e pedir: "use este ator para buscar [segmento] em [cidade]". O assistente pede os **inputs** do extrator
+6. Pedir também, na mesma conversa: **sequência de mensagens**, **cadência ideal** e dados complementares. Se não souber o que perguntar, pergunte ao assistente **o que deveria saber antes de enviar a mensagem**
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Corte etapas manuais** | Extração + tratamento + cadência na mesma conversa |
+| **Cruzar fontes dá contexto** | Mais contexto = mensagem personalizada, não genérica |
+| **Pergunte à IA o que falta** | Peça o que saber antes de abordar |
+| **Teste com crédito pequeno antes de escalar** | Volume alto justifica plano pago |
+
+#### Aplicação na reconstrução de LP
+- Igual à 9.2: a LP é o **destino da cadência**. Com dados enriquecidos, a skill pode sugerir **variações de abertura por segmento** e uma **mensagem inicial** que leva à página
+- Nenhuma mudança no HTML da LP; muda só o **material de apoio** entregue (lista, cadência, mensagens)
+
+#### Ressalvas
+- Cobrança por uso do serviço de extração e termos de uso das plataformas de origem: **conferir antes de usar em volume**
+- **LGPD:** enriquecer dados de pessoas (LinkedIn, Instagram) amplia o risco. Informe a origem, ofereça descadastro e colete só o necessário. Alerta da skill (ver 9.2)
+- Ressalva operacional: a lista extraída precisa de **conferência** (erros, telefones repetidos ou inválidos). Sugestão da skill
+- Interface de conectores e planos muda com frequência
+
+---
+
+**Fonte**: *"Como Gerar Leads Ilimitados Para Prospecção Utilizando Claude" — nhR_8D4xP7A (PT)* — 1 transcrição (auto-gerada), ~5KB. Treinado só pela transcrição (sem ver a tela). Detalhes do vídeo: o URL veio com parâmetro de tempo (`t=342s`), mas a transcrição foi lida inteira. Sem números de resultado. Divulgação de plataforma própria e links de afiliado cortada. Alertas de LGPD e de conferência são da skill.
