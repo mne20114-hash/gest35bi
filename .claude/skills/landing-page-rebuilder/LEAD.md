@@ -197,3 +197,55 @@ Checklist rápido:
 ---
 
 **Fonte**: *"Tá faltando cliente? Essa é a melhor forma de prospectar | Thiago Concer" — w-zDbEIuuQk (PT)* — 1 transcrição (auto-gerada), ~9KB. Treinado só pela transcrição (sem slides). Números (35% a mais com oferta, 4 min → 400%, 91% × 11% de indicação) são **declarações do palestrante**, não verificados. Nomes de ferramentas aparecem distorcidos na legenda. Linguagem de palco foi neutralizada.
+
+---
+
+### 9.2 Geração de Lista de Prospecção com Google Maps, Instagram e IA (ChatGPT)
+*Fonte: "Como Gerar Leads Ilimitados Para Prospecção Utilizando ChatGPT" — Lo_lYsxWhR0 (Victor Peixoto, PT, legenda automática, 13m10s)*
+
+> Complementa a 9.1 (etapas 2 e 3, "geração de lista" e "ferramentas"). Mostra **como** montar a lista: copiar resultados de busca, colar numa IA e receber uma tabela pronta para CRM. Nome "Turbo" e a assistente paga citada são divulgação do autor e foram descartados.
+
+#### Método (declarado pelo autor)
+| # | Passo | Detalhe |
+|---|-------|---------|
+| 1 | **Escolher o segmento** | Profissionais de serviço (médico, advogado, dentista, nutricionista, psicólogo). Motivo do autor: dá para **agregar valor rápido** e o cliente **percebe** esse valor |
+| 2 | **Buscar** | **Google Maps**: "dentista em [cidade]" (bom para WhatsApp e ligação). **Instagram via Google**: busca do tipo `instagram.com` + termo de contato (WhatsApp) + profissão (bom para WhatsApp, ligação e e-mail) |
+| 3 | **Ampliar a busca** | Extensão de navegador de **rolagem infinita** para listar várias páginas de resultado de uma vez, em vez de paginar |
+| 4 | **Copiar tudo** | Selecionar toda a página (Ctrl/Cmd+A), copiar, colar no chat da IA |
+| 5 | **Prompt de formatação** | Pede uma **tabela** com colunas fixas e 3 regras: ordem **decrescente por nº de avaliações**; **descartar** quem não tem telefone; **sem duplicatas** (vale a 1ª ocorrência) |
+| 6 | **Variar** | Repetir por **segmento × cidade** |
+| 7 | **Importar no CRM** | Baixar a tabela e iniciar a **cadência** |
+
+- **Colunas, Google Maps:** número, nome, empresa, telefone, nº de avaliações, nota em estrelas
+- **Colunas, Instagram:** nome, empresa, telefone, link do Instagram, e-mail
+- O prompt exato não aparece na legenda (o autor o leu na tela); acima está a **descrição** dele, não o texto literal
+
+#### Cadência e script
+- **Cadência** = etapas definidas de antemão (ex.: 1ª ligar, 2ª e-mail, 3ª mensagem, ligar de novo), cada uma com **script/modelo de abordagem**
+- Motivo: registrando o que foi enviado em cada etapa, você descobre **o que funciona** e ajusta
+- Falha comum apontada: gerar boas oportunidades e **não gerar conexão (rapport)**. Pensar, enquanto a IA formata, em cadência ideal, rapport e **provas sociais** disponíveis para aquele nicho
+- A IA também pode gerar **mensagem inicial personalizada** (nome + segmento) e **sequência de follow-up** por segmento. O autor mostra isso numa assistente própria (paga); o mesmo resultado sai com um prompt seu
+
+#### Princípios Extraídos
+| Princípio | Aplicação |
+|-----------|-----------|
+| **Lista pronta tira o atrito** | A IA transforma texto bagunçado em tabela em segundos; já é a "etapa 2" da 9.1 |
+| **Ordene por sinal de tração** | Nº de avaliações como proxy de negócio ativo (**sugestão do autor**; não prova intenção de compra) |
+| **Regras explícitas no prompt** | Colunas, ordenação, descarte e deduplicação evitam lixo na lista |
+| **Segmento com valor percebido rápido** | Escolha nicho em que o ganho é visível logo |
+| **Lista sem cadência não vende** | Cada contato precisa de etapa, canal e script |
+| **Personalize a 1ª mensagem** | Nome + segmento, pelo menos |
+
+#### Aplicação na reconstrução de LP
+- **Entrega opcional de outbound:** junto com a LP, entregar (a) o **prompt de formatação** adaptado ao ICP do cliente, (b) a **cadência** (etapas × canal) e (c) a **mensagem inicial** apontando para a nova LP
+- A LP é o **destino da cadência**: o link deve levar a uma página que repete a promessa da mensagem (mesma linguagem do segmento), com formulário mínimo (seção 1)
+- Rastrear a origem (UTM por canal: Maps, Instagram, ligação) para saber qual **canal** converte, na linha da seção 7
+
+#### Ressalvas
+- **LGPD/privacidade:** telefone e e-mail de negócios são dados pessoais quando identificam uma pessoa. O vídeo não trata disso. Ao contatar por WhatsApp/e-mail, informe a origem do contato, ofereça **descadastro** e siga as regras da plataforma. Copiar resultados em massa pode ferir os **termos de uso** do Google/Instagram: **alerta da skill**, não do autor
+- Dados copiados da página precisam ser **conferidos**: a IA pode errar ou inventar campos faltantes (**sugestão da skill**)
+- A extensão de rolagem infinita e a busca por Instagram são **dependentes da interface atual** e podem mudar
+
+---
+
+**Fonte**: *"Como Gerar Leads Ilimitados Para Prospecção Utilizando ChatGPT" — Lo_lYsxWhR0 (PT)* — 1 transcrição (auto-gerada), ~10KB. Treinado só pela transcrição (sem ver a tela). Sem números de resultado citados. Divulgação de assistente paga e de outras aulas cortada. Alertas de LGPD/termos de uso são da skill.
